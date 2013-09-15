@@ -1,0 +1,44 @@
+
+#render
+
+- render.current_program = 6
+- render.PushMatrix(p, a, s)
+- render.SetTexture(id, channel, location)
+- render.b = 255
+- render.Start(window)
+- render.r = 255
+- render.view_matrix = nil
+- render.Create3DVBO(data)
+- render.PopMatrix()
+- render.g = 255
+- render.EndList()
+- render.w = 1280
+- render.SetViewport(x, y, w, h)
+- render.End()
+- render.Clear(flag)
+- render.Draw3DVBO(vbo)
+- render.Start3D(pos, ang, fov, nearz, farz, ratio)
+- render.Initialize(w, h)
+- render.DrawScreenQuad()
+- render.SetProgram(id)
+- render.Start2D(x, y, w, h)
+- render.vbo_3d_program = 6
+- render.cam_pos = nil
+- render.SetMatrixMode(type)
+- render.frame = 12975
+- render.SetPerspective(fov, nearz, farz, ratio)
+- render.fov = 75
+- render.projection_matrix = nil
+- render.h = 720
+- render.a = 255
+- render.BindList(id)
+- render.farz = 32000
+- render.BeginList(override)
+- render.nearz = 0.1
+- render.CreateShader(type, source)
+- render.vbo_2d_program = 3
+- render.Create2DVBO(data)
+- render.Draw2DVBO(vbo)
+- render.ReadPixels(x, y, w, h)
+- render.CreateProgram(...)
+- render.SetTextureFiltering()
