@@ -1,139 +1,139 @@
 
 ##shared
 
-- [al.Enable](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Enable](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetInteger64SOFT = nil
-- [al.Buffer3i](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.IsBuffer](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.SourceRewind](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetBufferi](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GenSources](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.BufferData](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Buffer3i](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.IsBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.SourceRewind](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetBufferi](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GenSources](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.BufferData](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetEffecti = nil
 - al.IsAuxiliaryEffectSlot = nil
 - al.MidiSoundfontSOFT = nil
-- [al.SourcePlay](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.Disable](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.Bufferi](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetDouble](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetIntegerv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.IsSource](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.DeleteBuffers](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.SourcePlay](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.Disable](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.Bufferi](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetDouble](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetIntegerv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.IsSource](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.DeleteBuffers](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GenFilters = nil
-- [al.GetListeneri](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetEnumValue](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetListeneri](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetEnumValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetFilterf = nil
 - al.MidiEventSOFT = nil
 - al.SourcedSOFT = nil
 - al.Effectf = nil
-- [al.GetListeneriv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetListeneriv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.Effectfv = nil
-- [al.GetListenerfv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.Listener3f](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetBufferf](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.DeleteSources](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GenAuxiliaryEffectSlo]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua82)
+- [al.GetListenerfv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.Listener3f](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetBufferf](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.DeleteSources](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GenAuxiliaryEffectSlo](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L82)()
 - al.MidiSoundfontvSOFT = nil
 - al.GetSourcedSOFT = nil
 - al.IsFilter = nil
-- [al.Bufferf](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Bufferf](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.Filterfv = nil
-- [al.GenFilte]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua82)
+- [al.GenFilte](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L82)()
 - al.GetAuxiliaryEffectSlotiv = nil
-- [al.Listener3i](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.Listenerf](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Listener3i](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.Listenerf](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.Filterf = nil
-- [al.DistanceModel](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.Listeneri](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.DistanceModel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.Listeneri](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.MidiResetSOFT = nil
 - al.GenAuxiliaryEffectSlots = nil
-- [al.SpeedOfSound](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GenBuffer]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua82)
+- [al.SpeedOfSound](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GenBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L82)()
 - al.IsBufferFormatSupportedSOFT = nil
-- [al.Sourcef](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Sourcef](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetSource3dSOFT = nil
-- [al.GetFloatv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetFloatv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.IsSoundfontSOFT = nil
 - al.MidiStopSOFT = nil
-- [al.GenEffect]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua82)
-- [al.GenFilter]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua82)
-- [al.GetSourceiv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GenEffect](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L82)()
+- [al.GenFilter](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L82)()
+- [al.GetSourceiv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.DeleteFilters = nil
-- [al.SourceRewindv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.SourcePause](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.SourceQueueBuffers](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetBooleanv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.SourceRewindv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.SourcePause](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.SourceQueueBuffers](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetBooleanv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.MidiSysExSOFT = nil
 - al.AuxiliaryEffectSlotfv = nil
 - al.Effecti = nil
 - al.GetEffectf = nil
 - al.MidiPlaySOFT = nil
-- [al.GenSourc]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua82)
-- [al.GetString](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.IsExtensionPresent](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GenSourc](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L82)()
+- [al.GetString](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.IsExtensionPresent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.AuxiliaryEffectSlotiv = nil
-- [al.Sourcei](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Sourcei](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.debug = true
-- [al.GetDoublev](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetFloat](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetBoolean](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GenSource]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua82)
-- [al.DopplerVelocity](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetDoublev](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetFloat](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetBoolean](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GenSource](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L82)()
+- [al.DopplerVelocity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.SourcedvSOFT = nil
-- [al.GetListener3i](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetListener3i](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetEffectfv = nil
-- [al.GetListener3f](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetSourcei](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.Source3f](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.Sourcefv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetListener3f](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetSourcei](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.Source3f](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.Sourcefv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.DeleteEffects = nil
-- [al.GetProcAddress](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetSource3f](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetProcAddress](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetSource3f](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.Effectiv = nil
-- [al.GetInteger](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetBufferfv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetInteger](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetBufferfv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.Filteriv = nil
-- [al.GetSource3i](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetSource3i](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.DeleteAuxiliaryEffectSlots = nil
-- [al.Source3i](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.SourceUnqueueBuffers](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.Listeneriv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.DopplerFactor](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.Sourceiv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.SourcePlayv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Source3i](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.SourceUnqueueBuffers](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.Listeneriv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.DopplerFactor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.Sourceiv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.SourcePlayv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.BufferSamplesSOFT = nil
 - al.GetFilteriv = nil
-- [al.IsEnabled](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.SourcePausev](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetSourcef](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.IsEnabled](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.SourcePausev](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetSourcef](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.IsEffect = nil
-- [al.Bufferiv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GenAuxiliaryEffectSlot]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua82)
-- [al.Listenerfv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetListenerf](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetSourcefv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Bufferiv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GenAuxiliaryEffectSlot](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L82)()
+- [al.Listenerfv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetListenerf](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetSourcefv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.LoadSoundfontSOFT = nil
-- [al.SourceStopv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GetBufferiv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.GenBuffers](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.SourceStopv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GetBufferiv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.GenBuffers](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetFilteri = nil
-- [al.GetBuffer3i](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetBuffer3i](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetAuxiliaryEffectSlotfv = nil
 - al.Source3dSOFT = nil
 - al.GetEffectiv = nil
 - al.MidiGainSOFT = nil
-- [al.Bufferfv](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Bufferfv](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetInteger64vSOFT = nil
-- [al.GetBuffer3f](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetBuffer3f](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetAuxiliaryEffectSlotf = nil
 - al.AuxiliaryEffectSloti = nil
 - al.Filteri = nil
-- [al.Buffer3f](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.Buffer3f](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GenEffects = nil
 - al.AuxiliaryEffectSlotf = nil
 - al.MidiPauseSOFT = nil
 - al.GetSourcedvSOFT = nil
-- [al.GetError](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
-- [al.SourceStop](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua33)
+- [al.GetError](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
+- [al.SourceStop](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L33)(...)
 - al.GetAuxiliaryEffectSloti = nil
 - al.GetFilterfv = nil

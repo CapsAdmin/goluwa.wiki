@@ -1,9 +1,9 @@
 
 ##shared
 
-- [crypto.CRCModbus](str)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua243)
-- [crypto.CRC8](str)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua243)
-- [crypto.CRCArc](str)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua243)
-- [crypto.FCS16](str)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua243)
-- [crypto.CRC32](str)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua243)
-- [crypto.CRC16](str)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua243)
+- [crypto.CRCModbus](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua#L243)(str)
+- [crypto.CRC8](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua#L243)(str)
+- [crypto.CRCArc](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua#L243)(str)
+- [crypto.FCS16](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua#L243)(str)
+- [crypto.CRC32](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua#L243)(str)
+- [crypto.CRC16](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/crypto.lua#L243)(str)

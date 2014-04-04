@@ -16,7 +16,7 @@
 - aahh.GetPanels()
 - aahh.StringInput(msg, default, callback, check)
 - aahh.GetRegisteredPanels()
-- [aahh.IsSet](tbl, name, def)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua48)
+- [aahh.IsSet](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L48)(tbl, name, def)
 - aahh.RegisterSkin(META, name)
 - aahh.Initialize()
 - aahh.EndDraw(pnl, clip)

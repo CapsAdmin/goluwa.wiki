@@ -1,12 +1,12 @@
 
 ##shared
 
-- [sigh.DecodeString](str)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua98)
-- [sigh.EncodeString](str)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua86)
-- [sigh.Encode](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua117)
+- [sigh.DecodeString](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua#L98)(str)
+- [sigh.EncodeString](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua#L86)(str)
+- [sigh.Encode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua#L117)(...)
 - sigh.END = "\1"
-- [sigh.AddType](type, encode, decode)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua12)
-- [sigh.GetTypeFromID](id)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua109)
-- [sigh.Decode](str)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua137)
+- [sigh.AddType](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua#L12)(type, encode, decode)
+- [sigh.GetTypeFromID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua#L109)(id)
+- [sigh.Decode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua#L137)(str)
 - sigh.decimals = 5
-- [sigh.SetDecimals](num)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua78)
+- [sigh.SetDecimals](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua#L78)(num)

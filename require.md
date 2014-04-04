@@ -1,7 +1,7 @@
 
 ##shared
 
-- [require.load](name)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/procure/init.lua134)
-- [require.findchunk](name)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/procure/init.lua103)
-- [require.require_function](name, func, path)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/procure/init.lua171)
+- [require.load](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/procure/init.lua#L134)(name)
+- [require.findchunk](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/procure/init.lua#L103)(name)
+- [require.require_function](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/procure/init.lua#L171)(name, func, path)
 - require.VERSION = "0.01"

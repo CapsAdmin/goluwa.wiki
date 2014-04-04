@@ -1,9 +1,9 @@
 
 ##shared
 
-- [json.use_lpeg]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua483)
+- [json.use_lpeg](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua#L483)()
 - json.version = "dkjson 2.2"
-- [json.addnewline](state)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua116)
-- [json.quotestring](value)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua92)
-- [json.decode](str, pos, nullval)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua478)
-- [json.encode](value, state)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua251)
+- [json.addnewline](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua#L116)(state)
+- [json.quotestring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua#L92)(value)
+- [json.decode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua#L478)(str, pos, nullval)
+- [json.encode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/json.lua#L251)(value, state)

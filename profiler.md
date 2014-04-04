@@ -2,16 +2,16 @@
 ##shared
 
 - profiler.default_zone = "no zone"
-- [profiler.Restart]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua180)
-- [profiler.SetReadFileFunction](func)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua96)
+- [profiler.Restart](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua#L180)()
+- [profiler.SetReadFileFunction](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua#L96)(func)
 - profiler.dump_format = "pl\
 "
-- [profiler.SetClockFunction](func)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua90)
-- [profiler.GetZone]()(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua185)
+- [profiler.SetClockFunction](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua#L90)(func)
+- [profiler.GetZone](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua#L185)()
 - profiler.dump_depth = 10
-- [profiler.Start](zone, type)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua146)
-- [profiler.Stop](type)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua168)
+- [profiler.Start](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua#L146)(zone, type)
+- [profiler.Stop](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua#L168)(type)
 - profiler.type = "instrumental"
 - profiler.enabled = true
 - profiler.default_mode = "l"
-- [profiler.GetBenchmark](type)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua189)
+- [profiler.GetBenchmark](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/profiler.lua#L189)(type)

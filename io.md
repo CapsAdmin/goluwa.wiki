@@ -8,7 +8,7 @@
 - io.output(...)
 - io.open(...)
 - io.close(...)
-- [io.write](...)(https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua156)
+- [io.write](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L156)(...)
 - io.popen(...)
 - io.flush(...)
 - io.type(...)
