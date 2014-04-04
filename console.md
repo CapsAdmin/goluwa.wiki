@@ -1,21 +1,34 @@
 
-#console
+##shared
 
-- console.Capture(func)
-- console.RemoveServerCommand(command)
+- console.GetCurrentLine()
 - console.SetVariable(name, value)
-- console.RunCommand(cmd)
 - console.GetCommands()
+- console.RemoveCommand(cmd, callback)
+- console.ClearInput(str)
+- console.ColorPrint(str)
+- console.InsertChar(char)
+- console.HandleChar(char)
+- console.Color(i, str)
+- console.CallCommand(cmd, line)
+- console.Capture(func)
+- console.RunCommand(cmd)
+- console.scroll_index = 11
+- console.HandleKey(key)
 - console.StartCapture()
+- console.Scroll(offset)
 - console.EndCapture()
 - console.CreateVariable(name, def, callback)
+- console.RemoveServerCommand(command)
 - console.AddServerCommand(command, callback)
-- console.GetVariable(var, def)
-- console.AddCommand(cmd, callback)
+- console.GetActiveKey()
+- console.ReloadVariables()
 - console.cvar_file_name = "%DATA%/cvars.txt"
-- console.RemoveCommand(cmd, callback)
 - console.RunString(line, skip_lua)
+- console.AddCommand(cmd, callback, help)
+- console.InitializeCurses()
+- console.GetVariable(var, def)
 - console.ParseCommandArgs(line)
 - console.Exec(cfg)
-- console.CallCommand(cmd, line)
-- console.ReloadVariables()
+- console.ClearWindow()
+- console.curses_init = true

@@ -1,5 +1,5 @@
 
-#glu
+##shared
 
 - glu.BeginCurve(...)
 - glu.Sphere(...)

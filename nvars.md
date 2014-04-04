@@ -1,5 +1,5 @@
 
-#nvars
+##shared
 
 - nvars.CreateObject(env)
 - nvars.Set(key, value, env, ply)

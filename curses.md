@@ -1,6 +1,4 @@
 
-#curses
+##shared
 
-- curses.ColorPrint(str)
-- curses.GetActiveKey()
-- curses.Clear()
+- curses.freeconsole()

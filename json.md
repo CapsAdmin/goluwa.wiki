@@ -1,5 +1,5 @@
 
-#json
+##shared
 
 - json.use_lpeg()
 - json.version = "dkjson 2.2"

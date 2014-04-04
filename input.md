@@ -1,19 +1,17 @@
 
-#input
+##shared
 
 - input.WasConsoleCharPressed(self, key)
 - input.SetupAccessorFunctions(tbl, name, up_id, down_id)
 - input.IsConsoleKeyDown(self)
-- input.GetMousePos()
 - input.WasConsoleKeyPressed(self, key)
 - input.Bind(key, cmd)
 - input.Command(line, key)
 - input.GetMouseUpTime(self, key)
-- input.SetMousePos(pos)
 - input.GetConsoleKeyDownTime(self, key)
 - input.IsMouseDown(self)
+- input.DisableFocus = false
 - input.IsConsoleCharDown(self)
-- input.mouse_trapped = true
 - input.Initialize()
 - input.GetConsoleKeyUpTime(self, key)
 - input.GetConsoleCharDownTime(self, key)
@@ -23,12 +21,8 @@
 - input.IsKeyDown(self)
 - input.GetMouseDownTime(self, key)
 - input.WasMousePressed(self, key)
-- input.SetupInputEvent(name)
-- input.GetMouseDelta()
 - input.GetConsoleCharUpTime(self, key)
-- input.SetMouseTrapped(b)
-- input.ShowCursor(b)
-- input.mouse_delta = nil
+- input.SetupInputEvent(name)
 - input.Call(key, press)
 - input.GetKeyUpTime(self, key)
 - input.PressedThreshold = 0.2

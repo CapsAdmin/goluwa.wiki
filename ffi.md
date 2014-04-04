@@ -1,5 +1,5 @@
 
-#ffi
+##shared
 
 - ffi.new(...)
 - ffi.cast(...)

@@ -1,5 +1,5 @@
 
-#glw
+##shared
 
 - glw.OnWindowClose(params)
 - glw.SetWindowSize(x, y)

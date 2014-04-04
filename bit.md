@@ -1,5 +1,5 @@
 
-#bit
+##shared
 
 - bit.rol(...)
 - bit.rshift(...)

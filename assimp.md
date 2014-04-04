@@ -1,0 +1,34 @@
+
+##shared
+
+- assimp.ImportFileFromMemory = nil
+- assimp.ImportFileExWithProperties = nil
+- assimp.ImportFile = nil
+- assimp.ApplyPostProcessing = nil
+- assimp.lib = nil
+- assimp.ImportFileEx(path, flags, flip_normals, uv_mult)
+- assimp.DetachAllLogStreams = nil
+- assimp.ReleaseExportBlob = nil
+- assimp.ExportSceneToBlob = nil
+- assimp.ImportFileFromMemoryWithProperties = nil
+- assimp.SetImportPropertyFloat = nil
+- assimp.GetMemoryRequirements = nil
+- assimp.GetExtensionList = nil
+- assimp.IsExtensionSupported = nil
+- assimp.ExportSceneEx = nil
+- assimp.ExportScene = nil
+- assimp.DecomposeMatrix = nil
+- assimp.GetExportFormatCount = nil
+- assimp.GetExportFormatDescription = nil
+- assimp.CopyScene = nil
+- assimp.EnableVerboseLogging = nil
+- assimp.CreateQuaternionFromMatrix = nil
+- assimp.SetImportPropertyString = nil
+- assimp.SetImportPropertyInteger = nil
+- assimp.GetPredefinedLogStream = nil
+- assimp.AttachLogStream = nil
+- assimp.CreatePropertyStore = nil
+- assimp.ReleasePropertyStore = nil
+- assimp.ReleaseImport = nil
+- assimp.DetachLogStream = nil
+- assimp.GetErrorString = nil

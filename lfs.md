@@ -1,5 +1,5 @@
 
-#lfs
+##shared
 
 - lfs._DESCRIPTION = "LuaFileSystem is a Lua library developed to complement the set of functions related to file systems offered by the standard Lua distribution"
 - lfs.lock(...)

@@ -1,14 +1,17 @@
 
-#class
+##shared
 
+- class.SetupLib(tbl, type, base)
 - class.RemoveField(tbl, name)
+- class.EndStorableProperties()
+- class.SetupSerializing(lib)
 - class.IsSet(tbl, name, def)
 - class.SetupParentingSystem(META)
-- class.Create(type_name, class_name)
-- class.HandleBaseField(META, var)
-- class.SetupLib(tbl, type, base)
+- class.StartStorableProperties()
 - class.Copy(obj, skip_meta)
-- class.Register(META, type_name, name)
+- class.HandleBaseField(META, var)
+- class.Create(type_name, class_name)
+- class.GetAll(type_name, class_name)
 - class.GetSet(tbl, name, def)
-- class.GetAll(type_name)
+- class.Register(META, type_name, name)
 - class.Get(type_name, class_name)

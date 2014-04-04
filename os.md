@@ -1,9 +1,9 @@
 
-#os
+##shared
 
 - os.execute(...)
 - os.rename(...)
-- os.setlocale(...)
+- os.setlocale(loc, mode)
 - os.datetable(a)
 - os.prettydate(t)
 - os.getenv(...)

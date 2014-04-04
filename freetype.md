@@ -1,5 +1,5 @@
 
-#freetype
+##shared
 
 - freetype.BitmapDone(...)
 - freetype.ReferenceFace(...)
@@ -25,6 +25,7 @@
 - freetype.OutlineDoneInternal(...)
 - freetype.DivFix(...)
 - freetype.OutlineEmboldenXY(...)
+- freetype.debug = true
 - freetype.DoneFace(...)
 - freetype.AttachFile(...)
 - freetype.LoadChar(...)

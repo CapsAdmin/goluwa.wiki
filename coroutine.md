@@ -1,5 +1,5 @@
 
-#coroutine
+##shared
 
 - coroutine.yield(...)
 - coroutine.wrap(...)

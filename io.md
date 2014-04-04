@@ -1,5 +1,5 @@
 
-#io
+##shared
 
 - io.input(...)
 - io.stdin = nil

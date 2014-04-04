@@ -1,44 +1,81 @@
 
-#render
+##shared
 
-- render.current_program = 6
-- render.PushMatrix(p, a, s)
-- render.SetTexture(id, channel, location)
-- render.b = 255
-- render.Start(window)
-- render.r = 255
-- render.view_matrix = nil
-- render.Create3DVBO(data)
-- render.PopMatrix()
-- render.g = 255
-- render.EndList()
-- render.w = 1280
+- render.EnableGBuffer(b)
+- render.DrawScene(window, dt)
+- render.gbuffer_enabled = true
+- render.GetProjectionMatrix3D()
+- render.GetAdditive(b)
+- render.GetScreenSize()
+- render.CreateWindow(width, height, title)
+- render.CreateModel(path, flags)
+- render.SetClearColor(r, g, b, a)
+- render.LoadIdentity()
+- render.End2D()
+- render.Uniform1f(_1, _2)
+- render.GetWhiteTexture()
+- render.GetViewMatrix2D()
+- render.delta = 0.00038426905716449
+- render.DrawDeffered(w, h)
+- render.Uniform2f(_1, _2, _3)
+- render.CreateVertexBufferForSuperShader(mat, tbl)
+- render.Rotate(a, x, y, z)
 - render.SetViewport(x, y, w, h)
 - render.End()
 - render.Clear(flag)
-- render.Draw3DVBO(vbo)
-- render.Start3D(pos, ang, fov, nearz, farz, ratio)
-- render.Initialize(w, h)
-- render.DrawScreenQuad()
-- render.SetProgram(id)
-- render.Start2D(x, y, w, h)
-- render.vbo_3d_program = 6
-- render.cam_pos = nil
-- render.SetMatrixMode(type)
-- render.frame = 12975
-- render.SetPerspective(fov, nearz, farz, ratio)
-- render.fov = 75
-- render.projection_matrix = nil
-- render.h = 720
-- render.a = 255
-- render.BindList(id)
-- render.farz = 32000
-- render.BeginList(override)
-- render.nearz = 0.1
-- render.CreateShader(type, source)
-- render.vbo_2d_program = 3
-- render.Create2DVBO(data)
-- render.Draw2DVBO(vbo)
+- render.CreateMesh2D(data)
+- render.GetCamFOV()
+- render.GetErrorTexture()
+- render.SetupView3D(pos, ang, fov)
 - render.ReadPixels(x, y, w, h)
+- render.CreateImage(path, format)
+- render.ScissorRect(x, y, w, h)
+- render.EnableDebug(b)
+- render.PushWorldMatrix(pos, ang, scale)
+- render.SetupView2D(pos, ang, zoom)
+- render.CreateShader(type, source)
+- render.top_left = true
+- render.GetBlackTexture()
+- render.PushWorldMatrixEx(mat)
 - render.CreateProgram(...)
-- render.SetTextureFiltering()
+- render.InitializeDeffered()
+- render.GetPVWMatrix3D()
+- render.Uniform4f(_1, _2, _3, _4, _5)
+- render.GetLoadingTexture()
+- render.current_program = 5
+- render.FindTextureFromSuffix(path)
+- render.GetWorldMatrix()
+- render.BindArrayBuffer(id)
+- render.frame = 73297
+- render.w = 800
+- render.BindVertexArray(id)
+- render.h = 600
+- render.CheckSupport(func)
+- render.UniformMatrix4fv(_1, _2, _3, _4)
+- render.End3D()
+- render.Start3D(pos, ang, fov, nearz, farz)
+- render.Uniform3f(_1, _2, _3, _4)
+- render.OnError(source, type, id, severity, message)
+- render.GetVersion()
+- render.Initialize(w, h, window)
+- render.DrawMatrix(x, y, m, name)
+- render.CreateMesh3D(data)
+- render.CreateSuperShader(shader_id, data, base)
+- render.Shutdown()
+- render.Start2D(x, y, w, h)
+- render.BindTexture(tex, location, channel)
+- render.GetPVWMatrix2D()
+- render.GetCamAng()
+- render.GetProjectionMatrix2D()
+- render.UseProgram(id)
+- render.Scale(x, y, z)
+- render.Uniform1i(_1, _2)
+- render.PopWorldMatrix()
+- render.Translate(x, y, z)
+- render.SetAdditive(b)
+- render.GetViewMatrix3D()
+- render.GetCamPos()
+- render.GetFrameNumber()
+- render.CreateTexture(width, height, buffer, format)
+- render.Start(window)
+- render.CreateFrameBuffer(width, height, format)

@@ -1,0 +1,139 @@
+
+##shared
+
+- al.Enable(...)
+- al.GetInteger64SOFT = nil
+- al.Buffer3i(...)
+- al.IsBuffer(...)
+- al.SourceRewind(...)
+- al.GetBufferi(...)
+- al.GenSources(...)
+- al.BufferData(...)
+- al.GetEffecti = nil
+- al.IsAuxiliaryEffectSlot = nil
+- al.MidiSoundfontSOFT = nil
+- al.SourcePlay(...)
+- al.Disable(...)
+- al.Bufferi(...)
+- al.GetDouble(...)
+- al.GetIntegerv(...)
+- al.IsSource(...)
+- al.DeleteBuffers(...)
+- al.GenFilters = nil
+- al.GetListeneri(...)
+- al.GetEnumValue(...)
+- al.GetFilterf = nil
+- al.MidiEventSOFT = nil
+- al.SourcedSOFT = nil
+- al.Effectf = nil
+- al.GetListeneriv(...)
+- al.Effectfv = nil
+- al.GetListenerfv(...)
+- al.Listener3f(...)
+- al.GetBufferf(...)
+- al.DeleteSources(...)
+- al.GenAuxiliaryEffectSlo()
+- al.MidiSoundfontvSOFT = nil
+- al.GetSourcedSOFT = nil
+- al.IsFilter = nil
+- al.Bufferf(...)
+- al.Filterfv = nil
+- al.GenFilte()
+- al.GetAuxiliaryEffectSlotiv = nil
+- al.Listener3i(...)
+- al.Listenerf(...)
+- al.Filterf = nil
+- al.DistanceModel(...)
+- al.Listeneri(...)
+- al.MidiResetSOFT = nil
+- al.GenAuxiliaryEffectSlots = nil
+- al.SpeedOfSound(...)
+- al.GenBuffer()
+- al.IsBufferFormatSupportedSOFT = nil
+- al.Sourcef(...)
+- al.GetSource3dSOFT = nil
+- al.GetFloatv(...)
+- al.IsSoundfontSOFT = nil
+- al.MidiStopSOFT = nil
+- al.GenEffect()
+- al.GenFilter()
+- al.GetSourceiv(...)
+- al.DeleteFilters = nil
+- al.SourceRewindv(...)
+- al.SourcePause(...)
+- al.SourceQueueBuffers(...)
+- al.GetBooleanv(...)
+- al.MidiSysExSOFT = nil
+- al.AuxiliaryEffectSlotfv = nil
+- al.Effecti = nil
+- al.GetEffectf = nil
+- al.MidiPlaySOFT = nil
+- al.GenSourc()
+- al.GetString(...)
+- al.IsExtensionPresent(...)
+- al.AuxiliaryEffectSlotiv = nil
+- al.Sourcei(...)
+- al.debug = true
+- al.GetDoublev(...)
+- al.GetFloat(...)
+- al.GetBoolean(...)
+- al.GenSource()
+- al.DopplerVelocity(...)
+- al.SourcedvSOFT = nil
+- al.GetListener3i(...)
+- al.GetEffectfv = nil
+- al.GetListener3f(...)
+- al.GetSourcei(...)
+- al.Source3f(...)
+- al.Sourcefv(...)
+- al.DeleteEffects = nil
+- al.GetProcAddress(...)
+- al.GetSource3f(...)
+- al.Effectiv = nil
+- al.GetInteger(...)
+- al.GetBufferfv(...)
+- al.Filteriv = nil
+- al.GetSource3i(...)
+- al.DeleteAuxiliaryEffectSlots = nil
+- al.Source3i(...)
+- al.SourceUnqueueBuffers(...)
+- al.Listeneriv(...)
+- al.DopplerFactor(...)
+- al.Sourceiv(...)
+- al.SourcePlayv(...)
+- al.BufferSamplesSOFT = nil
+- al.GetFilteriv = nil
+- al.IsEnabled(...)
+- al.SourcePausev(...)
+- al.GetSourcef(...)
+- al.IsEffect = nil
+- al.Bufferiv(...)
+- al.GenAuxiliaryEffectSlot()
+- al.Listenerfv(...)
+- al.GetListenerf(...)
+- al.GetSourcefv(...)
+- al.LoadSoundfontSOFT = nil
+- al.SourceStopv(...)
+- al.GetBufferiv(...)
+- al.GenBuffers(...)
+- al.GetFilteri = nil
+- al.GetBuffer3i(...)
+- al.GetAuxiliaryEffectSlotfv = nil
+- al.Source3dSOFT = nil
+- al.GetEffectiv = nil
+- al.MidiGainSOFT = nil
+- al.Bufferfv(...)
+- al.GetInteger64vSOFT = nil
+- al.GetBuffer3f(...)
+- al.GetAuxiliaryEffectSlotf = nil
+- al.AuxiliaryEffectSloti = nil
+- al.Filteri = nil
+- al.Buffer3f(...)
+- al.GenEffects = nil
+- al.AuxiliaryEffectSlotf = nil
+- al.MidiPauseSOFT = nil
+- al.GetSourcedvSOFT = nil
+- al.GetError(...)
+- al.SourceStop(...)
+- al.GetAuxiliaryEffectSloti = nil
+- al.GetFilterfv = nil

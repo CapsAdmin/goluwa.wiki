@@ -1,5 +1,5 @@
 
-#sigh
+##shared
 
 - sigh.DecodeString(str)
 - sigh.EncodeString(str)

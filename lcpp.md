@@ -1,5 +1,5 @@
 
-#lcpp
+##shared
 
 - lcpp.FAST = false
 - lcpp.LCPP_LUA = false

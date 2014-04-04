@@ -1,5 +1,5 @@
 
-#socket
+##shared
 
 - socket.__unload(...)
 - socket.choose(table)

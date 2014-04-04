@@ -1,5 +1,5 @@
 
-#msgpack
+##shared
 
 - msgpack.SetFloatingPointType(t)
 - msgpack.Encode(...)

@@ -1,5 +1,5 @@
 
-#easylua
+##shared
 
 - easylua.Start(ply)
 - easylua.RunLua(ply, code, env_name, print_error)

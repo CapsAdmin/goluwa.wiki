@@ -1,0 +1,37 @@
+
+##shared
+
+- soundfile.ReadShort = nil
+- soundfile.ReadInt = nil
+- soundfile.ReadFramesShort = nil
+- soundfile.Error = nil
+- soundfile.Close = nil
+- soundfile.OpenVirtual = nil
+- soundfile.WriteSync = nil
+- soundfile.ReadFloat = nil
+- soundfile.WriteRaw = nil
+- soundfile.VersionString = nil
+- soundfile.SetString = nil
+- soundfile.ReadFramesDouble = nil
+- soundfile.WritefShort = nil
+- soundfile.ReadRaw = nil
+- soundfile.StringError = nil
+- soundfile.GetString = nil
+- soundfile.WriteDouble = nil
+- soundfile.ReadFramesInt = nil
+- soundfile.Open = nil
+- soundfile.ErrorNumber = nil
+- soundfile.WritefFloat = nil
+- soundfile.FormatCheck = nil
+- soundfile.ReadFramesFloat = nil
+- soundfile.OpenFileDescriptor = nil
+- soundfile.Seek = nil
+- soundfile.WritefInt = nil
+- soundfile.Command = nil
+- soundfile.ReadDouble = nil
+- soundfile.ErrorString = nil
+- soundfile.Perror = nil
+- soundfile.WriteShort = nil
+- soundfile.WritefDouble = nil
+- soundfile.WriteInt = nil
+- soundfile.WriteFloat = nil

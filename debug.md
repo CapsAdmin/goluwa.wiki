@@ -1,16 +1,18 @@
 
-#debug
+##shared
 
+- debug.openscript(lua_script, line)
 - debug.setupvalue(...)
 - debug.stepin()
 - debug.getregistry(...)
-- debug.logcalls(b)
-- debug.dumpcall(clr_print)
+- debug.logcalls(b, type)
+- debug.dumpcall(level, line, info_match)
 - debug.getparamsx(func)
+- debug.getparams(func)
 - debug.traceback(...)
 - debug.setlocal(...)
-- debug.getparams(func)
 - debug.trace()
+- debug.openfunction(func, line)
 - debug.getfenv(...)
 - debug.getlocal(...)
 - debug.upvaluejoin(...)

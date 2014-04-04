@@ -1,9 +1,9 @@
 
-#addons
+##shared
 
-- addons.LoadAll()
-- addons.GetInfo(addon)
 - addons.GetAll()
-- addons.Root = "addons/"
+- addons.Reload()
+- addons.GetInfo(addon)
+- addons.LoadAll()
 - addons.AutorunAll(folder)
 - addons.SortAfterPriority()

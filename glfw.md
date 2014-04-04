@@ -1,5 +1,5 @@
 
-#glfw
+##shared
 
 - glfw.GetVersionString = nil
 - glfw.WindowHint = nil
@@ -13,7 +13,7 @@
 - glfw.MouseToString(num)
 - glfw.SetCursorEnterCallback = nil
 - glfw.SetCharCallback = nil
-- glfw.GetMonitorPhysicalSize = nil
+- glfw.Terminate = nil
 - glfw.SetCursorPos = nil
 - glfw.GetGammaRamp = nil
 - glfw.GetVideoMode = nil
@@ -26,21 +26,20 @@
 - glfw.GetVideoModes = nil
 - glfw.SetWindowSize = nil
 - glfw.GetMouseButton = nil
-- glfw.SetCursorPosCallback = nil
+- glfw.SetMouseButtonCallback = nil
 - glfw.SetWindowIconifyCallback = nil
 - glfw.GetWindowUserPointer = nil
-- glfw.SetErrorCallback = nil
+- glfw.SetDropCallback = nil
 - glfw.SetWindowFocusCallback = nil
-- glfw.header = "typedef struct GLFWmonitor GLFWmonitor;\
+- glfw.header = "typedef void (*GLFWglproc)(void);\
+typedef struct GLFWmonitor GLFWmonitor;\
 typedef struct GLFWwindow GLFWwindow;\
-\
-typedef void (* GLFWglproc)(void);\
 typedef void (* GLFWerrorfun)(int,const char*);\
 typedef void (* GLFWwindowposfun)(GLFWwindow*,int,int);\
 typedef void (* GLFWwindowsizefun)(GLFWwindow*,int,int);\
 typedef void (* GLFWwindowclosefun)(GLFWwindow*);\
 typedef void (* GLFWwindowrefreshfun)(GLFWwindow*);\
-typedef void (* GLFWwindowfocusfun)(GLFWwindow*,bool);\
+typedef void (* GLFWwindowfocusfun)(GLFWwindow*,int);\
 typedef void (* GLFWwindowiconifyfun)(GLFWwindow*,int);\
 typedef void (* GLFWframebuffersizefun)(GLFWwindow*,int,int);\
 typedef void (* GLFWmousebuttonfun)(GLFWwindow*,int,int,int);\
@@ -49,41 +48,31 @@ typedef void (* GLFWcursorenterfun)(GLFWwindow*,int);\
 typedef void (* GLFWscrollfun)(GLFWwindow*,double,double);\
 typedef void (* GLFWkeyfun)(GLFWwindow*,int,int,int,int);\
 typedef void (* GLFWcharfun)(GLFWwindow*,unsigned int);\
+typedef void (* GLFWdropfun)(GLFWwindow*,int,const char**);\
 typedef void (* GLFWmonitorfun)(GLFWmonitor*,int);\
-\
-GLFWkeyfun glfwSetKeyCallback(GLFWwindow* window, GLFWkeyfun cbfun);\
-GLFWcharfun glfwSetCharCallback(GLFWwindow* window, GLFWcharfun cbfun);\
-GLFWmousebuttonfun glfwSetMouseButtonCallback(GLFWwindow* window, GLFWmousebuttonfun cbfun);\
-GLFWcursorposfun glfwSetCursorPosCallback(GLFWwindow* window, GLFWcursorposfun cbfun);\
-GLFWcursorenterfun glfwSetCursorEnterCallback(GLFWwindow* window, GLFWcursorenterfun cbfun);\
-GLFWerrorfun glfwSetErrorCallback(GLFWerrorfun cbfun);\
-GLFWwindowposfun glfwSetWindowPosCallback(GLFWwindow* window, GLFWwindowposfun cbfun);\
-GLFWwindowsizefun glfwSetWindowSizeCallback(GLFWwindow* window, GLFWwindowsizefun cbfun);\
-GLFWwindowclosefun glfwSetWindowCloseCallback(GLFWwindow* window, GLFWwindowclosefun cbfun);\
-GLFWwindowrefreshfun glfwSetWindowRefreshCallback(GLFWwindow* window, GLFWwindowrefreshfun cbfun);\
-GLFWwindowfocusfun glfwSetWindowFocusCallback(GLFWwindow* window, GLFWwindowfocusfun cbfun);\
-GLFWwindowiconifyfun glfwSetWindowIconifyCallback(GLFWwindow* window, GLFWwindowiconifyfun cbfun);\
-GLFWframebuffersizefun glfwSetFramebufferSizeCallback(GLFWwindow* window, GLFWframebuffersizefun cbfun);\
-GLFWscrollfun glfwSetScrollCallback(GLFWwindow* window, GLFWscrollfun cbfun);\
-\
-typedef struct { int width; int height;\
-\9int redBits;\
-\9int greenBits;\
-\9int blueBits;\
-\9int refreshRate;\
+typedef struct GLFWvidmode\
+{\
+    int width;\
+    int height;\
+    int redBits;\
+    int greenBits;\
+    int blueBits;\
+    int refreshRate;\
 } GLFWvidmode;\
 \
-typedef struct {\
-\9unsigned short* red;\
-\9unsigned short* green;\
-\9unsigned short* blue;\
-\9unsigned int size;\
+typedef struct GLFWgammaramp\
+{\
+    unsigned short* red;\
+    unsigned short* green;\
+    unsigned short* blue;\
+    unsigned int size;\
 } GLFWgammaramp;\
 \
 int glfwInit(void);\
 void glfwTerminate(void);\
 void glfwGetVersion(int* major, int* minor, int* rev);\
 const char* glfwGetVersionString(void);\
+GLFWerrorfun glfwSetErrorCallback(GLFWerrorfun cbfun);\
 GLFWmonitor** glfwGetMonitors(int* count);\
 GLFWmonitor* glfwGetPrimaryMonitor(void);\
 void glfwGetMonitorPos(GLFWmonitor* monitor, int* xpos, int* ypos);\
@@ -115,14 +104,29 @@ GLFWmonitor* glfwGetWindowMonitor(GLFWwindow* window);\
 int glfwGetWindowAttrib(GLFWwindow* window, int attrib);\
 void glfwSetWindowUserPointer(GLFWwindow* window, void* pointer);\
 void* glfwGetWindowUserPointer(GLFWwindow* window);\
+GLFWwindowposfun glfwSetWindowPosCallback(GLFWwindow* window, GLFWwindowposfun cbfun);\
+GLFWwindowsizefun glfwSetWindowSizeCallback(GLFWwindow* window, GLFWwindowsizefun cbfun);\
+GLFWwindowclosefun glfwSetWindowCloseCallback(GLFWwindow* window, GLFWwindowclosefun cbfun);\
+GLFWwindowrefreshfun glfwSetWindowRefreshCallback(GLFWwindow* window, GLFWwindowrefreshfun cbfun);\
+GLFWwindowfocusfun glfwSetWindowFocusCallback(GLFWwindow* window, GLFWwindowfocusfun cbfun);\
+GLFWwindowiconifyfun glfwSetWindowIconifyCallback(GLFWwindow* window, GLFWwindowiconifyfun cbfun);\
+GLFWframebuffersizefun glfwSetFramebufferSizeCallback(GLFWwindow* window, GLFWframebuffersizefun cbfun);\
 void glfwPollEvents(void);\
 void glfwWaitEvents(void);\
+void glfwPostEmptyEvent(void);\
 int glfwGetInputMode(GLFWwindow* window, int mode);\
 void glfwSetInputMode(GLFWwindow* window, int mode, int value);\
 int glfwGetKey(GLFWwindow* window, int key);\
 int glfwGetMouseButton(GLFWwindow* window, int button);\
 void glfwGetCursorPos(GLFWwindow* window, double* xpos, double* ypos);\
 void glfwSetCursorPos(GLFWwindow* window, double xpos, double ypos);\
+GLFWkeyfun glfwSetKeyCallback(GLFWwindow* window, GLFWkeyfun cbfun);\
+GLFWcharfun glfwSetCharCallback(GLFWwindow* window, GLFWcharfun cbfun);\
+GLFWmousebuttonfun glfwSetMouseButtonCallback(GLFWwindow* window, GLFWmousebuttonfun cbfun);\
+GLFWcursorposfun glfwSetCursorPosCallback(GLFWwindow* window, GLFWcursorposfun cbfun);\
+GLFWcursorenterfun glfwSetCursorEnterCallback(GLFWwindow* window, GLFWcursorenterfun cbfun);\
+GLFWscrollfun glfwSetScrollCallback(GLFWwindow* window, GLFWscrollfun cbfun);\
+GLFWdropfun glfwSetDropCallback(GLFWwindow* window, GLFWdropfun cbfun);\
 int glfwJoystickPresent(int joy);\
 const float* glfwGetJoystickAxes(int joy, int* count);\
 const unsigned char* glfwGetJoystickButtons(int joy, int* count);\
@@ -150,36 +154,38 @@ GLFWglproc glfwGetProcAddress(const char* procname);\
 - glfw.SetClipboardString = nil
 - glfw.DefaultWindowHints = nil
 - glfw.SetInputMode = nil
+- glfw.EnumToString(num)
 - glfw.GetProcAddress = nil
-- glfw.RestoreWindow = nil
 - glfw.ExtensionSupported = nil
+- glfw.RestoreWindow = nil
+- glfw.SetErrorCallback = nil
 - glfw.WaitEvents = nil
-- glfw.PollEvents = nil
 - glfw.SetTime = nil
+- glfw.GetTime = nil
 - glfw.GetVersion()
 - glfw.SetWindowPos = nil
 - glfw.GetWindowMonitor = nil
-- glfw.GetTime = nil
 - glfw.GetClipboardString = nil
-- glfw.SetWindowShouldClose = nil
 - glfw.GetJoystickName = nil
+- glfw.SetWindowShouldClose = nil
+- glfw.SetCursorPosCallback = nil
 - glfw.GetJoystickAxes = nil
-- glfw.EnumToString(num)
+- glfw.GetInputMode = nil
+- glfw.WindowShouldClose = nil
 - glfw.GetMonitorPos = nil
-- glfw.Terminate = nil
-- glfw.SetMouseButtonCallback = nil
-- glfw.SetWindowTitle = nil
+- glfw.PollEvents = nil
+- glfw.IconifyWindow = nil
 - glfw.GetWindowPos = nil
 - glfw.JoystickPresent = nil
 - glfw.SetWindowPosCallback = nil
-- glfw.SetWindowSizeCallback = nil
+- glfw.SetWindowTitle = nil
 - glfw.GetCurrentContext = nil
-- glfw.WindowShouldClose = nil
+- glfw.SetWindowSizeCallback = nil
 - glfw.GetCursorPos = nil
 - glfw.GetFramebufferSize = nil
 - glfw.DestroyWindow = nil
 - glfw.HideWindow = nil
-- glfw.IconifyWindow = nil
+- glfw.PostEmptyEvent = nil
 - glfw.SetWindowRefreshCallback = nil
 - glfw.GetWindowSize = nil
-- glfw.GetInputMode = nil
+- glfw.GetMonitorPhysicalSize = nil
