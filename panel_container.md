@@ -1,0 +1,9 @@
+- container.Base = "grid"
+- [container:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/container.lua#L8)(self)
+- container.TypeBase = "base"
+- [container:SetCollapse](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/container.lua#L18)(self, b)
+- container.ClassName = "container"
+- [container:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/container.lua#L28)(self)
+- container.Type = "panel"
+- container.Collapse = false
+- [container:GetCollapse](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)

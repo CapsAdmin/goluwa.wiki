@@ -1,0 +1,23 @@
+- scrollable.YScroll = true
+- scrollable.XScroll = true
+- [scrollable:GetXScroll](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [scrollable:GetScrollFraction](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [scrollable:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/scrollable.lua#L145)(self)
+- scrollable.Type = "panel"
+- [scrollable:SetYScroll](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/scrollable.lua#L71)(self, b)
+- [scrollable:OnMouseInput](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/scrollable.lua#L205)(self, key, press)
+- [scrollable:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/scrollable.lua#L11)(self)
+- scrollable.ScrollWidth = 50
+- [scrollable:OnMouseMove](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/scrollable.lua#L28)(self, pos, inside)
+- [scrollable:SetPanel](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/scrollable.lua#L22)(self, pnl)
+- [scrollable:GetScrollHeight](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- scrollable.ClassName = "scrollable"
+- [scrollable:SetScrollFraction](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/scrollable.lua#L137)(self, vec)
+- scrollable.TypeBase = "base"
+- [scrollable:GetScrollWidth](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [scrollable:GetYScroll](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [scrollable:SetScrollWidth](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- scrollable.ScrollFraction = nil
+- [scrollable:SetXScroll](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/scrollable.lua#L105)(self, b)
+- scrollable.ScrollHeight = 50
+- [scrollable:SetScrollHeight](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)

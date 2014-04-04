@@ -1,0 +1,30 @@
+- [label:GetTextOffset](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [label:SetShadowSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [label:SetTextOffset](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- label.TypeBase = "base"
+- [label:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/label.lua#L48)(self)
+- [label:GetResizeTextWithPanel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [label:SetShadowDir](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [label:SizeToText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/label.lua#L30)(self)
+- [label:SetFont](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/label.lua#L19)(self, font)
+- [label:GetShadowBlur](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [label:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/label.lua#L37)(self, str)
+- [label:GetShadowDir](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- label.IgnoreMouse = true
+- [label:GetAlignNormal](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- label.ResizeTextWithPanel = true
+- label.AlignNormal = nil
+- [label:GetFont](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L33)(self, var)
+- [label:SetAlignNormal](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- label.Type = "panel"
+- label.TextOffset = nil
+- [label:SetIgnoreMouse](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [label:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/label.lua#L44)(self)
+- [label:SetResizeTextWithPanel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- label.ClassName = "label"
+- [label:GetShadowSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- label.Font = "default"
+- [label:GetIgnoreMouse](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [label:GetText](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L33)(self, var)
+- [label:SetShadowBlur](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- label.Text = ""

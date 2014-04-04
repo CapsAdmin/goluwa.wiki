@@ -1,0 +1,10 @@
+- labeled_checkbox.Type = "panel"
+- [labeled_checkbox:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L41)(self)
+- labeled_checkbox.TypeBase = "base"
+- [labeled_checkbox:SetValue](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L51)(self, bool)
+- labeled_checkbox.ClassName = "labeled_checkbox"
+- labeled_checkbox.Value = false
+- [labeled_checkbox:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L57)(self, str)
+- [labeled_checkbox:GetValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [labeled_checkbox:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L61)(self, parent, size)
+- [labeled_checkbox:OnValueChanged](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L74)(self, val)

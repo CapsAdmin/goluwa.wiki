@@ -1,0 +1,13 @@
+- [frame:GetTitle](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L33)(self, var)
+- [frame:CanDrag](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L18)(self, button, press, pos)
+- frame.Type = "panel"
+- frame.Base = "draggable"
+- frame.TypeBase = "base"
+- [frame:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L24)(self)
+- [frame:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L47)(self)
+- frame.ClassName = "frame"
+- [frame:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L55)(self)
+- [frame:SetTitle](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L11)(self, str)
+- [frame:OnPostDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L51)(self)
+- [frame:OnClose](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L43)(self)
+- frame.Title = "no title"

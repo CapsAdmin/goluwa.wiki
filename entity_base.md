@@ -1,0 +1,41 @@
+- [base:BuildParentList](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L502)(self)
+- [base:GetChildren](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L391)(self)
+- [base:SetScale](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [base:GetPos](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [base:__init](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/base_entity.lua#L16)(self)
+- [base:GetRoot](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L472)(self)
+- [base:HasChild](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L448)(self, obj)
+- [base:OnParent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L384)()
+- [base:OnChildAdd](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L385)()
+- [base:SetAngles](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [base:SetID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- base.Type = "entity"
+- [base:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/base_entity.lua#L68)()
+- base.TypeBase = "base"
+- base.ClassName = "base"
+- base.ID = 0
+- [base:OnUnParent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L386)()
+- [base:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/base_entity.lua#L34)(self)
+- [base:GetAngles](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [base:RemoveChildren](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L482)(self)
+- [base:GetScale](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [base:SetParent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L395)(self, var)
+- [base:Create](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/base_entity.lua#L62)(self, class_name)
+- [base:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/base_entity.lua#L36)(self, now)
+- [base:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/base_entity.lua#L24)(self)
+- [base:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/base_entity.lua#L28)(self, key)
+- [base:UnParent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L492)(self)
+- [base:GetSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [base:HasChildren](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L444)(self)
+- [base:SetSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- base.Angles = nil
+- [base:SetPos](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [base:GetID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- base.Scale = nil
+- [base:HasParent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L440)(self)
+- base.Pos = nil
+- base.Size = 1
+- [base:SortChildren](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L431)(self)
+- [base:UnparentChild](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L457)(self, var)
+- [base:GetParent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [base:AddChild](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L404)(self, var)

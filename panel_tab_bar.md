@@ -1,0 +1,7 @@
+- [tab_bar:SelectTab](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L94)(self, title)
+- tab_bar.TypeBase = "base"
+- [tab_bar:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L89)(self)
+- tab_bar.Type = "panel"
+- tab_bar.ClassName = "tab_bar"
+- [tab_bar:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L73)(self)
+- [tab_bar:AddTab](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L114)(self, title, fill_pnl)

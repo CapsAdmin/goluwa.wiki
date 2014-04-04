@@ -1,0 +1,14 @@
+- tab_bar_button.Type = "panel"
+- [tab_bar_button:SetAlignNormal](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L29)(self)
+- tab_bar_button.Base = "button"
+- tab_bar_button.TypeBase = "base"
+- [tab_bar_button:SetTexture](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L33)(self, tex)
+- [tab_bar_button:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L51)(self)
+- [tab_bar_button:SetFont](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L47)(self, name)
+- tab_bar_button.ClassName = "tab_bar_button"
+- [tab_bar_button:GetLabel](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L21)(self)
+- [tab_bar_button:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L59)(self)
+- [tab_bar_button:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L37)(self, str)
+- [tab_bar_button:OnPostDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L55)(self)
+- [tab_bar_button:SetTextOffset](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L25)(self)
+- [tab_bar_button:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tabbed.lua#L7)(self)

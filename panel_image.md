@@ -1,0 +1,22 @@
+- [image:GetResizePanelWithImage](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [image:SetScale](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [image:SetTexture](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/image.lua#L22)(self, tex)
+- [image:GetScale](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [image:GetTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [image:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/image.lua#L34)(self)
+- [image:SetFilter](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- image.Type = "panel"
+- [image:SetColor](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/init.lua#L55)(self, color)
+- image.TypeBase = "base"
+- [image:GetFilter](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [image:SetResizePanelWithImage](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- image.Filter = true
+- image.Scale = nil
+- [image:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/image.lua#L30)(self)
+- image.ClassName = "image"
+- [image:SetUV](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [image:SizeToContent](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/image.lua#L16)(self)
+- [image:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/image.lua#L12)(self)
+- image.ResizePanelWithImage = true
+- [image:GetColor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [image:GetUV](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)

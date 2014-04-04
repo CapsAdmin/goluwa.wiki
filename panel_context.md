@@ -1,0 +1,12 @@
+- [context:AddOption](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L55)(self, icon, str, callback)
+- [context:OnLayoutRequest](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L73)(self)
+- context.Base = "grid"
+- [context:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L39)(self)
+- [context:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L77)(self)
+- [context:GetIconSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- context.ClassName = "context"
+- context.Type = "panel"
+- context.IconSize = nil
+- context.TypeBase = "base"
+- [context:SetIconSize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L47)(self, siz)
+- [context:AddSpace](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L66)(self)

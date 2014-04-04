@@ -1,0 +1,19 @@
+- [labeled_slider:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/slider.lua#L102)(self)
+- [labeled_slider:SetValue](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/slider.lua#L126)(self, num)
+- [labeled_slider:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/slider.lua#L136)(self, parent, size)
+- [labeled_slider:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/slider.lua#L132)(self, str)
+- [labeled_slider:GetMin](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- labeled_slider.Max = 100
+- labeled_slider.Rounding = 0
+- [labeled_slider:GetRounding](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- labeled_slider.Type = "panel"
+- labeled_slider.Min = 0
+- labeled_slider.TypeBase = "base"
+- [labeled_slider:OnValueChanged](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/slider.lua#L154)(self, val)
+- labeled_slider.ClassName = "labeled_slider"
+- [labeled_slider:SetMin](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- [labeled_slider:GetMax](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [labeled_slider:GetValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- labeled_slider.Value = 0
+- [labeled_slider:SetMax](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- [labeled_slider:SetRounding](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
