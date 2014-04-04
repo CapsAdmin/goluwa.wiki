@@ -47,6 +47,7 @@
 - [gmchat](https://github.com/CapsAdmin/goluwa/blob/master/capsadmin/lua/autorun/gmod_message.lua#L31)(nick, str)
 - color_white = nil
 - [rawset](http://pgl.yoyo.org/luai/i/rawset)([C])
+- CLIENT = true
 - [hasindex](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/globals.lua#L75)(var)
 - _VERSION = "Lua 5.1"
 - [Entity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L202)(name)

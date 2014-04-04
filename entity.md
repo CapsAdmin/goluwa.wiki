@@ -1,0 +1,19 @@
+- [entity_model:Draw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/model.lua#L44)(self, parent)
+- [entity_model:GetMatrix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [entity_model:GetModel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [entity_model:SetDrawManual](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [entity_model:SetPos](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/model.lua#L18)(self, vec)
+- entity_model.ModelPath = ""
+- [entity_model:SetSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/model.lua#L34)(self, v)
+- [entity_model:SetAngles](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/model.lua#L23)(self, ang)
+- [entity_model:SetModel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- entity_model.Type = "entity"
+- [entity_model:GetDrawManual](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [entity_model:SetScale](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/model.lua#L28)(self, v)
+- entity_model.TypeBase = "base"
+- [entity_model:InvalidateMatrix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/model.lua#L40)(self)
+- entity_model.ClassName = "model"
+- [entity_model:SetMatrix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [entity_model:SetModelPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/model.lua#L13)(self, path)
+- [entity_model:GetModelPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L33)(self, var)
+- entity_model.DrawManual = false

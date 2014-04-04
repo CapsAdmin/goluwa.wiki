@@ -1,8 +1,8 @@
-- [filter.SetParam](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L260)(self, key, x, y, z)
+- [filter:SetParam](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L260)(self, key, x, y, z)
 - filter.Type = "filter"
-- [filter.GetParam](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L277)(self, key)
+- [filter:GetParam](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L277)(self, key)
 - filter.ClassName = "filter"
-- [filter.__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L252)(self)
-- [filter.OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L307)(self)
-- [filter.IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L130)(self)
-- [filter.Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L123)(self)
+- [filter:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L252)(self)
+- [filter:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L307)(self)
+- [filter:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L130)(self)
+- [filter:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L123)(self)

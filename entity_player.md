@@ -1,0 +1,28 @@
+- player.UniqueID = "???"
+- [player:SetNick](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/nvars.lua#L23)(self, var)
+- [player:GetUniqueID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L33)(self, var)
+- player.TypeX = "player"
+- [player:SetUniqueID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L32)(self, var)
+- [player:WasCharPressed](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L30)(self, key)
+- [player:GetUniqueColor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/player.lua#L38)(self)
+- [player:GetTimeout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/player.lua#L52)(self)
+- player.ClassName = "player"
+- [player:IsTimingOut](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/player.lua#L58)(self)
+- [player:WasKeyPressed](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L30)(self, key)
+- [player:GetKeyDownTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L36)(self, key)
+- [player:IsCharDown](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L10)(self)
+- [player:GetNick](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/player.lua#L13)(self)
+- [player:IsKeyDown](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L10)(self)
+- [player:GetPing](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/nvars.lua#L21)(self, var)
+- [player:GetID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- player.Type = "entity"
+- [player:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/player.lua#L31)(self, reason)
+- [player:SetID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- player.TypeBase = "base"
+- [player:GetCharDownTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L36)(self, key)
+- [player:GetName](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/player.lua#L27)(self)
+- [player:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/default_entities/player.lua#L23)(self)
+- player.ID = -1
+- [player:SetPing](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/nvars.lua#L20)(self, var)
+- [player:GetCharUpTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L24)(self, key)
+- [player:GetKeyUpTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L24)(self, key)

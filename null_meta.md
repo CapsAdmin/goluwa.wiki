@@ -1,7 +1,7 @@
 - null_meta.ClassName = "NULL"
-- [null_meta.__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L16)(self)
+- [null_meta:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L16)(self)
 - null_meta.TypeX = "null"
 - null_meta.Type = "null"
 - null_meta.IsNull = true
-- [null_meta.__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L20)(self, key)
-- [null_meta.IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L12)(self)
+- [null_meta:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L20)(self, key)
+- [null_meta:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L12)(self)
