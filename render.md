@@ -7,15 +7,15 @@
 - [render.GetProjectionMatrix3D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L260)()
 - [render.GetAdditive](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L203)(b)
 - [render.GetScreenSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L155)()
-- [render.CreateWindow](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/window.lua#L124)(width, height, title)
-- [render.CreateModel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/model.lua#L17)(path, flags)
+- [render.CreateWindow](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/window.lua#L118)(width, height, title)
+- [render.CreateModel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/model.lua#L16)(path, flags)
 - [render.SetClearColor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L176)(r, g, b, a)
 - [render.LoadIdentity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L253)()
 - [render.End2D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L102)()
 - [render.Uniform1f](nil)(_1, _2)
 - [render.GetWhiteTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/generated_textures.lua#L1)()
 - [render.GetViewMatrix2D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L272)()
-- render.delta = 0.00082408053896188
+- render.delta = 0.00049112785232808
 - [render.DrawDeffered](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/deferred.lua#L229)(w, h)
 - [render.Uniform2f](nil)(_1, _2, _3)
 - [render.CreateVertexBufferForSuperShader](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L27)(mat, tbl)
@@ -46,7 +46,7 @@
 - [render.FindTextureFromSuffix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L25)(path)
 - [render.GetWorldMatrix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L276)()
 - [render.BindArrayBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/shaders.lua#L72)(id)
-- render.frame = 525874
+- render.frame = 199908
 - render.w = 800
 - [render.BindVertexArray](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/shaders.lua#L81)(id)
 - render.h = 600
@@ -60,7 +60,7 @@
 - [render.Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L63)(w, h, window)
 - [render.DrawMatrix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/debug.lua#L12)(x, y, m, name)
 - [render.CreateMesh3D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/shaders/mesh3d.lua#L62)(data)
-- [render.CreateSuperShader](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L357)(shader_id, data, base)
+- [render.CreateSuperShader](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L353)(shader_id, data, base)
 - [render.Shutdown](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L119)()
 - [render.Start2D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L63)(x, y, w, h)
 - [render.BindTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L6)(tex, location, channel)
@@ -76,6 +76,6 @@
 - [render.GetViewMatrix3D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L268)()
 - [render.GetCamPos](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L32)()
 - [render.GetFrameNumber](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L151)()
-- [render.CreateTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L331)(width, height, buffer, format)
+- [render.CreateTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L325)(width, height, buffer, format)
 - [render.Start](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L126)(window)
-- [render.CreateFrameBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L70)(width, height, format)
+- [render.CreateFrameBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L66)(width, height, format)

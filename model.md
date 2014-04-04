@@ -1,0 +1,7 @@
+- [model.Draw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/model.lua#L86)(self)
+- [model.GetTextureOverride](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- model.Type = "model"
+- model.ClassName = "model"
+- [model.Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/model.lua#L77)(self)
+- [model.IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/model.lua#L102)(self)
+- [model.SetTextureOverride](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)

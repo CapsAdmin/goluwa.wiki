@@ -1,0 +1,6 @@
+- cvar.ClassName = "cvar"
+- [cvar.Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L123)(self)
+- [cvar.Set](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L210)(self, var)
+- cvar.Type = "cvar"
+- [cvar.Get](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L206)(self)
+- [cvar.IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L130)(self)

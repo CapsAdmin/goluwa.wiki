@@ -1,0 +1,10 @@
+- [framebuffer.Bind](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L28)(self, attach, channel)
+- framebuffer.Type = "framebuffer"
+- [framebuffer.GetTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L46)(self, type)
+- [framebuffer.Clear](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L41)(self, r, g, b, a)
+- framebuffer.ClassName = "framebuffer"
+- [framebuffer.Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L56)(self)
+- [framebuffer.__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L4)(self)
+- [framebuffer.IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L130)(self)
+- [framebuffer.End](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L32)(self)
+- [framebuffer.Begin](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L8)(self, attach, channel, skip_push)

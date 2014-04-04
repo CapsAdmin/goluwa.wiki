@@ -1,0 +1,15 @@
+- [texture.Replace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L303)(self, data, w, h)
+- [texture.UpdateFormat](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L123)(self)
+- [texture.IsLoading](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L321)(self)
+- [texture.CreateBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L73)(self)
+- texture.Type = "texture"
+- [texture.Download](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L62)(self)
+- [texture.Shade](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L238)(self, fragment_shader, vars)
+- [texture.Upload](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L135)(self, buffer, x, y, w, h, level)
+- [texture.Fill](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L180)(self, callback, write_only, read_only)
+- texture.ClassName = "texture"
+- [texture.__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L54)(self)
+- [texture.Clear](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L81)(self, val, level)
+- [texture.IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L130)(self)
+- [texture.Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L315)(self)
+- [texture.GetSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L58)(self)

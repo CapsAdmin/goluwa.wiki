@@ -1,0 +1,24 @@
+- [buffer.SetChannels](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L229)(self, x)
+- buffer.Format = 4353
+- [buffer.SetFrequency](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L229)(self, x)
+- [buffer.SetSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L229)(self, x)
+- [buffer.GetData](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L453)(self)
+- [buffer.GetBits](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L209)(self)
+- [buffer.SetFormat](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- [buffer.GetSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L236)(self)
+- [buffer.GetChannels](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L236)(self)
+- [buffer.SetParam](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L260)(self, key, x, y, z)
+- [buffer.GetSampleRate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [buffer.GetFrequency](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L236)(self)
+- buffer.Type = "buffer"
+- [buffer.GetParam](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L277)(self, key)
+- [buffer.SetData](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L447)(self, data, size)
+- [buffer.Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L123)(self)
+- [buffer.OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L307)(self)
+- buffer.ClassName = "buffer"
+- [buffer.SetBits](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L200)(self, x, y, z)
+- [buffer.IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L130)(self)
+- [buffer.__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L252)(self)
+- [buffer.GetFormat](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [buffer.SetSampleRate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- buffer.SampleRate = 44100

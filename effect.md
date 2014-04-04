@@ -1,0 +1,12 @@
+- [effect.SetParam](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L260)(self, key, x, y, z)
+- effect.Type = "effect"
+- [effect.GetParam](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L277)(self, key)
+- [effect.UnbindFromChannel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L477)(self)
+- [effect.SetType](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L229)(self, x)
+- [effect.BindToChannel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L473)(self, channel)
+- effect.ClassName = "effect"
+- [effect.__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L252)(self)
+- [effect.GetType](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L236)(self)
+- [effect.OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L307)(self)
+- [effect.IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L130)(self)
+- [effect.Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L123)(self)
