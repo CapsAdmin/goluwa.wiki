@@ -1904,7 +1904,7 @@ typedef void (__stdcall *GLDEBUGPROC)(GLenum source, GLenum type, GLuint id, GLe
 - [gl.ProgramUniform4fvEXT](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/gl/init.lua#L51)(...)
 - [gl.ProgramUniform4fEXT](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/gl/init.lua#L51)(...)
 - [gl.FramebufferReadBufferEXT](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/gl/init.lua#L51)(...)
-- [gl.GetProcAddress](https://www.google.com/search?q=gl.GetProcAddress)([C])
+- [gl.GetProcAddress](https://www.google.com/search?q=gl."GetProcAddress")([C])
 - [gl.ProgramLocalParameter4fvARB](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/gl/init.lua#L51)(...)
 - [gl.ProgramUniform3uivEXT](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/gl/init.lua#L51)(...)
 - [gl.GetFloati_vEXT](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/gl/init.lua#L51)(...)
