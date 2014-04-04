@@ -2,17 +2,17 @@
 ##shared
 
 - socket.__unload(...)
-- socket.choose(table)
+- [socket.choose(table)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/socket.lua)
 - socket.protect(...)
 - socket._DEBUG = true
 - socket.tcp(...)
-- socket.source(name, opt1, opt2)
-- socket.sink(name, opt1, opt2)
+- [socket.source(name, opt1, opt2)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/socket.lua)
+- [socket.sink(name, opt1, opt2)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/socket.lua)
 - socket.udp(...)
 - socket._VERSION = "LuaSocket 2.0.2"
 - socket.try(...)
-- socket.bind(host, port, backlog)
-- socket.connect(address, port, laddress, lport)
+- [socket.bind(host, port, backlog)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/socket.lua)
+- [socket.connect(address, port, laddress, lport)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/socket.lua)
 - socket.BLOCKSIZE = 2048
 - socket._PACKAGE = ""
 - socket.select(...)

@@ -1,9 +1,9 @@
 
 ##shared
 
-- easylua.Start(ply)
-- easylua.RunLua(ply, code, env_name, print_error)
-- easylua.End()
-- easylua.FindEntity(str)
-- easylua.CopyToClipboard(var)
-- easylua.Print(...)
+- [easylua.Start(ply)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/easylua.lua)
+- [easylua.RunLua(ply, code, env_name, print_error)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/easylua.lua)
+- [easylua.End()](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/easylua.lua)
+- [easylua.FindEntity(str)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/easylua.lua)
+- [easylua.CopyToClipboard(var)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/easylua.lua)
+- [easylua.Print(...)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/easylua.lua)

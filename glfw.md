@@ -4,13 +4,13 @@
 - glfw.GetVersionString = nil
 - glfw.WindowHint = nil
 - glfw.SetWindowUserPointer = nil
-- glfw.KeyToString(num)
+- [glfw.KeyToString(num)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/glfw/init.lua)
 - glfw.SetWindowCloseCallback = nil
 - glfw.SetGammaRamp = nil
 - glfw.CreateWindow = nil
 - glfw.GetWindowAttrib = nil
 - glfw.ShowWindow = nil
-- glfw.MouseToString(num)
+- [glfw.MouseToString(num)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/glfw/init.lua)
 - glfw.SetCursorEnterCallback = nil
 - glfw.SetCharCallback = nil
 - glfw.Terminate = nil
@@ -154,7 +154,7 @@ GLFWglproc glfwGetProcAddress(const char* procname);\
 - glfw.SetClipboardString = nil
 - glfw.DefaultWindowHints = nil
 - glfw.SetInputMode = nil
-- glfw.EnumToString(num)
+- [glfw.EnumToString(num)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/glfw/init.lua)
 - glfw.GetProcAddress = nil
 - glfw.ExtensionSupported = nil
 - glfw.RestoreWindow = nil
@@ -162,7 +162,7 @@ GLFWglproc glfwGetProcAddress(const char* procname);\
 - glfw.WaitEvents = nil
 - glfw.SetTime = nil
 - glfw.GetTime = nil
-- glfw.GetVersion()
+- [glfw.GetVersion()](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/glfw/init.lua)
 - glfw.SetWindowPos = nil
 - glfw.GetWindowMonitor = nil
 - glfw.GetClipboardString = nil

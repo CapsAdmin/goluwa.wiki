@@ -6,7 +6,7 @@
 - assimp.ImportFile = nil
 - assimp.ApplyPostProcessing = nil
 - assimp.lib = nil
-- assimp.ImportFileEx(path, flags, flip_normals, uv_mult)
+- [assimp.ImportFileEx(path, flags, flip_normals, uv_mult)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/assimp/init.lua)
 - assimp.DetachAllLogStreams = nil
 - assimp.ReleaseExportBlob = nil
 - assimp.ExportSceneToBlob = nil

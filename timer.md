@@ -1,15 +1,15 @@
 
 ##shared
 
-- timer.total_time = 44.405378800845
+- timer.total_time = 405.32929081078
 - timer.GetTime(...)
-- timer.Delay(time, callback, obj)
-- timer.Thinker(callback, speed, in_seconds, run_now)
-- timer.Create(id, time, repeats, callback, run_now)
+- [timer.Delay(time, callback, obj)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua)
+- [timer.Thinker(callback, speed, in_seconds, run_now)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua)
+- [timer.Create(id, time, repeats, callback, run_now)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua)
 - timer.realtime = 0
-- timer.Update(...)
-- timer.Measure(str)
-- timer.frame_time = 0.00045852686396586
-- timer.GetTotalTime()
+- [timer.Update(...)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua)
+- [timer.Measure(str)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua)
+- timer.frame_time = 0.0057253976490301
+- [timer.GetTotalTime()](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua)
 - timer.clock = nil
-- timer.GetFrameTime()
+- [timer.GetFrameTime()](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua)

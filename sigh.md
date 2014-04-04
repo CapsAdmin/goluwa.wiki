@@ -1,12 +1,12 @@
 
 ##shared
 
-- sigh.DecodeString(str)
-- sigh.EncodeString(str)
-- sigh.Encode(...)
+- [sigh.DecodeString(str)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua)
+- [sigh.EncodeString(str)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua)
+- [sigh.Encode(...)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua)
 - sigh.END = "\1"
-- sigh.AddType(type, encode, decode)
-- sigh.GetTypeFromID(id)
-- sigh.Decode(str)
+- [sigh.AddType(type, encode, decode)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua)
+- [sigh.GetTypeFromID(id)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua)
+- [sigh.Decode(str)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua)
 - sigh.decimals = 5
-- sigh.SetDecimals(num)
+- [sigh.SetDecimals(num)](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/sigh.lua)
