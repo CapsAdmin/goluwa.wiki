@@ -12,12 +12,12 @@
 - [render.SetClearColor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L176)(r, g, b, a)
 - [render.LoadIdentity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L253)()
 - [render.End2D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L102)()
-- render.Uniform1f(_1, _2)
+- [render.Uniform1f](nil)(_1, _2)
 - [render.GetWhiteTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/generated_textures.lua#L1)()
 - [render.GetViewMatrix2D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L272)()
-- render.delta = 0.00034110293370304
+- render.delta = 0.00044041520391147
 - [render.DrawDeffered](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/deferred.lua#L229)(w, h)
-- render.Uniform2f(_1, _2, _3)
+- [render.Uniform2f](nil)(_1, _2, _3)
 - [render.CreateVertexBufferForSuperShader](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L27)(mat, tbl)
 - [render.Rotate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L245)(a, x, y, z)
 - [render.SetViewport](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L47)(x, y, w, h)
@@ -40,21 +40,21 @@
 - [render.CreateProgram](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/shaders.lua#L29)(...)
 - [render.InitializeDeffered](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/deferred.lua#L119)()
 - [render.GetPVWMatrix3D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L284)()
-- render.Uniform4f(_1, _2, _3, _4, _5)
+- [render.Uniform4f](nil)(_1, _2, _3, _4, _5)
 - [render.GetLoadingTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/generated_textures.lua#L36)()
 - render.current_program = 5
 - [render.FindTextureFromSuffix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/texture.lua#L25)(path)
 - [render.GetWorldMatrix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L276)()
 - [render.BindArrayBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/shaders.lua#L72)(id)
-- render.frame = 957178
+- render.frame = 1896878
 - render.w = 800
 - [render.BindVertexArray](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/shaders.lua#L81)(id)
 - render.h = 600
 - [render.CheckSupport](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L167)(func)
-- render.UniformMatrix4fv(_1, _2, _3, _4)
+- [render.UniformMatrix4fv](nil)(_1, _2, _3, _4)
 - [render.End3D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L143)()
 - [render.Start3D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L112)(pos, ang, fov, nearz, farz)
-- render.Uniform3f(_1, _2, _3, _4)
+- [render.Uniform3f](nil)(_1, _2, _3, _4)
 - [render.OnError](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/debug.lua#L106)(source, type, id, severity, message)
 - [render.GetVersion](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L163)()
 - [render.Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L63)(w, h, window)
@@ -69,7 +69,7 @@
 - [render.GetProjectionMatrix2D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L264)()
 - [render.UseProgram](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/shaders.lua#L62)(id)
 - [render.Scale](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L249)(x, y, z)
-- render.Uniform1i(_1, _2)
+- [render.Uniform1i](nil)(_1, _2)
 - [render.PopWorldMatrix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L229)()
 - [render.Translate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L241)(x, y, z)
 - [render.SetAdditive](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L194)(b)
