@@ -14,7 +14,7 @@
 - [log](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L238)(...)
 - [Matrix34](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs.lua#L72)(...)
 - [Ang3](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs.lua#L66)(a, b, c)
-- globals = X86
+- X86 = true
 - [Gif](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/gif.lua#L1)(path)
 - [load](http://pgl.yoyo.org/luai/i/load)([C])
 - [type](http://pgl.yoyo.org/luai/i/type)([C])
@@ -22,11 +22,11 @@
 - [Image](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/image.lua#L3)(path, format)
 - [xpcall](http://pgl.yoyo.org/luai/i/xpcall)([C])
 - [META](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs.lua#L68)(a, b, c, d)
-- globals = USE_STRUNG
+- USE_STRUNG = true
 - [warning](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L297)(verbosity, format)
 - [loadstring](http://pgl.yoyo.org/luai/i/loadstring)([C])
 - [ColorToHSV](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs/Color.lua#L165)(c)
-- globals = length
+- length = 6
 - [loadfile](http://pgl.yoyo.org/luai/i/loadfile)([C])
 - [HSVToColor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs/Color.lua#L135)(h, s, v, a)
 - [collectgarbage](http://pgl.yoyo.org/luai/i/collectgarbage)([C])
@@ -41,21 +41,21 @@
 - [Rect](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs.lua#L57)(...)
 - [tonumber](http://pgl.yoyo.org/luai/i/tonumber)([C])
 - [check](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/globals.lua#L64)(var)
-- globals = ELIAS
+- ELIAS = true
 - [FrameBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/framebuffer.lua#L70)(width, height, format)
 - [Array](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/globals.lua#L187)(type, size)
 - [module](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/procure/init.lua#L163)(name)
 - [gmchat](https://github.com/CapsAdmin/goluwa/blob/master/capsadmin/lua/autorun/gmod_message.lua#L31)(nick, str)
-- globals = color_white
+- color_white = nil
 - [rawset](http://pgl.yoyo.org/luai/i/rawset)([C])
 - [hasindex](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/globals.lua#L75)(var)
-- globals = _VERSION
+- _VERSION = "Lua 5.1"
 - [Entity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L202)(name)
 - [next](http://pgl.yoyo.org/luai/i/next)([C])
 - [pairs](http://pgl.yoyo.org/luai/i/pairs)([C])
 - [Markup](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/markup.lua#L15)()
 - [Player](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/players.lua#L25)(uniqueid)
-- globals = DEBUG
+- DEBUG = true
 - [tostring_args](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/globals.lua#L152)(...)
 - [Thinker](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua#L81)(callback, speed, in_seconds, run_now)
 - [SuperShader](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L357)(shader_id, data, base)
@@ -77,13 +77,13 @@
 - [error](http://pgl.yoyo.org/luai/i/error)([C])
 - [Vec2](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs.lua#L64)(a, b)
 - [dofile](http://pgl.yoyo.org/luai/i/dofile)([C])
-- globals = WINDOWS
+- WINDOWS = true
 - [npairs](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/globals.lua#L182)(a)
 - [Vec3](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs.lua#L66)(a, b, c)
 - [setmetatable](http://pgl.yoyo.org/luai/i/setmetatable)([C])
 - [Color](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs.lua#L57)(...)
 - [Matrix44](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs/Matrix44.lua#L500)(m)
 - [tostringx](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/globals.lua#L144)(val)
-- globals = color_black
+- color_black = nil
 - [getmetatable](http://pgl.yoyo.org/luai/i/getmetatable)([C])
 - [Emitter](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/particles.lua#L52)()
