@@ -1,7 +1,7 @@
 
 ##shared
 
-- [system.SetWindowTitleRaw](https://www.google.com/search?q=system AND "*SetWindowTitleRaw")([C])
+- [system.SetWindowTitleRaw](https://www.google.com/search?q=system+AND+"*SetWindowTitleRaw")([C])
 - [system.SetRegistryKey](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/system.lua#L3)()
 - [system.EnableWindowTransparency](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/system.lua#L350)(window, b)
 - [system.GetCursor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/system.lua#L122)()
