@@ -1,22 +1,22 @@
 
 ##shared
 
-- [ffi.new](http://pgl.yoyo.org/luai/i/ffi.new)(...)
-- [ffi.cast](http://pgl.yoyo.org/luai/i/ffi.cast)(...)
-- [ffi.typeof](http://pgl.yoyo.org/luai/i/ffi.typeof)(...)
-- [ffi.sizeof](http://pgl.yoyo.org/luai/i/ffi.sizeof)(...)
-- [ffi.alignof](http://pgl.yoyo.org/luai/i/ffi.alignof)(...)
-- [ffi.istype](http://pgl.yoyo.org/luai/i/ffi.istype)(...)
-- [ffi.fill](http://pgl.yoyo.org/luai/i/ffi.fill)(...)
+- [ffi.new](http://pgl.yoyo.org/luai/i/ffi.new)([C])
+- [ffi.cast](http://pgl.yoyo.org/luai/i/ffi.cast)([C])
+- [ffi.typeof](http://pgl.yoyo.org/luai/i/ffi.typeof)([C])
+- [ffi.sizeof](http://pgl.yoyo.org/luai/i/ffi.sizeof)([C])
+- [ffi.alignof](http://pgl.yoyo.org/luai/i/ffi.alignof)([C])
+- [ffi.istype](http://pgl.yoyo.org/luai/i/ffi.istype)([C])
+- [ffi.fill](http://pgl.yoyo.org/luai/i/ffi.fill)([C])
 - [ffi.cdef](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L385)(str)
-- [ffi.abi](http://pgl.yoyo.org/luai/i/ffi.abi)(...)
+- [ffi.abi](http://pgl.yoyo.org/luai/i/ffi.abi)([C])
 - [ffi.metatype](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L390)(str)
-- [ffi.copy](http://pgl.yoyo.org/luai/i/ffi.copy)(...)
-- [ffi.errno](http://pgl.yoyo.org/luai/i/ffi.errno)(...)
+- [ffi.copy](http://pgl.yoyo.org/luai/i/ffi.copy)([C])
+- [ffi.errno](http://pgl.yoyo.org/luai/i/ffi.errno)([C])
 - [ffi.load](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L344)(path)
 - ffi.arch = "x86"
-- [ffi.string](http://pgl.yoyo.org/luai/i/ffi.string)(...)
-- [ffi.gc](http://pgl.yoyo.org/luai/i/ffi.gc)(...)
+- [ffi.string](http://pgl.yoyo.org/luai/i/ffi.string)([C])
+- [ffi.gc](http://pgl.yoyo.org/luai/i/ffi.gc)([C])
 - ffi.os = "Windows"
 - ffi.C = nil
-- [ffi.offsetof](http://pgl.yoyo.org/luai/i/ffi.offsetof)(...)
+- [ffi.offsetof](http://pgl.yoyo.org/luai/i/ffi.offsetof)([C])
