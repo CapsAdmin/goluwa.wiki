@@ -16,7 +16,7 @@
 - [render.Uniform1f](nil)(_1, _2)
 - [render.GetWhiteTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/generated_textures.lua#L1)()
 - [render.GetViewMatrix2D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L278)()
-- render.delta = 0.016666923248067
+- render.delta = 0.016666923247612
 - [render.DrawDeffered](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/deferred.lua#L229)(w, h)
 - [render.Uniform2f](nil)(_1, _2, _3)
 - [render.CreateVertexBufferForSuperShader](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L31)(mat, tbl)
@@ -49,7 +49,7 @@
 - [render.GetLoadingTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/generated_textures.lua#L36)()
 - render.h = 600
 - render.w = 800
-- render.frame = 131663
+- render.frame = 288191
 - [render.GetVendor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L167)()
 - [render.UniformMatrix4fv](nil)(_1, _2, _3, _4)
 - [render.GetWorldMatrix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L282)()
