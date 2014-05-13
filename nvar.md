@@ -1,6 +1,0 @@
-- [nvar:__newindex](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/nvars.lua#L93)(self, key, value)
-- nvar.ClassName = "nvar"
-- [nvar:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L123)(self)
-- nvar.Type = "nvar"
-- [nvar:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/nvars.lua#L89)(self, key)
-- [nvar:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L130)(self)
