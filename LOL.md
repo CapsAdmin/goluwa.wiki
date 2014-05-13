@@ -1,4 +1,0 @@
-
-##shared
-
-- LOL.Type = "null"
