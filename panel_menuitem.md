@@ -1,5 +1,5 @@
-- [menuitem:SetTexture](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L18)(...)
+- [menuitem:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L6)()
+- [menuitem:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L22)()
 - [menuitem:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L26)()
 - [menuitem:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L14)(...)
-- [menuitem:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L22)()
-- [menuitem:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L6)()
+- [menuitem:SetTexture](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/menu.lua#L18)(...)
