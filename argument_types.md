@@ -235,7 +235,6 @@
 * script 
 * seconds 
 * seed 
-* self 
 * send 
 * sep 
 * set 

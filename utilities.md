@@ -1,7 +1,7 @@
 
 ##shared
 
-- [utilities.GetFolderFromPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L397)(self)
+- [utilities.GetFolderFromPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L397)()
 - [utilities.GetParentFolder](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L374)(str, level)
 - [utilities.SetGCCallback](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L177)(t, func)
 - [utilities.GetExtensionFromPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L392)(str)
@@ -22,7 +22,7 @@
 - [utilities.ParseHeader](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L582)(path, directories_)
 - [utilities.RemoveOldObject](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L241)(obj, id)
 - [utilities.CreateBaseMeta](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L134)(class_name)
-- [utilities.GetFileFromPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L401)(self)
+- [utilities.GetFileFromPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L401)()
 - [utilities.GetFileNameFromPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L387)(str)
 - [utilities.MakeNULL](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L356)(tbl)
 - [utilities.UserDataToTable](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L278)(udata)

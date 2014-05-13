@@ -2,7 +2,7 @@
 ##shared
 
 - [luasocket.EscapeURL](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L117)(str)
-- [luasocket.DebugPrint](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L103)(self)
+- [luasocket.DebugPrint](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L103)(...)
 - [luasocket.Client](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L718)(typ, ip, port)
 - [luasocket.Panic](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L319)()
 - [luasocket.Update](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L330)()

@@ -63,7 +63,7 @@
 - [setfenv](http://pgl.yoyo.org/luai/i/setfenv)([C])
 - [Matrix44](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs/Matrix44.lua#L503)(m)
 - [nospam_printf](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L325)(str)
-- [sbuffer_append_int64](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/msgpack.lua#L85)(self, n, h)
+- [sbuffer_append_int64](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/msgpack.lua#L85)(n, h)
 - [error](http://pgl.yoyo.org/luai/i/error)([C])
 - [Vec2](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/structs.lua#L64)(a, b)
 - [dofile](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L836)(path)

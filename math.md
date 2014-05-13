@@ -19,7 +19,7 @@
 - [math.sin](http://pgl.yoyo.org/luai/i/math.sin)([C])
 - [math.pow2floor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/math.lua#L5)(n)
 - [math.cos](http://pgl.yoyo.org/luai/i/math.cos)([C])
-- [math.clamp](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/math.lua#L28)(self, min, max)
+- [math.clamp](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/math.lua#L28)(min, max)
 - [math.mod](http://pgl.yoyo.org/luai/i/math.mod)([C])
 - [math.tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/math.lua#L88)(num, base)
 - [math.isvalid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/math.lua#L80)(num)

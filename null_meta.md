@@ -1,3 +1,3 @@
-- [null_meta:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L16)(self)
-- [null_meta:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L20)(self, key)
-- [null_meta:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L12)(self)
+- [null_meta:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L16)()
+- [null_meta:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L20)(key)
+- [null_meta:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/null.lua#L12)()
