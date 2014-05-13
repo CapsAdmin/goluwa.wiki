@@ -1,1 +1,4 @@
-Welcome to the goluwa wiki!
+{{{{{{ blue-modern
+  alice->bob: Test
+  bob->alice: Test response
+}}}}}}
