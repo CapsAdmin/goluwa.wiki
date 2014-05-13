@@ -49,7 +49,7 @@
 - [render.GetLoadingTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/generated_textures.lua#L36)()
 - render.h = 600
 - render.w = 800
-- render.frame = 295343
+- render.frame = 303423
 - [render.GetVendor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/render.lua#L167)()
 - [render.UniformMatrix4fv](nil)(_1, _2, _3, _4)
 - [render.GetWorldMatrix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/matrices.lua#L282)()

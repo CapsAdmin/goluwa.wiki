@@ -13,7 +13,7 @@
 - [console.CallCommand](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L133)(cmd, line)
 - [console.Capture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L72)(func)
 - [console.RunCommand](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L110)(cmd)
-- console.scroll_index = 53
+- console.scroll_index = 54
 - [console.HandleKey](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L338)(key)
 - [console.StartCapture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L53)()
 - [console.GetActiveKey](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L291)()
