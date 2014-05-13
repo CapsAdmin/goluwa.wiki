@@ -5,7 +5,6 @@
 - [default:FrameInit](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L139)(self, pnl)
 - [default:GridLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L163)(self, pnl)
 - [default:TabBarButtonLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L402)(self, pnl)
-- default.ClassName = "default"
 - [default:GridDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L168)(self, pnl, c)
 - [default:ButtonTextLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L265)(self, pnl)
 - [default:TabButtonDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L374)(self, pnl, c)
@@ -16,8 +15,6 @@
 - [default:ButtonDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L174)(self, pnl, c)
 - [default:FrameLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L143)(self, pnl)
 - [default:PanelDrawInactive](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L63)(self, pnl, c)
-- default.Type = "skin"
-- default.Padding = 4
 - [default:ButtonTextDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L233)(self, pnl, c)
 - [default:FrameDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L93)(self, pnl, c)
 - [default:ImageDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L319)(self, pnl, c)

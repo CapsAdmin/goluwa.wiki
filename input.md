@@ -10,7 +10,6 @@
 - [input.GetMouseUpTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L24)(self, key)
 - [input.GetConsoleKeyDownTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L36)(self, key)
 - [input.IsMouseDown](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L10)(self)
-- input.DisableFocus = false
 - [input.IsConsoleCharDown](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L10)(self)
 - [input.Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/input.lua#L11)()
 - [input.GetConsoleKeyUpTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L24)(self, key)
@@ -25,4 +24,3 @@
 - [input.SetupInputEvent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L94)(name)
 - [input.Call](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/input.lua#L15)(key, press)
 - [input.GetKeyUpTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/input.lua#L24)(self, key)
-- input.PressedThreshold = 0.2

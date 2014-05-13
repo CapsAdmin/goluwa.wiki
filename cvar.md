@@ -1,8 +1,6 @@
 - [cvar:GetTrace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L167)(self)
 - [cvar:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L145)(self, tbl, skip_gc_callback)
 - [cvar:Set](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L358)(self, var)
-- cvar.Type = "cvar"
-- cvar.ClassName = "cvar"
 - [cvar:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L141)(self)
 - [cvar:Get](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L352)(self)
 - [cvar:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L156)(self)

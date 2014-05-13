@@ -1,8 +1,6 @@
 - [super_shader:GetTrace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L167)(self)
 - [super_shader:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L145)(self, tbl, skip_gc_callback)
 - [super_shader:CreateVertexAttributes](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L213)(self, size)
-- super_shader.Type = "super_shader"
-- super_shader.ClassName = "super_shader"
 - [super_shader:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L203)(self)
 - [super_shader:CreateVertexBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L217)(self, data, vbo_override)
 - [super_shader:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/super_shader.lua#L207)(self)

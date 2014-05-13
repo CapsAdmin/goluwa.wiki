@@ -2,7 +2,6 @@
 ##shared
 
 - [vfs.Unmount](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L181)(path)
-- vfs.delimiter = "\\"
 - [vfs.Delete](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L349)(path)
 - [vfs.CreateFoldersFromPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L89)(path)
 - [vfs.Search](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L645)(path, ext, callback)
@@ -11,7 +10,6 @@
 - [vfs.GetFile](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L297)(path, mode)
 - [vfs.GetLoadedLuaFiles](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L841)()
 - [vfs.Iterate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L591)(path)
-- vfs.use_appdata = false
 - [vfs.Mount](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L146)(path)
 - [vfs.MonitorFileInclude](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L872)(source, target)
 - [vfs.MonitorFile](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/vfs.lua#L845)(file_path, callback)

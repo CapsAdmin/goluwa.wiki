@@ -1,4 +1,1 @@
-- panel.Type = "panel"
-- panel.ClassName = "panel"
-- panel.TypeBase = "base"
 - [panel:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/panel.lua#L5)(self)

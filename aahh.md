@@ -20,7 +20,6 @@
 - [aahh.RegisterSkin](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skin.lua#L77)(META, name)
 - [aahh.Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/init.lua#L8)()
 - [aahh.EndDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/drawing.lua#L104)(pnl, clip)
-- aahh.initialized = true
 - [aahh.GetSkinColor](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skin.lua#L45)(key, skin, def)
 - [aahh.Panic](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/init.lua#L61)()
 - [aahh.GetSkinVar](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skin.lua#L39)(key, skin)

@@ -9,9 +9,7 @@
 - [socket_server:DebugPrintf](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L742)(self, fmt)
 - [socket_server:GetSocketName](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L912)(self)
 - [socket_server:Bind](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L754)(self, ip, port)
-- socket_server.Type = "socket_server"
 - [socket_server:Think](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L818)(self)
-- socket_server.ClassName = "socket_server"
 - [socket_server:GetIPPort](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L907)(self)
 - [socket_server:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L893)(self)
 - [socket_server:Host](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L754)(self, ip, port)

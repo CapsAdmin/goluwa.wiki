@@ -2,7 +2,6 @@
 ##shared
 
 - [steam.LoadGamePaths](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/steam.lua#L113)()
-- steam.cache_path = "gamepaths.txt"
 - [steam.GetInstallPath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/steam.lua#L257)()
 - [steam.GetGamePath](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/steam.lua#L286)(game)
 - [steam.GetLibraryFolders](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/steam.lua#L269)()

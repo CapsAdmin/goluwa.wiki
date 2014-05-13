@@ -10,9 +10,7 @@
 - [socket_client:DebugPrintf](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L415)(self, fmt)
 - [socket_client:GetSocketName](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L703)(self)
 - [socket_client:CloseWhenDoneSending](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L477)(self, b)
-- socket_client.Type = "socket_client"
 - [socket_client:Think](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L491)(self)
-- socket_client.ClassName = "socket_client"
 - [socket_client:Send](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L456)(self, str, instant)
 - [socket_client:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L707)(self)
 - [socket_client:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L145)(self, tbl, skip_gc_callback)
@@ -37,5 +35,4 @@
 - [socket_client:OnConnect](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L712)(self, ip, port)
 - [socket_client:GetLinger](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L395)(self, val)
 - [socket_client:GetReceiveMode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L487)(self)
-- socket_client.ReceiveMode = "all"
 - [socket_client:GetReuseAddress](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/luasocket.lua#L395)(self, val)

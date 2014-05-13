@@ -12,13 +12,11 @@
 void tccDelete](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(self)
 - [tcc_state:Relocate](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(self)
 - [tcc_state:AddIncludePath](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(self)
-- tcc_state.ClassName = "tcc_state"
 - [tcc_state:SetOptions](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(self)
 - [tcc_state:AddLibrary](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(self)
 - [tcc_state:AddLibraryPath](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(self)
 - [tcc_state:DefineSymbol](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(self)
 - [tcc_state:CompileString](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(self)
-- tcc_state.Type = "tcc_state"
 - [tcc_state:Remove](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L73)(self)
 - [tcc_state:UndefineSymbol](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(self)
 - [tcc_state:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L141)(self)

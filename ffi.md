@@ -15,9 +15,6 @@
 - [ffi.malloc](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L381)(t, size)
 - [ffi.errno](http://pgl.yoyo.org/luai/i/ffi.errno)([C])
 - [ffi.load](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L348)(path)
-- ffi.arch = "x86"
 - [ffi.string](http://pgl.yoyo.org/luai/i/ffi.string)([C])
 - [ffi.gc](http://pgl.yoyo.org/luai/i/ffi.gc)([C])
-- ffi.os = "Windows"
-- ffi.C = nil
 - [ffi.offsetof](http://pgl.yoyo.org/luai/i/ffi.offsetof)([C])

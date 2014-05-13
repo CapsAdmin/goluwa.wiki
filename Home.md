@@ -24,94 +24,40 @@
 * [[socket_server|socket_server]]
 * [[player|player]]
 
-## base
+## entity
 * [[base|entity_base]]
-
-## model
 * [[model|entity_model]]
-
-## player
 * [[player|entity_player]]
 
-## tree_node
-* [[tree_node|panel_tree_node]]
-
-## tab_bar_button
-* [[tab_bar_button|panel_tab_bar_button]]
-
-## slider
-* [[slider|panel_slider]]
-
-## context
-* [[context|panel_context]]
-
-## labeled_knob
-* [[labeled_knob|panel_labeled_knob]]
-
-## label
-* [[label|panel_label]]
-
-## canvas
-* [[canvas|panel_canvas]]
-
-## base
-* [[base|panel_base]]
-
-## knob
-* [[knob|panel_knob]]
-
-## tree
-* [[tree|panel_tree]]
-
-## text_input
-* [[text_input|panel_text_input]]
-
-## textbutton
-* [[textbutton|panel_textbutton]]
-
-## labeled_slider
-* [[labeled_slider|panel_labeled_slider]]
-
-## tab_bar
-* [[tab_bar|panel_tab_bar]]
-
-## scrollable
-* [[scrollable|panel_scrollable]]
-
-## draggable
-* [[draggable|panel_draggable]]
-
 ## panel
+* [[tree_node|panel_tree_node]]
+* [[tab_bar_button|panel_tab_bar_button]]
+* [[slider|panel_slider]]
+* [[context|panel_context]]
+* [[labeled_knob|panel_labeled_knob]]
+* [[label|panel_label]]
+* [[canvas|panel_canvas]]
+* [[base|panel_base]]
+* [[knob|panel_knob]]
+* [[tree|panel_tree]]
+* [[text_input|panel_text_input]]
+* [[textbutton|panel_textbutton]]
+* [[labeled_slider|panel_labeled_slider]]
+* [[tab_bar|panel_tab_bar]]
+* [[scrollable|panel_scrollable]]
+* [[draggable|panel_draggable]]
 * [[panel|panel_panel]]
-
-## checkbox
 * [[checkbox|panel_checkbox]]
-
-## image
 * [[image|panel_image]]
-
-## menuitem
 * [[menuitem|panel_menuitem]]
-
-## lineviewer
 * [[lineviewer|panel_lineviewer]]
-
-## grid
 * [[grid|panel_grid]]
-
-## labeled_checkbox
 * [[labeled_checkbox|panel_labeled_checkbox]]
-
-## frame
 * [[frame|panel_frame]]
-
-## container
 * [[container|panel_container]]
-
-## button
 * [[button|panel_button]]
 
-## default
+## skin
 * [[default|skin_default]]
 
 ## libraries
@@ -147,7 +93,6 @@
 * [[aahh|aahh]]
 * [[luadata|luadata]]
 * [[goluwa|goluwa]]
-* [[LOL|LOL]]
 * [[chathud|chathud]]
 * [[translation|translation]]
 * [[alc|alc]]

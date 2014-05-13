@@ -4,7 +4,6 @@
 - [audio.GetAllOutputDevices](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L53)()
 - [audio.GetListenerGain](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L160)()
 - [audio.SetListenerVelocity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L139)(x, y, z)
-- audio.context = cdata<struct ALCcontext_struct *>: 0x0089de80
 - [audio.Close](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L35)()
 - [audio.SetListenerOrientation](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L122)(x, y, z, a, b, c)
 - [audio.GetAllInputDevices](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L76)()
@@ -26,5 +25,4 @@
 - [audio.GetListenerOrientation](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L135)()
 - [audio.CreateAuxiliaryEffectSlot](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L301)(...)
 - [audio.SetEffect](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L105)(channel, effect)
-- audio.device = cdata<struct ALCdevice_struct *>: 0x00884a90
 - [audio.SetListenerGain](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L153)(x)

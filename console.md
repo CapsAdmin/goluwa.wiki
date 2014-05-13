@@ -13,7 +13,6 @@
 - [console.CallCommand](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L133)(cmd, line)
 - [console.Capture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L72)(func)
 - [console.RunCommand](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L110)(cmd)
-- console.scroll_index = 54
 - [console.HandleKey](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L338)(key)
 - [console.StartCapture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L53)()
 - [console.GetActiveKey](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L291)()
@@ -22,7 +21,6 @@
 - [console.Color](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L235)(i, str)
 - [console.EndCapture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L66)()
 - [console.ReloadVariables](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L365)()
-- console.cvar_file_name = "%DATA%/cvars.txt"
 - [console.AddServerCommand](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L74)(command, callback)
 - [console.IsValidCommand](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L262)(line)
 - [console.AddCommand](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L94)(cmd, callback, help)
@@ -34,4 +32,3 @@
 - [console.ParseCommandArgs](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L267)(line)
 - [console.Exec](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/console.lua#L78)(cfg)
 - [console.ClearWindow](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L285)()
-- console.curses_init = true

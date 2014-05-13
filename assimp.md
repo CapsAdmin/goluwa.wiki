@@ -5,7 +5,6 @@
 - [assimp.ImportFileExWithProperties](https://www.google.com/search?q=assimp+AND+"assimpImportFileExWithProperties"+OR+"*ImportFileExWithProperties")([C])
 - [assimp.ImportFile](https://www.google.com/search?q=assimp+AND+"assimpImportFile"+OR+"*ImportFile")([C])
 - [assimp.ApplyPostProcessing](https://www.google.com/search?q=assimp+AND+"assimpApplyPostProcessing"+OR+"*ApplyPostProcessing")([C])
-- assimp.lib = nil
 - [assimp.ImportFileEx](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/assimp/init.lua#L27)(path, flags, flip_normals, uv_mult)
 - [assimp.DetachAllLogStreams](https://www.google.com/search?q=assimp+AND+"assimpDetachAllLogStreams"+OR+"*DetachAllLogStreams")([C])
 - [assimp.ReleaseExportBlob](https://www.google.com/search?q=assimp+AND+"assimpReleaseExportBlob"+OR+"*ReleaseExportBlob")([C])

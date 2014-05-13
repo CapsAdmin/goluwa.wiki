@@ -25,7 +25,6 @@
 - [freetype.OutlineDoneInternal](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
 - [freetype.DivFix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
 - [freetype.OutlineEmboldenXY](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
-- freetype.debug = true
 - [freetype.DoneFace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
 - [freetype.AttachFile](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
 - [freetype.LoadChar](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
@@ -37,7 +36,6 @@
 - [freetype.OutlineCheck](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
 - [freetype.GetPostscriptName](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
 - [freetype.RoundFix](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
-- freetype.lib = nil
 - [freetype.SetCharSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
 - [freetype.OutlineCopy](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)
 - [freetype.OutlineDone](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/freetype.lua#L720)(...)

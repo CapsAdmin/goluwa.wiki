@@ -74,7 +74,6 @@
 - [al.IsExtensionPresent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L97)(...)
 - [al.AuxiliaryEffectSlotiv](https://www.google.com/search?q=al+AND+"alAuxiliaryEffectSlotiv"+OR+"*AuxiliaryEffectSlotiv")([C])
 - [al.Sourcei](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L97)(...)
-- al.debug = true
 - [al.GetDoublev](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L97)(...)
 - [al.GetFloat](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L97)(...)
 - [al.GetBoolean](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/al/init.lua#L97)(...)

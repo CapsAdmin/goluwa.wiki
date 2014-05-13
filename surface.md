@@ -30,7 +30,6 @@
 - [surface.End](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/surface.lua#L102)(...)
 - [surface.SetWhiteTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/surface.lua#L473)()
 - [surface.GetTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/surface.lua#L477)()
-- surface.ready = true
 - [surface.StartClipping](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/surface.lua#L657)(x, y, w, h)
 - [surface.GetMouseVel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/surface.lua#L722)()
 - [surface.GetScreenSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/surface.lua#L94)()

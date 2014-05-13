@@ -9,7 +9,6 @@
 - [math.sinh](http://pgl.yoyo.org/luai/i/math.sinh)([C])
 - [math.round](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/math.lua#L13)(num, idp)
 - [math.ldexp](http://pgl.yoyo.org/luai/i/math.ldexp)([C])
-- math.huge = inf
 - [math.atan2](http://pgl.yoyo.org/luai/i/math.atan2)([C])
 - [math.min](http://pgl.yoyo.org/luai/i/math.min)([C])
 - [math.pow2round](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/extensions/math.lua#L9)(n)
@@ -43,4 +42,3 @@
 - [math.modf](http://pgl.yoyo.org/luai/i/math.modf)([C])
 - [math.deg](nil)()
 - [math.floor](http://pgl.yoyo.org/luai/i/math.floor)([C])
-- math.pi = 3.1415926535898

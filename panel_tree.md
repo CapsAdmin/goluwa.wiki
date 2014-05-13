@@ -1,7 +1,3 @@
-- tree.ClassName = "tree"
 - [tree:AddNode](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L109)(self, str, id, pos)
-- tree.Type = "panel"
-- tree.Base = "grid"
 - [tree:RemovePanel](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L129)(self, pnl)
 - [tree:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L100)(self)
-- tree.TypeBase = "base"

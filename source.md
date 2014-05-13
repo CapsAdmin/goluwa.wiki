@@ -1,4 +1,3 @@
-- source.BufferCount = 4
 - [source:SetSampleOffset](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L236)(self, x)
 - [source:SetAuxiliaryEffectSlot](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L338)(self, var)
 - [source:SetBufferID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L236)(self, x)
@@ -15,7 +14,6 @@
 - [source:SetVelocity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L207)(self, x, y, z)
 - [source:GetBuffersProcessed](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L243)(self)
 - [source:SetRolloffFactor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L236)(self, x)
-- source.BufferFormat = 4355
 - [source:Seek](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L417)(self, offset, type)
 - [source:SetReferenceDistance](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L236)(self, x)
 - [source:GetRolloffFactor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L243)(self)
@@ -34,10 +32,8 @@
 - [source:GetBufferCount](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
 - [source:GetFilterID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L243)(self)
 - [source:SetLooping](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L224)(self, bool)
-- source.Type = "source"
 - [source:GetState](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L243)(self)
 - [source:GetPosition](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L216)(self)
-- source.ClassName = "source"
 - [source:SetPosition](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L207)(self, x, y, z)
 - [source:PushBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio.lua#L449)(self, buffer)
 - [source:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L163)(self)

@@ -1,6 +1,4 @@
-- tree_node.Expand = true
 - [tree_node:AddNode](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L55)(self, str, id)
-- tree_node.Base = "button"
 - [tree_node:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L17)(self)
 - [tree_node:GetExpand](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
 - [tree_node:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L51)(self)
@@ -10,9 +8,5 @@
 - [tree_node:GetIndentWidth](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
 - [tree_node:SetExpand](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L79)(self, b)
 - [tree_node:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L92)(self, size)
-- tree_node.ClassName = "tree_node"
 - [tree_node:SetIcon](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L43)(self)
-- tree_node.Type = "panel"
-- tree_node.TypeBase = "base"
 - [tree_node:OnExpand](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L39)(self)
-- tree_node.IndentWidth = 16
