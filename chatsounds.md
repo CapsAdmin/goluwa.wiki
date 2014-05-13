@@ -1,0 +1,21 @@
+
+##shared
+
+- [chatsounds.BuildListFromMountedContent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L643)()
+- [chatsounds.TableToList](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L760)(tbl)
+- [chatsounds.Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L1405)()
+- [chatsounds.BuildTree](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L837)(name)
+- [chatsounds.Panic](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L1328)()
+- [chatsounds.BuildTreeFromAddon](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L850)()
+- [chatsounds.Update](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L1348)()
+- [chatsounds.BuildTreeFromCache](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L816)(list_data, tree_data)
+- [chatsounds.GetTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua#L13)()
+- [chatsounds.Say](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L1378)(ply, str, seed)
+- [chatsounds.GetSoundData](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L406)(snd)
+- [chatsounds.PlayScript](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L1196)(script, udata)
+- [chatsounds.TableToTree](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L778)(tbl)
+- [chatsounds.GetScript](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L1153)(str)
+- [chatsounds.MountPaks](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L354)()
+- [chatsounds.BuildSoundInfo](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L436)()
+- [chatsounds.CreateSound](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L245)(path, udata)
+- [chatsounds.ListToTable](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/chatsounds.lua#L735)(data)

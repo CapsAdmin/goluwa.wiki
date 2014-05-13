@@ -1,0 +1,40 @@
+- [particle_emitter:GetTrace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L167)(self)
+- particle_emitter.Speed = 1
+- particle_emitter.EmitCount = 1
+- [particle_emitter:GetRate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [particle_emitter:GetAdditive](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- particle_emitter.ThinkTime = 0.1
+- [particle_emitter:AddParticle](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/particles.lua#L200)(self)
+- [particle_emitter:GetEmitCount](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [particle_emitter:SetPos](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- particle_emitter.Type = "particle_emitter"
+- [particle_emitter:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/particles.lua#L58)(self)
+- [particle_emitter:GetCenterAttractionForce](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- particle_emitter.Mode2D = true
+- particle_emitter.ClassName = "particle_emitter"
+- [particle_emitter:SetEmitCount](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- [particle_emitter:SetAdditive](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- [particle_emitter:SetSpeed](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- [particle_emitter:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L163)(self)
+- [particle_emitter:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L145)(self, tbl, skip_gc_callback)
+- [particle_emitter:SetRate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- [particle_emitter:GetMode2D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- particle_emitter.CenterAttractionForce = 0
+- [particle_emitter:SetPosAttractionForce](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- [particle_emitter:GetThinkTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [particle_emitter:GetParticles](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/particles.lua#L196)(self)
+- [particle_emitter:Draw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/particles.lua#L135)(self)
+- [particle_emitter:SetThinkTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
+- [particle_emitter:Think](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/particles.lua#L68)(self, dt)
+- particle_emitter.PosAttractionForce = 0
+- [particle_emitter:GetPosAttractionForce](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [particle_emitter:Emit](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/particles.lua#L212)(self)
+- [particle_emitter:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L156)(self)
+- [particle_emitter:SetMode2D](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
+- particle_emitter.Pos = nil
+- particle_emitter.Additive = true
+- particle_emitter.Rate = 0.1
+- [particle_emitter:GetPos](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
+- [particle_emitter:GetSpeed](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L30)(self, var)
+- [particle_emitter:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L141)(self)
+- [particle_emitter:SetCenterAttractionForce](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)

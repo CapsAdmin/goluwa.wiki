@@ -1,8 +1,11 @@
-- [netmsg_user_filter:AddAll](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L103)(self)
+- [netmsg_user_filter:GetTrace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L167)(self)
+- [netmsg_user_filter:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L145)(self, tbl, skip_gc_callback)
+- [netmsg_user_filter:AddAll](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L100)(self)
 - netmsg_user_filter.Type = "netmsg_user_filter"
-- [netmsg_user_filter:AddAllExcept](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L111)(self, ply)
-- [netmsg_user_filter:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L124)(self, ply)
-- [netmsg_user_filter:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L130)(self)
-- [netmsg_user_filter:GetAll](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L130)(self)
-- [netmsg_user_filter:Add](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L118)(self, ply)
+- [netmsg_user_filter:AddAllExcept](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L108)(self, ply)
 - netmsg_user_filter.ClassName = "netmsg_user_filter"
+- [netmsg_user_filter:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L141)(self)
+- [netmsg_user_filter:GetAll](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L127)(self)
+- [netmsg_user_filter:Add](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L115)(self, ply)
+- [netmsg_user_filter:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/message.lua#L121)(self, ply)
+- [netmsg_user_filter:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L163)(self)

@@ -1,7 +1,10 @@
-- [model:Draw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/model.lua#L86)(self)
+- [model:GetTrace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L167)(self)
+- [model:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L145)(self, tbl, skip_gc_callback)
 - [model:GetTextureOverride](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
 - model.Type = "model"
 - model.ClassName = "model"
+- [model:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L141)(self)
+- [model:Draw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/model.lua#L86)(self)
+- [model:SetTextureOverride](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
 - [model:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/model.lua#L77)(self)
 - [model:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/render/model.lua#L102)(self)
-- [model:SetTextureOverride](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)

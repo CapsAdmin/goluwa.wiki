@@ -1,0 +1,12 @@
+- [gif:GetTrace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L167)(self)
+- [gif:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L145)(self, tbl, skip_gc_callback)
+- gif.Type = "gif"
+- [gif:GetFrameCount](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/gif.lua#L3)(self)
+- [gif:Draw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/gif.lua#L22)(self, x, y)
+- gif.ClassName = "gif"
+- [gif:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L141)(self)
+- [gif:GetTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/gif.lua#L11)(self, num)
+- [gif:SetFPS](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/gif.lua#L7)(self, fps)
+- [gif:GetTextures](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/gif.lua#L18)(self)
+- [gif:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L156)(self)
+- [gif:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/utilities.lua#L163)(self)

@@ -15,8 +15,8 @@
 - [default:LabelDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L209)(self, pnl, c)
 - [default:ButtonDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L174)(self, pnl, c)
 - [default:FrameLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L143)(self, pnl)
-- default.Type = "skin"
 - [default:PanelDrawInactive](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L63)(self, pnl, c)
+- default.Type = "skin"
 - default.Padding = 4
 - [default:ButtonTextDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L233)(self, pnl, c)
 - [default:FrameDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/skins/default.lua#L93)(self, pnl, c)

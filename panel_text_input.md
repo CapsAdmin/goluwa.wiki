@@ -1,4 +1,4 @@
-- [text_input:SetContent](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L96)(self, str)
+- [text_input:SetContent](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L102)(self, str)
 - [text_input:SetWrap](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L26)(self, b)
 - [text_input:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L35)(self)
 - text_input.LineSpacing = 3
@@ -10,13 +10,13 @@
 - [text_input:SetMultiline](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L21)(self, b)
 - text_input.EditorMode = false
 - text_input.MultiLine = false
-- [text_input:SizeToContents](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L105)(self)
+- [text_input:SizeToContents](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L111)(self)
 - text_input.FixedHeight = true
-- [text_input:OnCharInput](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L84)(self, char)
+- [text_input:OnCharInput](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L86)(self, char)
 - [text_input:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L31)(self)
 - [text_input:GetWrap](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
 - [text_input:OnKeyInput](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L64)(self, key, press)
-- [text_input:GetText](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L33)(self, var)
+- [text_input:GetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L98)(self, b)
 - [text_input:OnMouseInput](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L59)(self, button, press)
 - text_input.Type = "panel"
 - text_input.TypeBase = "base"
@@ -29,7 +29,7 @@
 - [text_input:GetEditorMode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(self, var)
 - text_input.Text = ""
 - text_input.LineNumbers = true
-- [text_input:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L88)(self, str)
+- [text_input:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L90)(self, str)
 - [text_input:SetLineNumbers](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L35)(self, var)
 - [text_input:SetLineSpacing](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L29)(self, var)
 - [text_input:GetCaretPos](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textinput.lua#L17)(self)

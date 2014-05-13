@@ -15,7 +15,7 @@
 - [alc.CloseDevice](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/alc.lua#L119)(...)
 - [alc.GetCurrentContext](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/alc.lua#L119)(...)
 - alc.debug = true
-- alc.device = nil
+- alc.device = cdata<struct ALCdevice_struct *>: 0x00884a90
 - [alc.CaptureStart](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/alc.lua#L119)(...)
 - [alc.CaptureSamples](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/alc.lua#L119)(...)
 - [alc.CaptureStop](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/alc.lua#L119)(...)

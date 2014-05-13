@@ -1,5 +1,6 @@
 - [textbutton:SetAlignNormal](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textbutton.lua#L24)(self)
 - textbutton.Base = "button"
+- [textbutton:GetLabel](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textbutton.lua#L16)(self)
 - [textbutton:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textbutton.lua#L6)(self)
 - [textbutton:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textbutton.lua#L41)(self)
 - textbutton.Type = "panel"
@@ -9,4 +10,3 @@
 - [textbutton:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textbutton.lua#L28)(self, str)
 - textbutton.TypeBase = "base"
 - [textbutton:SetTextOffset](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textbutton.lua#L20)(self)
-- [textbutton:GetLabel](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/textbutton.lua#L16)(self)

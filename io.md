@@ -8,7 +8,7 @@
 - [io.output](http://pgl.yoyo.org/luai/i/io.output)([C])
 - [io.open](http://pgl.yoyo.org/luai/i/io.open)([C])
 - [io.close](http://pgl.yoyo.org/luai/i/io.close)([C])
-- [io.write](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L156)(...)
+- [io.write](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L157)(...)
 - [io.popen](http://pgl.yoyo.org/luai/i/io.popen)([C])
 - [io.flush](http://pgl.yoyo.org/luai/i/io.flush)([C])
 - [io.type](http://pgl.yoyo.org/luai/i/io.type)([C])

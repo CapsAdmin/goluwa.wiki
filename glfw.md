@@ -20,16 +20,17 @@
 - [glfw.SetScrollCallback](https://www.google.com/search?q=glfw+AND+"glfwSetScrollCallback"+OR+"*SetScrollCallback")([C])
 - [glfw.GetMonitors](https://www.google.com/search?q=glfw+AND+"glfwGetMonitors"+OR+"*GetMonitors")([C])
 - [glfw.SetMonitorCallback](https://www.google.com/search?q=glfw+AND+"glfwSetMonitorCallback"+OR+"*SetMonitorCallback")([C])
-- [glfw.SetGamma](https://www.google.com/search?q=glfw+AND+"glfwSetGamma"+OR+"*SetGamma")([C])
+- [glfw.PostEmptyEvent](https://www.google.com/search?q=glfw+AND+"glfwPostEmptyEvent"+OR+"*PostEmptyEvent")([C])
 - [glfw.GetJoystickButtons](https://www.google.com/search?q=glfw+AND+"glfwGetJoystickButtons"+OR+"*GetJoystickButtons")([C])
 - [glfw.SwapBuffers](https://www.google.com/search?q=glfw+AND+"glfwSwapBuffers"+OR+"*SwapBuffers")([C])
 - [glfw.GetVideoModes](https://www.google.com/search?q=glfw+AND+"glfwGetVideoModes"+OR+"*GetVideoModes")([C])
 - [glfw.SetWindowSize](https://www.google.com/search?q=glfw+AND+"glfwSetWindowSize"+OR+"*SetWindowSize")([C])
+- [glfw.SetCursor](https://www.google.com/search?q=glfw+AND+"glfwSetCursor"+OR+"*SetCursor")([C])
 - [glfw.GetMouseButton](https://www.google.com/search?q=glfw+AND+"glfwGetMouseButton"+OR+"*GetMouseButton")([C])
-- [glfw.SetMouseButtonCallback](https://www.google.com/search?q=glfw+AND+"glfwSetMouseButtonCallback"+OR+"*SetMouseButtonCallback")([C])
+- [glfw.SetCursorPosCallback](https://www.google.com/search?q=glfw+AND+"glfwSetCursorPosCallback"+OR+"*SetCursorPosCallback")([C])
 - [glfw.SetWindowIconifyCallback](https://www.google.com/search?q=glfw+AND+"glfwSetWindowIconifyCallback"+OR+"*SetWindowIconifyCallback")([C])
 - [glfw.GetWindowUserPointer](https://www.google.com/search?q=glfw+AND+"glfwGetWindowUserPointer"+OR+"*GetWindowUserPointer")([C])
-- [glfw.SetDropCallback](https://www.google.com/search?q=glfw+AND+"glfwSetDropCallback"+OR+"*SetDropCallback")([C])
+- [glfw.SetErrorCallback](https://www.google.com/search?q=glfw+AND+"glfwSetErrorCallback"+OR+"*SetErrorCallback")([C])
 - [glfw.SetWindowFocusCallback](https://www.google.com/search?q=glfw+AND+"glfwSetWindowFocusCallback"+OR+"*SetWindowFocusCallback")([C])
 - glfw.header = "typedef void (*GLFWglproc)(void);\
 typedef struct GLFWmonitor GLFWmonitor;\
@@ -50,6 +51,7 @@ typedef void (* GLFWkeyfun)(GLFWwindow*,int,int,int,int);\
 typedef void (* GLFWcharfun)(GLFWwindow*,unsigned int);\
 typedef void (* GLFWdropfun)(GLFWwindow*,int,const char**);\
 typedef void (* GLFWmonitorfun)(GLFWmonitor*,int);\
+typedef struct GLFWcursor GLFWcursor;\
 typedef struct GLFWvidmode\
 {\
     int width;\
@@ -59,7 +61,6 @@ typedef struct GLFWvidmode\
     int blueBits;\
     int refreshRate;\
 } GLFWvidmode;\
-\
 typedef struct GLFWgammaramp\
 {\
     unsigned short* red;\
@@ -67,6 +68,15 @@ typedef struct GLFWgammaramp\
     unsigned short* blue;\
     unsigned int size;\
 } GLFWgammaramp;\
+typedef struct GLFWimage\
+{\
+    int width;\
+    int height;\
+    unsigned char* pixels;\
+} GLFWimage;\
+GLFWcursor* glfwCreateCursor(const GLFWimage* image, int xhot, int yhot);\
+void glfwDestroyCursor(GLFWcursor* cursor);\
+void glfwSetCursor(GLFWwindow* window, GLFWcursor* cursor);\
 \
 int glfwInit(void);\
 void glfwTerminate(void);\
@@ -142,6 +152,7 @@ void glfwSwapInterval(int interval);\
 int glfwExtensionSupported(const char* extension);\
 GLFWglproc glfwGetProcAddress(const char* procname);\
 "
+- [glfw.CreateCursor](https://www.google.com/search?q=glfw+AND+"glfwCreateCursor"+OR+"*CreateCursor")([C])
 - [glfw.SetKeyCallback](https://www.google.com/search?q=glfw+AND+"glfwSetKeyCallback"+OR+"*SetKeyCallback")([C])
 - [glfw.GetMonitorName](https://www.google.com/search?q=glfw+AND+"glfwGetMonitorName"+OR+"*GetMonitorName")([C])
 - [glfw.SwapInterval](https://www.google.com/search?q=glfw+AND+"glfwSwapInterval"+OR+"*SwapInterval")([C])
@@ -157,35 +168,36 @@ GLFWglproc glfwGetProcAddress(const char* procname);\
 - [glfw.EnumToString](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/glfw/init.lua#L36)(num)
 - [glfw.GetProcAddress](https://www.google.com/search?q=glfw+AND+"glfwGetProcAddress"+OR+"*GetProcAddress")([C])
 - [glfw.ExtensionSupported](https://www.google.com/search?q=glfw+AND+"glfwExtensionSupported"+OR+"*ExtensionSupported")([C])
+- [glfw.GetMonitorPos](https://www.google.com/search?q=glfw+AND+"glfwGetMonitorPos"+OR+"*GetMonitorPos")([C])
 - [glfw.RestoreWindow](https://www.google.com/search?q=glfw+AND+"glfwRestoreWindow"+OR+"*RestoreWindow")([C])
-- [glfw.SetErrorCallback](https://www.google.com/search?q=glfw+AND+"glfwSetErrorCallback"+OR+"*SetErrorCallback")([C])
-- [glfw.WaitEvents](https://www.google.com/search?q=glfw+AND+"glfwWaitEvents"+OR+"*WaitEvents")([C])
 - [glfw.SetTime](https://www.google.com/search?q=glfw+AND+"glfwSetTime"+OR+"*SetTime")([C])
+- [glfw.WaitEvents](https://www.google.com/search?q=glfw+AND+"glfwWaitEvents"+OR+"*WaitEvents")([C])
 - [glfw.GetTime](https://www.google.com/search?q=glfw+AND+"glfwGetTime"+OR+"*GetTime")([C])
+- [glfw.GetClipboardString](https://www.google.com/search?q=glfw+AND+"glfwGetClipboardString"+OR+"*GetClipboardString")([C])
 - [glfw.GetVersion](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/glfw/init.lua#L69)()
 - [glfw.SetWindowPos](https://www.google.com/search?q=glfw+AND+"glfwSetWindowPos"+OR+"*SetWindowPos")([C])
 - [glfw.GetWindowMonitor](https://www.google.com/search?q=glfw+AND+"glfwGetWindowMonitor"+OR+"*GetWindowMonitor")([C])
-- [glfw.GetClipboardString](https://www.google.com/search?q=glfw+AND+"glfwGetClipboardString"+OR+"*GetClipboardString")([C])
 - [glfw.GetJoystickName](https://www.google.com/search?q=glfw+AND+"glfwGetJoystickName"+OR+"*GetJoystickName")([C])
+- [glfw.SetDropCallback](https://www.google.com/search?q=glfw+AND+"glfwSetDropCallback"+OR+"*SetDropCallback")([C])
 - [glfw.SetWindowShouldClose](https://www.google.com/search?q=glfw+AND+"glfwSetWindowShouldClose"+OR+"*SetWindowShouldClose")([C])
-- [glfw.SetCursorPosCallback](https://www.google.com/search?q=glfw+AND+"glfwSetCursorPosCallback"+OR+"*SetCursorPosCallback")([C])
+- [glfw.JoystickPresent](https://www.google.com/search?q=glfw+AND+"glfwJoystickPresent"+OR+"*JoystickPresent")([C])
 - [glfw.GetJoystickAxes](https://www.google.com/search?q=glfw+AND+"glfwGetJoystickAxes"+OR+"*GetJoystickAxes")([C])
 - [glfw.GetInputMode](https://www.google.com/search?q=glfw+AND+"glfwGetInputMode"+OR+"*GetInputMode")([C])
 - [glfw.WindowShouldClose](https://www.google.com/search?q=glfw+AND+"glfwWindowShouldClose"+OR+"*WindowShouldClose")([C])
-- [glfw.GetMonitorPos](https://www.google.com/search?q=glfw+AND+"glfwGetMonitorPos"+OR+"*GetMonitorPos")([C])
-- [glfw.PollEvents](https://www.google.com/search?q=glfw+AND+"glfwPollEvents"+OR+"*PollEvents")([C])
+- [glfw.GetMonitorPhysicalSize](https://www.google.com/search?q=glfw+AND+"glfwGetMonitorPhysicalSize"+OR+"*GetMonitorPhysicalSize")([C])
+- [glfw.SetWindowPosCallback](https://www.google.com/search?q=glfw+AND+"glfwSetWindowPosCallback"+OR+"*SetWindowPosCallback")([C])
 - [glfw.IconifyWindow](https://www.google.com/search?q=glfw+AND+"glfwIconifyWindow"+OR+"*IconifyWindow")([C])
 - [glfw.GetWindowPos](https://www.google.com/search?q=glfw+AND+"glfwGetWindowPos"+OR+"*GetWindowPos")([C])
-- [glfw.JoystickPresent](https://www.google.com/search?q=glfw+AND+"glfwJoystickPresent"+OR+"*JoystickPresent")([C])
-- [glfw.SetWindowPosCallback](https://www.google.com/search?q=glfw+AND+"glfwSetWindowPosCallback"+OR+"*SetWindowPosCallback")([C])
+- [glfw.SetWindowSizeCallback](https://www.google.com/search?q=glfw+AND+"glfwSetWindowSizeCallback"+OR+"*SetWindowSizeCallback")([C])
+- [glfw.PollEvents](https://www.google.com/search?q=glfw+AND+"glfwPollEvents"+OR+"*PollEvents")([C])
 - [glfw.SetWindowTitle](https://www.google.com/search?q=glfw+AND+"glfwSetWindowTitle"+OR+"*SetWindowTitle")([C])
 - [glfw.GetCurrentContext](https://www.google.com/search?q=glfw+AND+"glfwGetCurrentContext"+OR+"*GetCurrentContext")([C])
-- [glfw.SetWindowSizeCallback](https://www.google.com/search?q=glfw+AND+"glfwSetWindowSizeCallback"+OR+"*SetWindowSizeCallback")([C])
+- [glfw.DestroyCursor](https://www.google.com/search?q=glfw+AND+"glfwDestroyCursor"+OR+"*DestroyCursor")([C])
 - [glfw.GetCursorPos](https://www.google.com/search?q=glfw+AND+"glfwGetCursorPos"+OR+"*GetCursorPos")([C])
 - [glfw.GetFramebufferSize](https://www.google.com/search?q=glfw+AND+"glfwGetFramebufferSize"+OR+"*GetFramebufferSize")([C])
 - [glfw.DestroyWindow](https://www.google.com/search?q=glfw+AND+"glfwDestroyWindow"+OR+"*DestroyWindow")([C])
 - [glfw.HideWindow](https://www.google.com/search?q=glfw+AND+"glfwHideWindow"+OR+"*HideWindow")([C])
-- [glfw.PostEmptyEvent](https://www.google.com/search?q=glfw+AND+"glfwPostEmptyEvent"+OR+"*PostEmptyEvent")([C])
+- [glfw.SetGamma](https://www.google.com/search?q=glfw+AND+"glfwSetGamma"+OR+"*SetGamma")([C])
 - [glfw.SetWindowRefreshCallback](https://www.google.com/search?q=glfw+AND+"glfwSetWindowRefreshCallback"+OR+"*SetWindowRefreshCallback")([C])
 - [glfw.GetWindowSize](https://www.google.com/search?q=glfw+AND+"glfwGetWindowSize"+OR+"*GetWindowSize")([C])
-- [glfw.GetMonitorPhysicalSize](https://www.google.com/search?q=glfw+AND+"glfwGetMonitorPhysicalSize"+OR+"*GetMonitorPhysicalSize")([C])
+- [glfw.SetMouseButtonCallback](https://www.google.com/search?q=glfw+AND+"glfwSetMouseButtonCallback"+OR+"*SetMouseButtonCallback")([C])
