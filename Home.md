@@ -23,9 +23,13 @@
 * [[audio_capture|audio_capture]]
 * [[socket_server|socket_server]]
 * [[player|player]]
+
+## entity
 * [[base|entity_base]]
 * [[model|entity_model]]
 * [[player|entity_player]]
+
+## panel
 * [[tree_node|panel_tree_node]]
 * [[tab_bar_button|panel_tab_bar_button]]
 * [[slider|panel_slider]]
@@ -52,6 +56,8 @@
 * [[frame|panel_frame]]
 * [[container|panel_container]]
 * [[button|panel_button]]
+
+## skin
 * [[default|skin_default]]
 
 ## libraries
