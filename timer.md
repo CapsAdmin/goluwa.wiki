@@ -1,10 +1,10 @@
 
 ##shared
 
-- timer.total_time = 4812.7619628054
+- timer.total_time = 4932.456270834
 - [timer.GetTime](http://pgl.yoyo.org/luai/i/timer.GetTime)([C])
 - [timer.Delay](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua#L75)(time, callback, obj)
-- timer.frame_time = 0.016666923248522
+- timer.frame_time = 0.016666923247612
 - [timer.Create](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua#L100)(id, time, repeats, callback, run_now)
 - timer.realtime = 0
 - [timer.Update](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/timer.lua#L136)(...)
