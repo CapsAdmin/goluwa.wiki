@@ -20,7 +20,7 @@
 - [assimp.GetMemoryRequirements](https://www.google.com/search?q=assimp+AND+"assimpGetMemoryRequirements"+OR+"*GetMemoryRequirements")([C])
 - [assimp.GetPredefinedLogStream](https://www.google.com/search?q=assimp+AND+"assimpGetPredefinedLogStream"+OR+"*GetPredefinedLogStream")([C])
 - [assimp.ImportFileExWithProperties](https://www.google.com/search?q=assimp+AND+"assimpImportFileExWithProperties"+OR+"*ImportFileExWithProperties")([C])
-- [assimp.ImportFileEx](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/ffi_binds/assimp/init.lua#L27)(path, flags, flip_normals, uv_mult)
+- [assimp.ImportFileEx](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-assimp/init.lua#L28)(path, flags, flip_normals, uv_mult)
 - [assimp.ImportFileFromMemoryWithProperties](https://www.google.com/search?q=assimp+AND+"assimpImportFileFromMemoryWithProperties"+OR+"*ImportFileFromMemoryWithProperties")([C])
 - [assimp.ImportFileFromMemory](https://www.google.com/search?q=assimp+AND+"assimpImportFileFromMemory"+OR+"*ImportFileFromMemory")([C])
 - [assimp.ImportFile](https://www.google.com/search?q=assimp+AND+"assimpImportFile"+OR+"*ImportFile")([C])

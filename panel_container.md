@@ -1,4 +1,4 @@
-- [container:GetCollapse](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L36)(var)
+- [container:GetCollapse](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L36)(var)
 - [container:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/container.lua#L8)()
 - [container:SetCollapse](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/container.lua#L18)(b)
 - [container:SetText](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/container.lua#L28)(...)

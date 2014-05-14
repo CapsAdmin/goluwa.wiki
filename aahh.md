@@ -21,7 +21,7 @@
 - [aahh.GetWorld](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/init.lua#L22)()
 - [aahh.Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/init.lua#L8)()
 - [aahh.IsMouseDown](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/input.lua#L7)(button)
-- [aahh.IsSet](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/low_level/class.lua#L48)(tbl, name, def)
+- [aahh.IsSet](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L48)(tbl, name, def)
 - [aahh.KeyInput](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/input.lua#L56)(key, press)
 - [aahh.MouseInput](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/input.lua#L30)(key, press, pos)
 - [aahh.Panic](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/init.lua#L61)()
