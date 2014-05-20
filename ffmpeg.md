@@ -1,7 +1,7 @@
 
 ##shared
 
-- [ffmpeg.Open](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L496)(data, config)
+- [ffmpeg.Open](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L566)(data, config)
 - [ffmpeg.av_abuffersink_params_alloc](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L34)(...)
 - [ffmpeg.av_add_index_entry](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L34)(...)
 - [ffmpeg.av_add_q](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L34)(...)
@@ -739,7 +739,6 @@
 - [ffmpeg.avutil_license](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L34)(...)
 - [ffmpeg.avutil_version](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L34)(...)
 - [ffmpeg.lua_dictionary_to_table](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L78)(dict)
-- [ffmpeg.lua_get_last_error](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L93)()
 - [ffmpeg.lua_initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L53)()
 - [ffmpeg.lua_table_to_dictionary](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L66)(tbl)
 - [ffmpeg.swr_alloc](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/modules/lj-ffmpeg/init.lua#L34)(...)
