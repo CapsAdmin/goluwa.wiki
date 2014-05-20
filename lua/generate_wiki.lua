@@ -121,6 +121,6 @@ for k,v in pairs(all_args) do
 	table.insert(temp, ("* %s \n"):format(k))
 end
 table.sort(temp, function(a, b) return a < b end)
-vfs.Write("%ROOT%/.wiki/argument_types.md", table.concat(temp))
+vfs.Write("%ROOT%/wiki/argument_types.md", table.concat(temp))
 
-vfs.Write("%ROOT%/.wiki/Home.md", table.concat(home, "\n")) 
+vfs.Write("%ROOT%/wiki/Home.md", table.concat(home, "\n")) 
