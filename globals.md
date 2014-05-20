@@ -40,7 +40,7 @@
 - [getlogfile](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L211)(name)
 - [getmetatable](http://pgl.yoyo.org/luai/i/getmetatable)([C])
 - [hasindex](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/globals.lua#L127)(var)
-- [include](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L367)(source)
+- [include](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/init.lua#L374)(source)
 - [ipairs](http://pgl.yoyo.org/luai/i/ipairs)([C])
 - [istype](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/globals.lua#L214)(var)
 - [load](http://pgl.yoyo.org/luai/i/load)([C])

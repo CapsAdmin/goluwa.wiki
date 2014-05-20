@@ -51,6 +51,7 @@
 * d 
 * data 
 * debug 
+* decode 
 * def 
 * default 
 * delay 
@@ -66,6 +67,7 @@
 * e 
 * effect 
 * element 
+* encode 
 * enum 
 * env 
 * env_name 
@@ -164,7 +166,6 @@
 * no_translation 
 * noupdate 
 * now 
-* nullval 
 * num 
 * obj 
 * off 
@@ -177,10 +178,8 @@
 * output_type 
 * ox 
 * oy 
-* p 
 * panel 
 * parent 
-* pat 
 * path 
 * path_hint 
 * pattern 
@@ -197,7 +196,6 @@
 * prev_w 
 * print_error 
 * r 
-* raw 
 * read_only 
 * reader 
 * reason 
@@ -240,13 +238,11 @@
 * speed 
 * start 
 * start_offset 
-* state 
 * steam_id 
 * stop_offset 
 * str 
 * struct 
 * structure 
-* subj 
 * sx 
 * sy 
 * t 
@@ -254,7 +250,6 @@
 * tags 
 * target 
 * tbl 
-* test 
 * tex 
 * text 
 * texture_scale 

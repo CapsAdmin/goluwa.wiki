@@ -62,9 +62,9 @@ local function add_lib(lib_name, val, nolibname, meta)
 			add_func(lib_name, name, func, nolibname, meta)
 		--[[elseif type(func) ~= "table" then 
 			if nolibname then
-				add("- %s = %s", name, luadata.ToString(func), nolibname)
+				add("- %s = %s", name, serializer.GetLibrary("luadata").ToString(func), nolibname)
 			else
-				add("- %s.%s = %s", lib_name, name, luadata.ToString(func), nolibname)
+				add("- %s.%s = %s", lib_name, name, serializer.GetLibrary("luadata").ToString(func), nolibname)
 			end]]
 		end
 	end
