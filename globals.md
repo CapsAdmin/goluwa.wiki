@@ -23,7 +23,6 @@
 - [SuperShader](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/super_shader.lua#L325)(shader_id, data, base)
 - [TCCState](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L99)()
 - [Texture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/texture.lua#L321)(width, height, buffer, format)
-- [Thinker](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L61)(callback, speed, in_seconds, run_now)
 - [Vec2](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L64)(a, b)
 - [Vec3](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L66)(a, b, c)
 - [VertexBufferForSuperShader](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/super_shader.lua#L34)(mat, tbl)

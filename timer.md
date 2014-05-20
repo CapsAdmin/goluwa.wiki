@@ -1,12 +1,9 @@
 
 ##shared
 
-- [timer.Create](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L100)(id, time, repeats, callback, run_now)
-- [timer.Delay](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L75)(time, callback, obj)
-- [timer.GetFrameTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L9)()
-- [timer.GetTime](http://pgl.yoyo.org/luai/i/timer.GetTime)([C])
-- [timer.GetTotalTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L13)()
-- [timer.Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L132)(id)
-- [timer.Thinker](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L61)(callback, speed, in_seconds, run_now)
-- [timer.Update](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L136)(...)
-- [timer.clock](https://www.google.com/search?q=timer+AND+"timerclock"+OR+"*clock")([C])
+- [timer.GetElapsedTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L19)()
+- [timer.GetFrameTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L6)()
+- [timer.GetSystemTime](https://www.google.com/search?q=timer+AND+"timerGetSystemTime"+OR+"*GetSystemTime")([C])
+- [timer.SetElapsedTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L24)(num)
+- [timer.SetFrameTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L11)(dt)
+- [timer.SetSystemTimeClock](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L32)(func)

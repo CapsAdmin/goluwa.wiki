@@ -9,7 +9,7 @@
 - [chatsounds.CreateSound](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L245)(path, udata)
 - [chatsounds.GetScript](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L1153)(str)
 - [chatsounds.GetSoundData](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L406)(snd)
-- [chatsounds.GetTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L13)()
+- [chatsounds.GetTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/timer.lua#L19)()
 - [chatsounds.Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L1405)()
 - [chatsounds.ListToTable](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L735)(data)
 - [chatsounds.MountPaks](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L354)()
