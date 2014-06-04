@@ -1,0 +1,7 @@
+- [panel checkbox:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L7)()
+- [panel checkbox:IsChecked](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L54)(var)
+- [panel checkbox:OnChecked](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L20)(b)
+- [panel checkbox:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L24)()
+- [panel checkbox:OnMouseInput](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L11)(key, press)
+- [panel checkbox:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/checkbox.lua#L28)()
+- [panel checkbox:SetChecked](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L52)(var)

@@ -87,17 +87,6 @@ for name, meta in pairs(utilities.GetMetaTables()) do
 	table.insert(home, "* [[" .. name .. "|" .. name .. "]]")
 end
 
-for name, classes in pairs(class.GetAllTypes()) do
-	table.insert(home, "")
-	table.insert(home, "## " .. name)
-		
-	for class, meta in pairs(classes) do		
-		add_lib(class, meta, nil, true)
-		write(name .. "_" .. class) 
-		table.insert(home, "* [[" .. class .. "|" .. name .. "_" .. class .. "]]")
-	end
-end
-
 table.insert(home, "")
 table.insert(home, "## libraries")
  

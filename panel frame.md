@@ -1,0 +1,8 @@
+- [panel frame:CanDrag](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L18)(button, press, pos)
+- [panel frame:GetTitle](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L33)(var)
+- [panel frame:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L24)()
+- [panel frame:OnClose](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L43)()
+- [panel frame:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L47)()
+- [panel frame:OnPostDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L51)()
+- [panel frame:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L55)()
+- [panel frame:SetTitle](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/frame.lua#L11)(str)

@@ -8,12 +8,12 @@
 - [tcc_state:DefineSymbol](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(...)
 - [tcc_state:GetFunction](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L82)(name, ret, args)
 - [tcc_state:GetSymbol](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(...)
-- [tcc_state:GetTrace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities.lua#L182)()
-- [tcc_state:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities.lua#L178)()
+- [tcc_state:GetTrace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utilities.lua#L170)()
+- [tcc_state:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utilities.lua#L166)()
 - [tcc_state:New(void);
 
 void tccDelete](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(...)
-- [tcc_state:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities.lua#L160)(tbl, skip_gc_callback)
+- [tcc_state:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utilities.lua#L148)(tbl, skip_gc_callback)
 - [tcc_state:OnError](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L94)(msg, opaque)
 - [tcc_state:OutputFile](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(...)
 - [tcc_state:Relocate](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(...)
@@ -24,4 +24,4 @@ void tccDelete](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autoru
 - [tcc_state:SetOptions](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(...)
 - [tcc_state:SetOutputType](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L59)(output_type)
 - [tcc_state:UndefineSymbol](https://github.com/CapsAdmin/goluwa/blob/master/TinyC/lua/autorun/tinyc.lua#L45)(...)
-- [tcc_state:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities.lua#L156)()
+- [tcc_state:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utilities.lua#L144)()

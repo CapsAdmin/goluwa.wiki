@@ -11,4 +11,4 @@
 - [io.read](http://pgl.yoyo.org/luai/i/io.read)([C])
 - [io.tmpfile](http://pgl.yoyo.org/luai/i/io.tmpfile)([C])
 - [io.type](http://pgl.yoyo.org/luai/i/io.type)([C])
-- [io.write](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/console_curses.lua#L213)(...)
+- [io.write](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/console_curses.lua#L236)(...)
