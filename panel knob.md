@@ -1,7 +1,0 @@
-- [panel knob:GetDefaultValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L30)(var)
-- [panel knob:GetValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L30)(var)
-- [panel knob:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/knob.lua#L8)(size)
-- [panel knob:OnMouseInput](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/knob.lua#L42)(button, press, pos)
-- [panel knob:OnValueChanged](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/knob.lua#L40)(num)
-- [panel knob:SetDefaultValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L29)(var)
-- [panel knob:SetValue](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/knob.lua#L32)(num)

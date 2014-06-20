@@ -81,7 +81,7 @@ write("globals")
 
 table.insert(home, "## objects")
 
-for name, meta in pairs(utilities.GetMetaTables()) do
+for name, meta in pairs(metatable.GetAll()) do
 	add_lib(name, meta, nil, true)
 	write(name) 
 	table.insert(home, "* [[" .. name .. "|" .. name .. "]]")

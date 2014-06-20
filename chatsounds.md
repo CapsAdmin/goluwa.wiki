@@ -15,7 +15,7 @@
 - [chatsounds.MountPaks](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L397)()
 - [chatsounds.Panic](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L1349)()
 - [chatsounds.PlayScript](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L1217)(script, udata)
-- [chatsounds.Say](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L1399)(ply, str, seed)
+- [chatsounds.Say](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L1399)(client, str, seed)
 - [chatsounds.Shutdown](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L1459)()
 - [chatsounds.TableToList](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L781)(tbl)
 - [chatsounds.TableToTree](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/chatsounds.lua#L799)(tbl)

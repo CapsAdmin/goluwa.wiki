@@ -1,3 +1,0 @@
-- [null_meta:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/null.lua#L12)()
-- [null_meta:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/null.lua#L20)(key)
-- [null_meta:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/null.lua#L16)()

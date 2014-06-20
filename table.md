@@ -3,7 +3,7 @@
 
 - [table.clear](http://pgl.yoyo.org/luai/i/table.clear)([C])
 - [table.concat](http://pgl.yoyo.org/luai/i/table.concat)([C])
-- [table.copy](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L188)(obj, skip_meta)
+- [table.copy](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L198)(obj, skip_meta)
 - [table.count](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L84)(tbl)
 - [table.fixindices](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L50)(tbl)
 - [table.foreach](nil)()

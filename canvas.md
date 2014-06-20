@@ -1,0 +1,5 @@
+- [canvas:DrawChildren](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/canvas.lua#L26)(size)
+- [canvas:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/canvas.lua#L6)()
+- [canvas:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/canvas.lua#L38)(size)
+- [canvas:OnMouseMove](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/canvas.lua#L53)(pos, inside)
+- [canvas:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/canvas.lua#L11)()
