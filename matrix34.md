@@ -1,0 +1,7 @@
+- [matrix34:GetTranslation](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/matrix34.lua#L23)(a)
+- [matrix34:Scale](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/matrix34.lua#L38)(a, b)
+- [matrix34:SetIdentity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/matrix34.lua#L54)(a)
+- [matrix34:SetTranslation](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/matrix34.lua#L15)(a, b)
+- [matrix34:Translate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/matrix34.lua#L32)(a, b)
+- [matrix34:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L26)(key)
+- [matrix34:__newindex](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L38)(key, val)

@@ -1,3 +1,3 @@
-- [tree:AddNode](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L109)(str, id, pos)
-- [tree:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L100)()
-- [tree:RemovePanel](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/tree.lua#L129)(pnl)
+- [tree:AddNode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tree.lua#L109)(str, id, pos)
+- [tree:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tree.lua#L100)()
+- [tree:RemovePanel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tree.lua#L129)(pnl)

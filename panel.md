@@ -1,1 +1,1 @@
-- [panel:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/aahh/lua/aahh/panels/panel.lua#L5)()
+- [panel:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/panel.lua#L5)()

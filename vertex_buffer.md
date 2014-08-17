@@ -4,5 +4,5 @@
 - [vertex_buffer:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/metatable/base_template.lua#L20)(tbl, skip_gc_callback)
 - [vertex_buffer:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/vertex_buffer.lua#L22)()
 - [vertex_buffer:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/metatable/base_template.lua#L37)(...)
-- [vertex_buffer:UpdateBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/vertex_buffer.lua#L34)(vertices, indices)
+- [vertex_buffer:UpdateBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/vertex_buffer.lua#L34)(vertices, indices, vertices_size, indices_size)
 - [vertex_buffer:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/metatable/base_template.lua#L16)()
