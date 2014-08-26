@@ -1,0 +1,8 @@
+- [packedrectangle:FindNode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/../packed_rectangle.lua#L3)(root, w, h)
+- [packedrectangle:Fit](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/../packed_rectangle.lua#L18)(w, h)
+- [packedrectangle:GetTrace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/metatable/base_template.lua#L56)()
+- [packedrectangle:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/metatable/base_template.lua#L52)()
+- [packedrectangle:New](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/metatable/base_template.lua#L28)(tbl, skip_gc_callback)
+- [packedrectangle:Remove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/metatable/base_template.lua#L45)(...)
+- [packedrectangle:SplitNode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/../packed_rectangle.lua#L11)(node, w, h)
+- [packedrectangle:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/metatable/base_template.lua#L24)()

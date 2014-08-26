@@ -1,7 +1,7 @@
 - [ang3:Abs](nil)(a)
 - [ang3:AngleDifference](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/ang3.lua#L55)(a, b)
 - [ang3:Ceil](nil)(a)
-- [ang3:Clamp](nil)(a)
+- [ang3:Clamp](nil)(a, b, c)
 - [ang3:Copy](nil)(a)
 - [ang3:Deg](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/ang3.lua#L92)()
 - [ang3:Floor](nil)(a)

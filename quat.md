@@ -1,6 +1,6 @@
 - [quat:Abs](nil)(a)
 - [quat:Ceil](nil)(a)
-- [quat:Clamp](nil)(a)
+- [quat:Clamp](nil)(a, b, c)
 - [quat:Copy](nil)(a)
 - [quat:Floor](nil)(a)
 - [quat:GetAbs](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L70)(...)

@@ -1,6 +1,6 @@
 - [vec3:Abs](nil)(a)
 - [vec3:Ceil](nil)(a)
-- [vec3:Clamp](nil)(a)
+- [vec3:Clamp](nil)(a, b, c)
 - [vec3:Copy](nil)(a)
 - [vec3:Cross](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/vec3.lua#L103)(a, b)
 - [vec3:Distance](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/vec3.lua#L71)(a, b)

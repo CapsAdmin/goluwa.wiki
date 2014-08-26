@@ -1,7 +1,7 @@
 - [rect:Abs](nil)(a)
 - [rect:Ceil](nil)(a)
 - [rect:Center](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/rect.lua#L54)()
-- [rect:Clamp](nil)(a)
+- [rect:Clamp](nil)(a, b, c)
 - [rect:Constructor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/rect.lua#L10)(a, b, c, d)
 - [rect:Copy](nil)(a)
 - [rect:Expand](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/rect.lua#L43)(amt)
