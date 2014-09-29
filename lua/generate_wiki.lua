@@ -83,7 +83,7 @@ table.insert(home, "## objects")
 
 for _, meta in pairs(prototype.GetAllRegistered()) do
 	local name = meta.Type
-	if meta.ClassName and meta.ClassName ~= name then
+	if meta.ClassName and meta.ClassName:lower() ~= name:lower() then 
 		name = name .. "_" .. meta.ClassName
 	end
 	add_lib(name, meta, nil, true)

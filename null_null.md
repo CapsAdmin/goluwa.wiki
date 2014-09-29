@@ -1,3 +1,0 @@
-- [null_NULL:IsValid](nil)()
-- [null_NULL:__index](nil)(key)
-- [null_NULL:__tostring](nil)()
