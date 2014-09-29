@@ -81,7 +81,11 @@ write("globals")
 
 table.insert(home, "## objects")
 
-for name, meta in pairs(metatable.GetAll()) do
+for _, meta in pairs(prototype.GetAllRegistered()) do
+	local name = meta.Type
+	if meta.ClassName and meta.ClassName ~= name then
+		name = name .. "_" .. meta.ClassName
+	end
 	add_lib(name, meta, nil, true)
 	write(name) 
 	table.insert(home, "* [[" .. name .. "|" .. name .. "]]")

@@ -1,0 +1,4 @@
+- [panel_tab_bar:AddTab](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tabbed.lua#L114)(title, fill_pnl)
+- [panel_tab_bar:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tabbed.lua#L73)()
+- [panel_tab_bar:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tabbed.lua#L89)()
+- [panel_tab_bar:SelectTab](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tabbed.lua#L94)(title)

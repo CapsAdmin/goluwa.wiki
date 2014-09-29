@@ -1,4 +1,0 @@
-- [container:GetCollapse](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L36)(var)
-- [container:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/container.lua#L8)()
-- [container:SetCollapse](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/container.lua#L18)(b)
-- [container:SetText](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/container.lua#L28)(...)

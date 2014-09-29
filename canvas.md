@@ -1,5 +1,0 @@
-- [canvas:DrawChildren](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/canvas.lua#L32)(size)
-- [canvas:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/canvas.lua#L6)()
-- [canvas:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/canvas.lua#L42)(size)
-- [canvas:OnMouseMove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/canvas.lua#L56)(pos, inside)
-- [canvas:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/canvas.lua#L11)()

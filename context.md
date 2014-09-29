@@ -1,7 +1,0 @@
-- [context:AddOption](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L54)(icon, str, callback)
-- [context:AddSpace](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L65)()
-- [context:GetIconSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/class.lua#L36)(var)
-- [context:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L39)()
-- [context:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L76)()
-- [context:OnLayoutRequest](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L72)()
-- [context:SetIconSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L46)(siz)

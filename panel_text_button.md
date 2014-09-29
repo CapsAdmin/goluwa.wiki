@@ -1,0 +1,8 @@
+- [panel_text_button:GetLabel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/text_button.lua#L16)()
+- [panel_text_button:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/text_button.lua#L6)()
+- [panel_text_button:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/text_button.lua#L41)()
+- [panel_text_button:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/text_button.lua#L45)()
+- [panel_text_button:SetAlignNormal](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/text_button.lua#L24)(...)
+- [panel_text_button:SetFont](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/text_button.lua#L37)(name)
+- [panel_text_button:SetTextOffset](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/text_button.lua#L20)(...)
+- [panel_text_button:SetText](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/text_button.lua#L28)(str)

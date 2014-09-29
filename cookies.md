@@ -1,6 +1,6 @@
 
 ##shared
 
-- [cookies.Get](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/cookies.lua#L15)(key, def)
-- [cookies.Reload](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/cookies.lua#L23)()
-- [cookies.Set](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/cookies.lua#L5)(key, value)
+- [cookies.Get](nil)(key, def)
+- [cookies.Reload](nil)()
+- [cookies.Set](nil)(key, value)

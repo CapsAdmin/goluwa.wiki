@@ -1,11 +1,15 @@
 
 ##shared
 
-- [profiler.GetBenchmark](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/profiler.lua#L226)(type)
-- [profiler.PrintBenchmark](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/profiler.lua#L296)(benchmark, type)
-- [profiler.Restart](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/profiler.lua#L217)()
-- [profiler.Running](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/profiler.lua#L222)()
-- [profiler.SetClockFunction](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/profiler.lua#L90)(func)
-- [profiler.SetReadFileFunction](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/profiler.lua#L95)(func)
-- [profiler.Start](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/profiler.lua#L182)(type)
-- [profiler.Stop](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/profiler.lua#L203)(type)
+- [profiler.EnableSectionProfiling](nil)(b, reset)
+- [profiler.EnableStatisticalProfiling](nil)(b)
+- [profiler.EnableTraceAbortLogging](nil)(b)
+- [profiler.GetBenchmark](nil)(type, file, dump_line)
+- [profiler.MeasureInstrumental](nil)(time)
+- [profiler.PopSection](nil)()
+- [profiler.PrintSections](nil)()
+- [profiler.PrintStatistical](nil)()
+- [profiler.PrintTraceAborts](nil)(min_samples)
+- [profiler.PushSection](nil)(section_name)
+- [profiler.RemoveSection](nil)(name)
+- [profiler.Restart](nil)()

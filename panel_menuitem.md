@@ -1,0 +1,5 @@
+- [panel_menuitem:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L6)()
+- [panel_menuitem:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L22)()
+- [panel_menuitem:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L26)()
+- [panel_menuitem:SetText](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L14)(...)
+- [panel_menuitem:SetTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/menu.lua#L18)(...)
