@@ -6,7 +6,6 @@
 * Y 
 * a 
 * a_ 
-* add 
 * addon 
 * alpha 
 * amt 
@@ -30,7 +29,6 @@
 * buff 
 * buffer 
 * buffer_size 
-* build_texture 
 * button 
 * byte 
 * bytes 
@@ -50,13 +48,12 @@
 * clientside 
 * clip 
 * cmd 
-* code_end 
-* code_start 
-* codepoint 
+* code 
 * color 
 * columns 
 * command 
 * component 
+* component_name 
 * components 
 * config 
 * context 
@@ -76,13 +73,13 @@
 * decode 
 * def 
 * default 
-* defs 
 * delay 
 * delimiter 
 * delta 
 * demo 
 * dir 
 * directories_ 
+* directory_hint 
 * div 
 * done_func 
 * dont_cache 
@@ -104,6 +101,7 @@
 * ex 
 * exp 
 * ext 
+* extensions 
 * extra_lib 
 * ey 
 * ez 
@@ -161,7 +159,6 @@
 * indices_size 
 * info 
 * info_match 
-* input 
 * inside 
 * instant 
 * invert 
@@ -187,7 +184,7 @@
 * local_client 
 * locations 
 * log_error 
-* lower_keys 
+* lower_or_modify_keys 
 * lpos 
 * lua_script 
 * m 
@@ -225,7 +222,6 @@
 * opaque 
 * operator 
 * options 
-* opts 
 * ordered 
 * os_execute 
 * other 
@@ -237,6 +233,8 @@
 * oy 
 * p 
 * padding 
+* page_height 
+* page_width 
 * parent 
 * patch_size 
 * path 
@@ -312,6 +310,7 @@
 * skip_register 
 * skip_split 
 * skip_tex 
+* smooth 
 * snd 
 * sort_key 
 * sorted 
@@ -332,8 +331,6 @@
 * sw 
 * sx 
 * sy 
-* symbols 
-* system 
 * t 
 * tag 
 * tags 
