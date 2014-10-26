@@ -86,6 +86,7 @@
 * dont_multiply 
 * down_id 
 * down_sample 
+* draw_func 
 * dt 
 * dump_line 
 * e_ 
@@ -134,7 +135,10 @@
 * from 
 * full_path 
 * func 
+* func_get 
 * func_name 
+* func_name2 
+* func_set 
 * g 
 * game 
 * game_info 
@@ -146,6 +150,7 @@
 * header 
 * height 
 * help 
+* hex 
 * hint 
 * i 
 * icon 
@@ -221,8 +226,10 @@
 * offy 
 * opaque 
 * operator 
+* option 
 * options 
 * ordered 
+* orig_size 
 * os_execute 
 * other 
 * out 
@@ -339,6 +346,7 @@
 * tex 
 * text 
 * texture_scale 
+* thread 
 * time 
 * timeout 
 * title 
