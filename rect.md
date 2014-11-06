@@ -37,6 +37,7 @@
 - [rect:Unpack](nil)(a)
 - [rect:Zero](nil)(a)
 - [rect:__add](nil)(a, b)
+- [rect:__copy](nil)(a)
 - [rect:__div](nil)(a, b)
 - [rect:__eq](nil)(a, b)
 - [rect:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L26)(key)

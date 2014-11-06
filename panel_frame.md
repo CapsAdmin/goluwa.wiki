@@ -1,5 +1,5 @@
 - [panel_frame:CanDrag](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/frame.lua#L18)(button, press, pos)
-- [panel_frame:GetTitle](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L28)(var)
+- [panel_frame:GetTitle](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L41)(var)
 - [panel_frame:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/frame.lua#L24)()
 - [panel_frame:OnClose](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/frame.lua#L43)()
 - [panel_frame:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/frame.lua#L47)()

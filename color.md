@@ -38,6 +38,7 @@
 - [color:Unpack](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/color.lua#L40)()
 - [color:Zero](nil)(a)
 - [color:__add](nil)(a, b)
+- [color:__copy](nil)(a)
 - [color:__div](nil)(a, b)
 - [color:__eq](nil)(a, b)
 - [color:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L26)(key)

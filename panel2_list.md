@@ -1,0 +1,5 @@
+- [panel2_list:AddEntry](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/list.lua#L150)(...)
+- [panel2_list:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/list.lua#L12)()
+- [panel2_list:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/list.lua#L36)()
+- [panel2_list:SetupSorted](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/list.lua#L80)(...)
+- [panel2_list:SizeColumnsToFit](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/list.lua#L74)()

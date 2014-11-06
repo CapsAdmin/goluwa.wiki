@@ -1,0 +1,5 @@
+- [panel2_number_property:Decode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L137)(str)
+- [panel2_number_property:Encode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L141)(num)
+- [panel2_number_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L131)()
+- [panel2_number_property:OnClick](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L145)()
+- [panel2_number_property:OnUpdate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L153)()

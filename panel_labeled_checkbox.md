@@ -1,4 +1,4 @@
-- [panel_labeled_checkbox:GetValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L35)(var)
+- [panel_labeled_checkbox:GetValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L48)(var)
 - [panel_labeled_checkbox:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/checkbox.lua#L41)()
 - [panel_labeled_checkbox:OnRequestLayout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/checkbox.lua#L61)(parent, size)
 - [panel_labeled_checkbox:OnValueChanged](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/checkbox.lua#L74)(val)

@@ -1,0 +1,6 @@
+- [panel2_properties:AddGroup](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L328)(name)
+- [panel2_properties:AddPropertiesFromObject](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L546)(obj)
+- [panel2_properties:AddProperty](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L387)(name, set_value, get_value, default, extra_info)
+- [panel2_properties:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L292)()
+- [panel2_properties:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L527)()
+- [panel2_properties:OnPanelMouseInput](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/properties.lua#L536)(panel, button, press)

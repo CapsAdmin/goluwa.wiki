@@ -43,6 +43,7 @@
 * channels 
 * char 
 * check 
+* child 
 * chunk 
 * client 
 * clientside 
@@ -87,6 +88,7 @@
 * down_id 
 * down_sample 
 * draw_func 
+* drop_pos 
 * dt 
 * dump_line 
 * e_ 
@@ -95,7 +97,6 @@
 * ent 
 * env 
 * env_name 
-* err 
 * error_level 
 * event 
 * event_type 
@@ -103,6 +104,7 @@
 * exp 
 * ext 
 * extensions 
+* extra_info 
 * extra_lib 
 * ey 
 * ez 
@@ -130,9 +132,12 @@
 * found 
 * fov 
 * fps 
+* frac 
+* fraction 
 * fragment_shader 
 * frames 
 * from 
+* from_cache 
 * full_path 
 * func 
 * func_get 
@@ -144,6 +149,7 @@
 * game_info 
 * gc 
 * generate_normals 
+* get_value 
 * global_id 
 * globals 
 * h 
@@ -152,6 +158,7 @@
 * help 
 * hex 
 * hint 
+* hue 
 * i 
 * icon 
 * id 
@@ -165,7 +172,6 @@
 * info 
 * info_match 
 * inside 
-* instant 
 * invert 
 * ip 
 * is_bot 
@@ -187,6 +193,7 @@
 * list_data 
 * loc 
 * local_client 
+* location 
 * locations 
 * log_error 
 * lower_or_modify_keys 
@@ -224,6 +231,7 @@
 * offset 
 * offx 
 * offy 
+* on_click 
 * opaque 
 * operator 
 * option 
@@ -242,8 +250,10 @@
 * padding 
 * page_height 
 * page_width 
+* panel 
 * parent 
-* patch_size 
+* patch_size_h 
+* patch_size_w 
 * path 
 * path_hint 
 * path_info 
@@ -257,8 +267,10 @@
 * pos 
 * post_calls_only 
 * post_data 
+* pow 
 * preprocess 
 * press 
+* pressed 
 * prev_h 
 * prev_w 
 * priority 
@@ -268,6 +280,7 @@
 * question 
 * r 
 * rad 
+* radius 
 * rate 
 * read_callback 
 * read_only 
@@ -279,6 +292,7 @@
 * repeats 
 * res 
 * reset 
+* resolution 
 * ret 
 * retries 
 * right 
@@ -288,6 +302,7 @@
 * run_on_launch 
 * s 
 * sample_rate 
+* sat 
 * scale 
 * script 
 * scroll 
@@ -297,6 +312,8 @@
 * seed 
 * send 
 * sep 
+* set 
+* set_value 
 * severity 
 * sh 
 * shader 
@@ -307,6 +324,7 @@
 * skip_default 
 * skip_error 
 * skip_gc_callback 
+* skip_internal 
 * skip_log 
 * skip_lua 
 * skip_meta 
@@ -314,7 +332,6 @@
 * skip_move 
 * skip_print 
 * skip_refresh 
-* skip_register 
 * skip_split 
 * skip_tex 
 * smooth 
@@ -345,6 +362,7 @@
 * tbl 
 * tex 
 * text 
+* texture 
 * texture_scale 
 * thread 
 * time 
@@ -395,6 +413,7 @@
 * width 
 * window 
 * with_args 
+* wpos 
 * write_callback 
 * write_only 
 * x 

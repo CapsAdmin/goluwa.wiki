@@ -1,0 +1,7 @@
+- [panel2_scroll:GetXScrollBar](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L48)(var)
+- [panel2_scroll:GetYScrollBar](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L48)(var)
+- [panel2_scroll:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/scroll.lua#L14)()
+- [panel2_scroll:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/scroll.lua#L188)()
+- [panel2_scroll:SetPanel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/scroll.lua#L24)(panel)
+- [panel2_scroll:SetXScrollBar](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L46)(var)
+- [panel2_scroll:SetYScrollBar](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L46)(var)

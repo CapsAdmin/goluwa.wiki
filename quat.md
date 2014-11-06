@@ -34,6 +34,7 @@
 - [quat:Unpack](nil)(a)
 - [quat:Zero](nil)(a)
 - [quat:__add](nil)(a, b)
+- [quat:__copy](nil)(a)
 - [quat:__div](nil)(a, b)
 - [quat:__eq](nil)(a, b)
 - [quat:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L26)(key)

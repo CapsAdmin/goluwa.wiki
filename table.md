@@ -1,9 +1,10 @@
 
 ##shared
 
+- [table.add](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L109)(a, b)
 - [table.clear](nil)(...)
 - [table.concat](nil)(...)
-- [table.copy](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L203)(obj, skip_meta)
+- [table.copy](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L220)(obj, skip_meta)
 - [table.count](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L87)(tbl)
 - [table.fixindices](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L50)(tbl)
 - [table.foreach](nil)()
@@ -18,8 +19,8 @@
 - [table.multiremove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L31)(tbl, locations)
 - [table.new](nil)(...)
 - [table.pack](nil)(...)
-- [table.print](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L150)(...)
-- [table.random](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L109)(tbl)
+- [table.print](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L156)(...)
+- [table.random](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L115)(tbl)
 - [table.remove](nil)()
 - [table.scroll](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/table.lua#L4)(tbl, offset)
 - [table.sort](nil)(...)

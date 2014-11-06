@@ -1,0 +1,3 @@
+- [panel2_tab:AddTab](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/tab.lua#L23)(name)
+- [panel2_tab:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/tab.lua#L9)()
+- [panel2_tab:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/panels/tab.lua#L82)()
