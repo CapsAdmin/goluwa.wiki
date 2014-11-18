@@ -1,8 +1,0 @@
-- [surface_font_freetype:DrawString](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/freetype.lua#L246)(str, x, y)
-- [surface_font_freetype:GetTextSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/freetype.lua#L316)(str)
-- [surface_font_freetype:GetTextures](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/freetype.lua#L130)()
-- [surface_font_freetype:Init](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/freetype.lua#L95)()
-- [surface_font_freetype:LoadFont](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/freetype.lua#L9)(name, options, callback)
-- [surface_font_freetype:LoadGlyph](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/freetype.lua#L48)(code)
-- [surface_font_freetype:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/freetype.lua#L43)()
-- [surface_font_freetype:Rebuild](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/freetype.lua#L134)()

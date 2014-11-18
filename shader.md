@@ -1,4 +1,4 @@
-- [shader:Bind](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/shader_builder.lua#L704)()
-- [shader:CreateBuffersFromTable](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/shader_builder.lua#L734)(vertices, indices, is_valid_table)
-- [shader:CreateVertexBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/shader_builder.lua#L811)(vertices, indices, is_valid_table)
-- [shader:GetVertexAttributes](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/shader_builder.lua#L807)()
+- [shader:Bind](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/shader_builder.lua#L727)()
+- [shader:CreateBuffersFromTable](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/shader_builder.lua#L757)(vertices, indices, is_valid_table)
+- [shader:CreateVertexBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/shader_builder.lua#L834)(vertices, indices, is_valid_table)
+- [shader:GetVertexAttributes](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/shader_builder.lua#L830)()

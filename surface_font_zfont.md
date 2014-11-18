@@ -1,4 +1,0 @@
-- [surface_font_zfont:BuildAtlas](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/zfont.lua#L103)()
-- [surface_font_zfont:DrawString](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/zfont.lua#L149)(str, X, Y)
-- [surface_font_zfont:GetTextSize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/zfont.lua#L211)(str)
-- [surface_font_zfont:LoadFont](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/font_loaders/zfont.lua#L79)(name, options, callback)

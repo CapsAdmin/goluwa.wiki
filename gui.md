@@ -53,7 +53,7 @@
 - [gui.RegisterPanel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels.lua#L26)(META, name)
 - [gui.RegisterSkin](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/skin.lua#L77)(META, name)
 - [gui.RemoveAllPanels](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels.lua#L64)()
-- [gui.SetCursor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/init.lua#L297)()
+- [gui.SetCursor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui2/init.lua#L365)()
 - [gui.SkinCall](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/skin.lua#L5)(pnl, func_name, skin)
 - [gui.SkinDrawHook](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/skin.lua#L15)(pnl, func_name, skin)
 - [gui.SkinLayoutHook](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/skin.lua#L27)(pnl, func_name, skin)

@@ -1,3 +1,3 @@
-- [tree:GetChildren](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utility.lua#L380)(str)
-- [tree:GetEntry](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utility.lua#L363)(str)
-- [tree:SetEntry](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utility.lua#L345)(str, value)
+- [tree:GetChildren](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utility.lua#L420)(str)
+- [tree:GetEntry](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utility.lua#L403)(str)
+- [tree:SetEntry](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/utilities/utility.lua#L385)(str, value)
