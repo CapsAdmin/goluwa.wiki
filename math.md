@@ -26,6 +26,7 @@
 - [math.map](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/math.lua#L1)(num, in_min, in_max, out_min, out_max)
 - [math.max](nil)(...)
 - [math.min](nil)(...)
+- [math.mod](nil)(...)
 - [math.modf](nil)(...)
 - [math.normalize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/math.lua#L5)(num, min, max)
 - [math.pow2ceil](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/math.lua#L9)(n)

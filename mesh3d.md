@@ -1,4 +1,0 @@
-- [mesh3d:Draw](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/model_3d.lua#L200)()
-- [mesh3d:Export](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/model_3d.lua#L157)(path)
-- [mesh3d:InsertSubmodel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/model_3d.lua#L87)(model_data)
-- [mesh3d:InvalidateBoundingBox](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/model_3d.lua#L166)()

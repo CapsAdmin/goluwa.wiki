@@ -1,14 +1,14 @@
 
 ##shared
 
-- [audio.AddDecoder](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L867)(id, callback)
-- [audio.CreateAudioCapture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L842)(name, sample_rate, format, buffer_size)
+- [audio.AddDecoder](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L879)(id, callback)
+- [audio.CreateAudioCapture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L854)(name, sample_rate, format, buffer_size)
 - [audio.CreateAuxiliaryEffectSlot](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L389)(...)
 - [audio.CreateBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L389)(...)
 - [audio.CreateEffect](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L389)(...)
 - [audio.CreateFilter](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L389)(...)
 - [audio.CreateSource](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L389)(...)
-- [audio.Decode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L881)(data, path_hint)
+- [audio.Decode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L893)(data, path_hint)
 - [audio.GetAllInputDevices](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L123)()
 - [audio.GetAllOutputDevices](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L64)()
 - [audio.GetAvailableEffects](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L87)()
@@ -21,7 +21,7 @@
 - [audio.GetListenerVelocity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L214)()
 - [audio.Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L11)(name)
 - [audio.Panic](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L56)()
-- [audio.RemoveDecoder](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L872)(id)
+- [audio.RemoveDecoder](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L884)(id)
 - [audio.SetDistanceModel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L168)(name)
 - [audio.SetEffect](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L152)(channel, effect)
 - [audio.SetListenerGain](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L219)(x)

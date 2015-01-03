@@ -2,7 +2,7 @@
 - [audio_auxiliaryeffectslot:GetEffect](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L48)(var)
 - [audio_auxiliaryeffectslot:GetEffectslotGain](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L309)()
 - [audio_auxiliaryeffectslot:GetParam](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L368)(key)
-- [audio_auxiliaryeffectslot:GetParams](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L766)()
+- [audio_auxiliaryeffectslot:GetParams](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L778)()
 - [audio_auxiliaryeffectslot:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L406)()
 - [audio_auxiliaryeffectslot:SetEffectID](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L302)(x)
 - [audio_auxiliaryeffectslot:SetEffect](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/audio/audio.lua#L422)(var)

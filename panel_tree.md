@@ -1,3 +1,0 @@
-- [panel_tree:AddNode](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tree.lua#L109)(str, id, pos)
-- [panel_tree:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tree.lua#L100)()
-- [panel_tree:RemovePanel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/gui/panels/tree.lua#L129)(pnl)

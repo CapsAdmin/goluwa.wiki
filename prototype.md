@@ -1,7 +1,7 @@
 
 ##shared
 
-- [prototype.AddBufferTemplate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/templates/buffer.lua#L151)(META)
+- [prototype.AddBufferTemplate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/templates/buffer.lua#L170)(META)
 - [prototype.AddParentingTemplate](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/templates/parenting.lua#L3)(META)
 - [prototype.CreateComponent](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/base_ecs_component.lua#L55)(name)
 - [prototype.CreateDerivedObject](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/prototype.lua#L172)(super_type, sub_type, override, skip_gc_callback)
