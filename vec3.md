@@ -22,6 +22,7 @@
 - [vec3:GetRotated](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/vec3.lua#L133)(axis, ang)
 - [vec3:GetRounded](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L74)(...)
 - [vec3:GetVolume](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/vec3.lua#L120)()
+- [vec3:IsEqual](nil)(x, y, z)
 - [vec3:IsValid](nil)(a)
 - [vec3:IsZero](nil)(a)
 - [vec3:Lerp](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/vec3.lua#L76)(a, mult, b)

@@ -20,6 +20,7 @@
 - [color:GetShades](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/color.lua#L136)()
 - [color:GetSplitComplementary](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/color.lua#L84)(angle)
 - [color:GetTints](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/color.lua#L123)(count)
+- [color:IsEqual](nil)(r, g, b, a)
 - [color:IsValid](nil)(a)
 - [color:IsZero](nil)(a)
 - [color:Lerp](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/color.lua#L88)(a, mult, b)

@@ -22,6 +22,7 @@
 - [rect:GetWidth](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/rect.lua#L114)()
 - [rect:GetXW](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/rect.lua#L106)()
 - [rect:GetYH](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/rect.lua#L110)()
+- [rect:IsEqual](nil)(x, y, w, h)
 - [rect:IsPosInside](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/rect.lua#L48)(v)
 - [rect:IsRectInside](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/rect.lua#L56)(a, b)
 - [rect:IsValid](nil)(a)

@@ -21,6 +21,7 @@
 - [vec2:GetRandom](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L74)(...)
 - [vec2:GetRotated](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L74)(...)
 - [vec2:GetRounded](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L74)(...)
+- [vec2:IsEqual](nil)(x, y)
 - [vec2:IsValid](nil)(a)
 - [vec2:IsZero](nil)(a)
 - [vec2:Lerp](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/vec2.lua#L78)(a, mult, b)

@@ -20,6 +20,7 @@
 - [quat:GetRandom](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L74)(...)
 - [quat:GetRounded](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L74)(...)
 - [quat:Identity](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/quat.lua#L12)()
+- [quat:IsEqual](nil)(x, y, z, w)
 - [quat:IsValid](nil)(a)
 - [quat:IsZero](nil)(a)
 - [quat:Lerp](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/quat.lua#L62)(a, mult, b)

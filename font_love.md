@@ -1,0 +1,2 @@
+- [font_love:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/fonts/fonts/love.lua#L106)(code)
+- [font_love:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/fonts/fonts/love.lua#L7)(options)

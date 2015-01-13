@@ -1,4 +1,5 @@
 * META 
+* PASS 
 * R 
 * S 
 * X 
@@ -90,7 +91,6 @@
 * dont_cache 
 * dont_multiply 
 * down_id 
-* down_sample 
 * draw_func 
 * drop_pos 
 * dst_alpha 
@@ -140,6 +140,7 @@
 * frac 
 * fraction 
 * fragment_shader 
+* framebuffer 
 * frames 
 * frequency 
 * from 
@@ -158,7 +159,6 @@
 * gc 
 * generate_normals 
 * get_value 
-* global_id 
 * globals 
 * h 
 * header 
@@ -189,6 +189,7 @@
 * j 
 * key 
 * l 
+* lang 
 * left 
 * len 
 * length 
@@ -213,6 +214,7 @@
 * max_connections 
 * max_width 
 * mbps 
+* menu 
 * mesh 
 * message 
 * meta 
@@ -228,6 +230,7 @@
 * near 
 * nearz 
 * next_space 
+* nice 
 * no_print 
 * node 
 * now 
@@ -276,7 +279,6 @@
 * preprocess 
 * press 
 * pressed 
-* priority 
 * q 
 * quantized_aabb_compression 
 * quat 

@@ -21,6 +21,7 @@
 - [ang3:GetRight](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/ang3.lua#L35)(a)
 - [ang3:GetRounded](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs.lua#L74)(...)
 - [ang3:GetUp](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/ang3.lua#L27)(a)
+- [ang3:IsEqual](nil)(p, y, r)
 - [ang3:IsValid](nil)(a)
 - [ang3:IsZero](nil)(a)
 - [ang3:Lerp](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/structs/ang3.lua#L73)(a, mult, b)

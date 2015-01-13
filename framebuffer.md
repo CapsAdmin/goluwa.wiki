@@ -1,5 +1,6 @@
 - [framebuffer:Begin](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/framebuffer.lua#L152)(...)
 - [framebuffer:Clear](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/framebuffer.lua#L210)(r, g, b, a, buffer)
+- [framebuffer:Copy](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/framebuffer.lua#L237)(framebuffer)
 - [framebuffer:End](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/framebuffer.lua#L165)()
 - [framebuffer:GetTexture](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/framebuffer.lua#L227)(type)
 - [framebuffer:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/framebuffer.lua#L136)()

@@ -1,10 +1,11 @@
 
 ##shared
 
-- [lovemu.CheckSupported](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L50)(demo)
-- [lovemu.CreateLoveEnv](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/boot.lua#L1)(version)
-- [lovemu.CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L18)(META)
-- [lovemu.ErrorNotSupported](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L46)(str, level)
-- [lovemu.GetCreatedObjects](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L41)(name)
-- [lovemu.RunGame](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/boot.lua#L19)(folder)
-- [lovemu.Type](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L34)(v)
+- [lovemu.CheckSupported](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L51)(demo)
+- [lovemu.CreateLoveEnv](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L103)(version)
+- [lovemu.CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L19)(META)
+- [lovemu.ErrorNotSupported](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L47)(str, level)
+- [lovemu.GetCreatedObjects](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L42)(name)
+- [lovemu.GetGames](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L99)()
+- [lovemu.RunGame](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L121)(folder)
+- [lovemu.Type](https://github.com/CapsAdmin/goluwa/blob/master/lovemu/lua/lovemu/lovemu.lua#L35)(v)

@@ -9,7 +9,7 @@
 - [system.GetClipboard](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/window.lua#L140)()
 - [system.GetCursor](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/system.lua#L366)()
 - [system.GetElapsedTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/system.lua#L34)()
-- [system.GetFrameNumber](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/scene.lua#L30)()
+- [system.GetFrameNumber](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/scene.lua#L31)()
 - [system.GetFrameTime](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/system.lua#L8)()
 - [system.GetInstalledFonts](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/system.lua#L443)()
 - [system.GetJITOptions](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/system.lua#L721)()
