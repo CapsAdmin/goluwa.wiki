@@ -1,0 +1,5 @@
+- [component_gate_ceil:ComputeInputs](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L264)(i, o)
+- [component_gate_ceil:GetInputA](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L204)()
+- [component_gate_ceil:GetOutputA](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L219)()
+- [component_gate_ceil:SetInputA](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L200)(num)
+- [component_gate_ceil:SetOutputA](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L215)(num)

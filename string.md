@@ -19,7 +19,6 @@
 - [string.getbyte](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/string.lua#L201)(pos)
 - [string.getchar](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/string.lua#L197)(pos)
 - [string.getchartype](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/string.lua#L126)(char)
-- [string.gfind](nil)(...)
 - [string.gmatch](nil)(...)
 - [string.gsub](nil)(...)
 - [string.len](nil)()

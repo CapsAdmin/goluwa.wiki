@@ -1,0 +1,5 @@
+- [component_gate_constant:ComputeInputs](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L236)(i, o)
+- [component_gate_constant:GetOutputA](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L219)()
+- [component_gate_constant:GetValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L38)(var)
+- [component_gate_constant:SetOutputA](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L215)(num)
+- [component_gate_constant:SetValue](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L36)(var)

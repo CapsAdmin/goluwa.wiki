@@ -1,3 +1,3 @@
-- [font_freetype:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/fonts/fonts/freetype.lua#L71)(code)
+- [font_freetype:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/fonts/fonts/freetype.lua#L98)(code)
 - [font_freetype:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/fonts/fonts/freetype.lua#L9)()
-- [font_freetype:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/fonts/fonts/freetype.lua#L110)()
+- [font_freetype:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/fonts/fonts/freetype.lua#L137)()

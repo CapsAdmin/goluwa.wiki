@@ -1,0 +1,5 @@
+- [component_wire_board:GetWirePanel](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L308)()
+- [component_wire_board:OnAdd](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L296)(ent)
+- [component_wire_board:OnDeserialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L316)(rect)
+- [component_wire_board:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L302)(ent)
+- [component_wire_board:OnSerialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/entities/components/io.lua#L312)()
