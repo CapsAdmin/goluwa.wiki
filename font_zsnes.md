@@ -1,2 +1,2 @@
-- [font_zsnes:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/graphics/surface/fonts/fonts/zsnes.lua#L127)(code)
-- [font_zsnes:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/graphics/surface/fonts/fonts/zsnes.lua#L78)()
+- [font_zsnes:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/fonts/fonts/zsnes.lua#L127)(code)
+- [font_zsnes:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/surface/fonts/fonts/zsnes.lua#L78)()

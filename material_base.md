@@ -1,3 +1,3 @@
-- [material_base:GetError](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/prototype/get_is_set.lua#L52)(var)
-- [material_base:OnBind](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/graphics/render/material.lua#L19)()
-- [material_base:SetError](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/graphics/render/material.lua#L23)(reason)
+- [material_base:GetError](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/get_is_set.lua#L52)(var)
+- [material_base:OnBind](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/material.lua#L19)()
+- [material_base:SetError](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/material.lua#L23)(reason)

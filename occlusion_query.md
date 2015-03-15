@@ -1,3 +1,3 @@
-- [occlusion_query:Begin](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/graphics/render/render.lua#L94)()
-- [occlusion_query:End](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/graphics/render/render.lua#L98)()
-- [occlusion_query:GetVisibility](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/graphics/render/render.lua#L104)()
+- [occlusion_query:Begin](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/render.lua#L94)()
+- [occlusion_query:End](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/render.lua#L98)()
+- [occlusion_query:GetVisibility](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/graphics/render/render.lua#L104)()

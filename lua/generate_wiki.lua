@@ -31,7 +31,7 @@ local function add_func(lib_name, name, func, nolibname, meta)
 			local where = R(source)
 			
 			if where then
-				where = where:match(".-/goluwa/(.+)")
+				where = where:match(".+/goluwa/(.+)")
 			end
 			
 			if info.source == "@lua/init.lua" then
@@ -39,6 +39,7 @@ local function add_func(lib_name, name, func, nolibname, meta)
 			end
 			
 			if where then
+				
 				url = "https://github.com/CapsAdmin/goluwa/blob/master/" .. where .. "#L" ..info.linedefined
 			elseif info.source == "=[C]" then
 				if nolibname then
