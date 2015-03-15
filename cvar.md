@@ -1,2 +1,2 @@
-- [cvar:Get](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L355)()
-- [cvar:Set](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/console.lua#L363)(var)
+- [cvar:Get](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/console.lua#L356)()
+- [cvar:Set](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/console.lua#L364)(var)

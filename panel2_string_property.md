@@ -1,1 +1,1 @@
-- [panel2_string_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/gui/panels/properties.lua#L185)()
+- [panel2_string_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/gui/panels/properties.lua#L184)()

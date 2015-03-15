@@ -1,0 +1,7 @@
+- [panel2_sheep:CheckCollision](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/gui/panels/esheep.lua#L60)()
+- [panel2_sheep:DrawAnimation](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/gui/panels/esheep.lua#L33)(animation, frame, rot, flip_x, relative)
+- [panel2_sheep:DrawTile](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/gui/panels/esheep.lua#L18)(tile_x, tile_y, rot)
+- [panel2_sheep:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/gui/panels/esheep.lua#L43)()
+- [panel2_sheep:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/gui/panels/esheep.lua#L149)()
+- [panel2_sheep:OnParentLand](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/gui/panels/esheep.lua#L53)(parent)
+- [panel2_sheep:OnUpdate](https://github.com/CapsAdmin/goluwa/blob/master/goluwa/.base/lua/libraries/gui/panels/esheep.lua#L111)()
