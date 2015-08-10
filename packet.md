@@ -1,9 +1,9 @@
 
 ##shared
 
-- [packet.AddListener](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/packet.lua#L5)(id, callback)
-- [packet.CreateBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/packet.lua#L107)(val)
-- [packet.ExtendBuffer](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/packet.lua#L125)(name, write_callback, read_callback)
-- [packet.OnPacketReceived](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/packet.lua#L53)(str)
-- [packet.RemoveListener](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/packet.lua#L14)(id)
-- [packet.Send](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/network/packet.lua#L44)(id, buffer, flags, channel)
+- [packet.AddListener](nil)(id, callback)
+- [packet.CreateBuffer](nil)(val)
+- [packet.ExtendBuffer](nil)(name, write_callback, read_callback)
+- [packet.OnPacketReceived](nil)(str)
+- [packet.RemoveListener](nil)(id)
+- [packet.Send](nil)(id, buffer, flags, channel)

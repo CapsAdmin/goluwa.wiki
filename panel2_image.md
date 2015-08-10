@@ -1,0 +1,2 @@
+- [panel2_image:GetPath](nil)(var)
+- [panel2_image:SetPath](nil)(path)

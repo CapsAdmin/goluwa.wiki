@@ -11,4 +11,4 @@
 - [io.read](nil)(...)
 - [io.tmpfile](nil)(...)
 - [io.type](nil)(...)
-- [io.write](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/extensions/console_curses.lua#L257)(...)
+- [io.write](nil)(...)

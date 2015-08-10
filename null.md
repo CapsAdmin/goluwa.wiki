@@ -1,4 +1,4 @@
-- [null:IsValid](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/null.lua#L15)()
-- [null:__copy](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/null.lua#L23)()
-- [null:__index](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/null.lua#L27)(key)
-- [null:__tostring](https://github.com/CapsAdmin/goluwa/blob/master/.base/lua/libraries/prototype/null.lua#L19)()
+- [null:IsValid](nil)()
+- [null:__copy](nil)()
+- [null:__index](nil)(key)
+- [null:__tostring](nil)()
