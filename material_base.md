@@ -1,3 +1,3 @@
-- [material_base:GetError](nil)(var)
-- [material_base:OnBind](nil)()
-- [material_base:SetError](nil)(reason)
+- [material_base:GetError](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L83)(var)
+- [material_base:OnBind](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/material.lua#L19)()
+- [material_base:SetError](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/material.lua#L23)(reason)

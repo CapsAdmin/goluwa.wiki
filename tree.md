@@ -1,3 +1,3 @@
-- [tree:GetChildren](nil)(str)
-- [tree:GetEntry](nil)(str)
-- [tree:SetEntry](nil)(str, value)
+- [tree:GetChildren](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/utility.lua#L516)(str)
+- [tree:GetEntry](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/utility.lua#L499)(str)
+- [tree:SetEntry](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/utility.lua#L481)(str, value)

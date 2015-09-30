@@ -1,3 +1,3 @@
-- [occlusion_query:Begin](nil)()
-- [occlusion_query:End](nil)()
-- [occlusion_query:GetVisibility](nil)()
+- [occlusion_query:Begin](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/render.lua#L136)()
+- [occlusion_query:End](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/render.lua#L140)()
+- [occlusion_query:GetVisibility](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/render.lua#L146)()

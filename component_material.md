@@ -1,2 +1,2 @@
-- [component_material:OnAdd](nil)(ent)
-- [component_material:OnRemove](nil)()
+- [component_material:OnAdd](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/entities/components/material.lua#L6)(ent)
+- [component_material:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/entities/components/material.lua#L18)()

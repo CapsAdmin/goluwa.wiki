@@ -1,2 +1,2 @@
-- [font_love:GetGlyphData](nil)(code)
-- [font_love:Initialize](nil)(options)
+- [font_love:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/surface/fonts/love.lua#L106)(code)
+- [font_love:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/surface/fonts/love.lua#L7)(options)

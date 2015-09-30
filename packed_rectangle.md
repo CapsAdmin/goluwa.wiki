@@ -1,3 +1,3 @@
-- [packed_rectangle:FindNode](nil)(root, w, h)
-- [packed_rectangle:Fit](nil)(w, h)
-- [packed_rectangle:SplitNode](nil)(node, w, h)
+- [packed_rectangle:FindNode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/packed_rectangle.lua#L5)(root, w, h)
+- [packed_rectangle:Fit](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/packed_rectangle.lua#L20)(w, h)
+- [packed_rectangle:SplitNode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/packed_rectangle.lua#L13)(node, w, h)

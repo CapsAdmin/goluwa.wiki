@@ -28,18 +28,13 @@ local function add_func(lib_name, name, func, nolibname, meta)
 		
 		local source = info.source:match("@(.+)")
 		if source then
-			local where = R(source)
+			local where = R(e.ROOT_FOLDER .. source)
 			
 			if where then
 				where = where:match(".+/goluwa/(.+)")
 			end
-			
-			if info.source == "@lua/init.lua" then
-				where = ".base/lua/init.lua"
-			end
-			
+						
 			if where then
-				
 				url = "https://github.com/CapsAdmin/goluwa/blob/master/" .. where .. "#L" ..info.linedefined
 			elseif info.source == "=[C]" then
 				if nolibname then
@@ -48,7 +43,9 @@ local function add_func(lib_name, name, func, nolibname, meta)
 					url = "http://pgl.yoyo.org/luai/i/" .. lib_name .. "." .. name
 				end
 				args = "[C]"
-			end
+                        else
+                           print(source) 
+                        end
 		end
 	else
 		args = "[C]"

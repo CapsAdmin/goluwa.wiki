@@ -1,9 +1,9 @@
 
 ##shared
 
-- [clients.BroadcastLua](nil)(str)
-- [clients.CreateFilter](nil)()
-- [clients.Create](nil)(uniqueid, is_bot, clientside, filter, local_client)
-- [clients.GetAll](nil)()
-- [clients.GetByUniqueID](nil)(id)
-- [clients.GetLocalClient](nil)()
+- [clients.BroadcastLua](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L20)(str)
+- [clients.CreateFilter](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L120)()
+- [clients.Create](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L26)(uniqueid, is_bot, clientside, filter, local_client)
+- [clients.GetAll](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L8)()
+- [clients.GetByUniqueID](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L12)(id)
+- [clients.GetLocalClient](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L16)()
