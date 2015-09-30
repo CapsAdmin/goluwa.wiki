@@ -1,8 +1,0 @@
-- [panel2_logic_gate:AddInput](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/logic_gate.lua#L75)(i, info)
-- [panel2_logic_gate:AddOutput](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/logic_gate.lua#L106)(i, info)
-- [panel2_logic_gate:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/logic_gate.lua#L11)()
-- [panel2_logic_gate:OnGlobalMouseInput](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/logic_gate.lua#L64)(button, press)
-- [panel2_logic_gate:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/logic_gate.lua#L134)()
-- [panel2_logic_gate:OnMouseHoverTrigger](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/logic_gate.lua#L21)(entered, x, y)
-- [panel2_logic_gate:OnUpdate](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/logic_gate.lua#L33)()
-- [panel2_logic_gate:SetGate](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/logic_gate.lua#L162)(gate)

@@ -1,0 +1,2 @@
+- [panel_string_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L191)()
+- [panel_string_property:OnSystemFileDrop](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L197)(path)

@@ -1,8 +1,0 @@
-- [panel2_tab:AddTab](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/tab.lua#L21)(name)
-- [panel2_tab:GetSelectedTab](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/tab.lua#L95)()
-- [panel2_tab:GetTab](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/tab.lua#L83)(name)
-- [panel2_tab:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/tab.lua#L7)()
-- [panel2_tab:IsTabSelected](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/tab.lua#L91)(name)
-- [panel2_tab:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/tab.lua#L99)(S, skin)
-- [panel2_tab:OnSelectTab](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/tab.lua#L122)()
-- [panel2_tab:SelectTab](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/tab.lua#L57)(name)

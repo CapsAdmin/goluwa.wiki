@@ -1,0 +1,5 @@
+- [panel_color_property:Decode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L417)(str)
+- [panel_color_property:Encode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L421)(color)
+- [panel_color_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L387)()
+- [panel_color_property:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L426)(S)
+- [panel_color_property:OnValueChangedInternal](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L413)(val)

@@ -1,0 +1,5 @@
+- [panel_collapsible_category:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/collapsible_category.lua#L7)()
+- [panel_collapsible_category:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/collapsible_category.lua#L47)(S)
+- [panel_collapsible_category:SetPanel](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/collapsible_category.lua#L39)(panel)
+- [panel_collapsible_category:SetTitle](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/collapsible_category.lua#L51)(str)
+- [panel_collapsible_category:SizeToContents](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/collapsible_category.lua#L43)()

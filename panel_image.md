@@ -1,0 +1,2 @@
+- [panel_image:GetPath](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L76)(var)
+- [panel_image:SetPath](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/image.lua#L8)(path)

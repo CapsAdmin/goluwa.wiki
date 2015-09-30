@@ -1,0 +1,2 @@
+- [panel_wire_board:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/wire_board.lua#L8)()
+- [panel_wire_board:OnPostDraw](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/wire_board.lua#L17)()

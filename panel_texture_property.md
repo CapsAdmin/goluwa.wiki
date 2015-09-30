@@ -1,0 +1,6 @@
+- [panel_texture_property:Decode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L475)(str)
+- [panel_texture_property:Encode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L479)(tex)
+- [panel_texture_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L442)()
+- [panel_texture_property:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L483)(S)
+- [panel_texture_property:OnSystemFileDrop](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L467)(path)
+- [panel_texture_property:OnValueChangedInternal](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L471)(val)

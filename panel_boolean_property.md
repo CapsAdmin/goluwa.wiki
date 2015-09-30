@@ -1,0 +1,5 @@
+- [panel_boolean_property:Decode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L364)(str)
+- [panel_boolean_property:Encode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L368)(b)
+- [panel_boolean_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L340)()
+- [panel_boolean_property:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L372)(S)
+- [panel_boolean_property:OnValueChangedInternal](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L351)(val)

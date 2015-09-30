@@ -1,0 +1,5 @@
+- [panel_menu:AddEntry](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/menu.lua#L16)(text, on_click)
+- [panel_menu:AddSeparator](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/menu.lua#L38)()
+- [panel_menu:AddSubMenu](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/menu.lua#L27)(text, on_click)
+- [panel_menu:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/menu.lua#L7)()
+- [panel_menu:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/menu.lua#L47)(S)
