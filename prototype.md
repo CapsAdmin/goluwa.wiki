@@ -7,6 +7,7 @@
 - [prototype.CreateEntity](nil)(config, parent, info)
 - [prototype.CreateObject](nil)(meta, override, skip_gc_callback)
 - [prototype.CreateTemplate](nil)(super_type, sub_type)
+- [prototype.DelegateProperties](nil)(meta, from, var_name)
 - [prototype.Delegate](nil)(meta, key, func_name, func_name2)
 - [prototype.EndStorable](nil)()
 - [prototype.FindObject](nil)(str)

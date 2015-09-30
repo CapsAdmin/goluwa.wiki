@@ -4,6 +4,7 @@
 - [love.conf](nil)(t)
 - [love.draw](nil)()
 - [love.errhand](nil)(msg)
+- [love.getVersion](nil)()
 - [love.keypressed](nil)()
 - [love.keyreleased](nil)()
 - [love.load](nil)()

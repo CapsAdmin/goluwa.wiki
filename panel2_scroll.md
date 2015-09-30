@@ -8,4 +8,4 @@
 - [panel2_scroll:SetScrollFraction](nil)(scroll)
 - [panel2_scroll:SetScrollWidth](nil)(num)
 - [panel2_scroll:SetXScrollBar](nil)(b)
-- [panel2_scroll:SetYScrollBar](nil)(var)
+- [panel2_scroll:SetYScrollBar](nil)(b)

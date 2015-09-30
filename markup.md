@@ -23,6 +23,7 @@
 - [markup:EndLifeTime](nil)()
 - [markup:Enter](nil)()
 - [markup:GetCaretColor](nil)(var)
+- [markup:GetCaretPosition](nil)()
 - [markup:GetCaretSubPosition](nil)()
 - [markup:GetControlDown](nil)(var)
 - [markup:GetCopyTags](nil)(var)

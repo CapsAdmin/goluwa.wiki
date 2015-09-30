@@ -12,7 +12,7 @@
 - [os.realexit](nil)(code)
 - [os.remove](nil)(...)
 - [os.rename](nil)(...)
-- [os.setenv](nil)(key, val)
+- [os.setenv](nil)(key, val, flag)
 - [os.setlocale](nil)(...)
 - [os.time](nil)(...)
 - [os.tmpname](nil)(...)

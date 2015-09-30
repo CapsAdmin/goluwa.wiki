@@ -22,4 +22,5 @@
 - [gui.SetScale](nil)(scale)
 - [gui.SetSkin](nil)(skin, reload_panels)
 - [gui.StringInput](nil)(msg, default, callback, check)
+- [gui.SystemFileDrop](nil)(wnd, path)
 - [gui.UpdateMousePosition](nil)()

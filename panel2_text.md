@@ -14,6 +14,7 @@
 - [panel2_text:OnMouseInput](nil)(button, press)
 - [panel2_text:OnMouseMove](nil)(x, y)
 - [panel2_text:OnPostDraw](nil)()
+- [panel2_text:OnPostMatrixBuild](nil)()
 - [panel2_text:OnStyleChanged](nil)(skin)
 - [panel2_text:OnTextChanged](nil)()
 - [panel2_text:OnUpdate](nil)()

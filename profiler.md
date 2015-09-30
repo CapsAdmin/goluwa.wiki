@@ -6,6 +6,7 @@
 - [profiler.EnableStatisticalProfiling](nil)(b)
 - [profiler.EnableTraceAbortLogging](nil)(b)
 - [profiler.GetBenchmark](nil)(type, file, dump_line)
+- [profiler.IsBusy](nil)()
 - [profiler.MeasureInstrumental](nil)(time, file_filter)
 - [profiler.PopSection](nil)()
 - [profiler.PrintSections](nil)()

@@ -2,12 +2,8 @@
 ##shared
 
 - [steam.CommunityIDToSteamID](nil)(id)
-- [steam.FindFriend](nil)(nick)
 - [steam.FindGamePaths](nil)(force_cache_update)
 - [steam.FindSourceGame](nil)(name)
-- [steam.GetClient](nil)()
-- [steam.GetFriendObjectFromSteamID](nil)(id)
-- [steam.GetFriends](nil)()
 - [steam.GetGameFolders](nil)(skip_mods)
 - [steam.GetGamePath](nil)(game)
 - [steam.GetInstallPath](nil)()

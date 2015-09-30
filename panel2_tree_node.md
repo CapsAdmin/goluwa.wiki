@@ -8,6 +8,7 @@
 - [panel2_tree_node:OnMouseExit](nil)(...)
 - [panel2_tree_node:OnParentLand](nil)(parent)
 - [panel2_tree_node:OnPress](nil)()
+- [panel2_tree_node:SetExpandCallback](nil)(callback)
 - [panel2_tree_node:SetExpandInternal](nil)(b)
 - [panel2_tree_node:SetExpand](nil)(b)
 - [panel2_tree_node:SetIcon](nil)(...)

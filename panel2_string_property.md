@@ -1,1 +1,2 @@
 - [panel2_string_property:Initialize](nil)()
+- [panel2_string_property:OnSystemFileDrop](nil)(path)

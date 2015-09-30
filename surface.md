@@ -29,7 +29,7 @@
 - [surface.GetSize](nil)()
 - [surface.GetTextSize](nil)(str)
 - [surface.GetTexture](nil)()
-- [surface.GetWorldMatrix](nil)(mat)
+- [surface.GetWorldMatrix](nil)()
 - [surface.InitializeFonts](nil)()
 - [surface.Initialize](nil)()
 - [surface.InvalidateFontSizeCache](nil)(font)

@@ -12,7 +12,7 @@
 - [framebuffer:SetCubemapTexture](nil)(pos, i, tex)
 - [framebuffer:SetRead](nil)(pos, b)
 - [framebuffer:SetSize](nil)(var)
-- [framebuffer:SetTexture](nil)(pos, tex, mode, uid)
+- [framebuffer:SetTexture](nil)(pos, tex, mode, uid, face)
 - [framebuffer:SetWrite](nil)(pos, b)
 - [framebuffer:Unbind](nil)()
 - [framebuffer:WriteThese](nil)(str)
