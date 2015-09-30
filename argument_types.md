@@ -113,7 +113,6 @@
 * env_name 
 * err 
 * event_type 
-* exclude_dot 
 * ext 
 * extra_info 
 * extra_lib 
