@@ -1,0 +1,6 @@
+- [pvar:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [pvar:GetCallback](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/pvars.lua#L20)()
+- [pvar:GetDefault](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/pvars.lua#L21)()
+- [pvar:GetType](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/pvars.lua#L22)()
+- [pvar:Get](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/pvars.lua#L18)()
+- [pvar:Set](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/pvars.lua#L19)(val)

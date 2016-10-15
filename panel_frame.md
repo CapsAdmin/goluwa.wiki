@@ -1,5 +1,5 @@
-- [panel_frame:GetIcon](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L76)(var)
-- [panel_frame:GetTitle](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L76)(var)
+- [panel_frame:GetIcon](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L76)()
+- [panel_frame:GetTitle](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L76)()
 - [panel_frame:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/frame.lua#L9)()
 - [panel_frame:IsMaximized](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/frame.lua#L159)()
 - [panel_frame:IsMinimized](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/frame.lua#L171)()

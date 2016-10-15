@@ -1,3 +1,4 @@
-- [tree:GetChildren](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/utility.lua#L516)(str)
-- [tree:GetEntry](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/utility.lua#L499)(str)
-- [tree:SetEntry](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/utility.lua#L481)(str, value)
+- [tree:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [tree:GetChildren](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/utility.lua#L630)(str)
+- [tree:GetEntry](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/utility.lua#L614)(str)
+- [tree:SetEntry](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/utility.lua#L597)(str, value)

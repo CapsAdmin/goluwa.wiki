@@ -1,4 +1,5 @@
 - [component_gate_below:ComputeInputs](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/entities/components/io.lua#L261)(i, o)
+- [component_gate_below:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
 - [component_gate_below:GetInputA](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/entities/components/io.lua#L205)()
 - [component_gate_below:GetInputB](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/entities/components/io.lua#L205)()
 - [component_gate_below:GetOutputA](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/entities/components/io.lua#L220)()

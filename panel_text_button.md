@@ -4,7 +4,7 @@
 - [panel_text_button:GetConcatenateTextToSize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L157)(...)
 - [panel_text_button:GetFont](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L157)(...)
 - [panel_text_button:GetParseTags](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L157)(...)
-- [panel_text_button:GetSizeToTextOnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L83)(var)
+- [panel_text_button:GetSizeToTextOnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L83)()
 - [panel_text_button:GetTextColor](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L157)(...)
 - [panel_text_button:GetTextSize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L157)(...)
 - [panel_text_button:GetTextWrap](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L157)(...)

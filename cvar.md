@@ -1,5 +1,0 @@
-- [cvar:GetCallback](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/console.lua#L363)()
-- [cvar:GetDefault](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/console.lua#L364)()
-- [cvar:GetHelp](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/console.lua#L362)()
-- [cvar:Get](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/console.lua#L354)()
-- [cvar:Set](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/console.lua#L366)(var)

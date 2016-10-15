@@ -1,0 +1,7 @@
+- [panel_lemming:CheckCollision](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/lemming.lua#L66)()
+- [panel_lemming:DrawAnimation](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/lemming.lua#L34)(animation, frame, rot, flip_x, relative)
+- [panel_lemming:DrawTile](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/lemming.lua#L19)(tile_x, tile_y, rot)
+- [panel_lemming:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/lemming.lua#L45)()
+- [panel_lemming:OnDraw](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/lemming.lua#L143)()
+- [panel_lemming:OnParentLand](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/lemming.lua#L59)(parent)
+- [panel_lemming:OnUpdate](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/lemming.lua#L119)()

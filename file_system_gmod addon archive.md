@@ -1,1 +1,1 @@
-- [file_system_gmod addon archive:OnParseArchive](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/filesystem/files/gma.lua#L9)(file, archive_path)
+- [file_system_gmod addon archive:OnParseArchive](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/filesystem/files/gma.lua#L10)(file, archive_path)

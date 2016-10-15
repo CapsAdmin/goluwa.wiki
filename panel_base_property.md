@@ -1,6 +1,6 @@
 - [panel_base_property:Decode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L166)(str)
 - [panel_base_property:Encode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L162)(var)
-- [panel_base_property:GetDefaultValue](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L83)(var)
+- [panel_base_property:GetDefaultValue](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L83)()
 - [panel_base_property:GetEncodedValue](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L154)()
 - [panel_base_property:GetValue](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L144)()
 - [panel_base_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L13)()

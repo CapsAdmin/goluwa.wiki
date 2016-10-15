@@ -1,0 +1,5 @@
+- [shader_storage_buffer:Bind](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/opengl/ssbo.lua#L49)(where)
+- [shader_storage_buffer:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [shader_storage_buffer:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/opengl/ssbo.lua#L34)()
+- [shader_storage_buffer:UpdateData2](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/opengl/ssbo.lua#L38)(ptr)
+- [shader_storage_buffer:UpdateData](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/opengl/ssbo.lua#L44)(data, size, offset)

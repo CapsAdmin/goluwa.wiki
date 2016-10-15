@@ -1,3 +1,4 @@
+local ffi = require("ffi")
 local blacklist = {
 	NULL = true,
 }
@@ -81,7 +82,7 @@ end
 
 local function write(name)
 	table.sort(out, function(a, b) return a < b end)
-	vfs.Write("%ROOT%/wiki/" .. name .. ".md", table.concat(out, "\n"))
+	vfs.Write(e.ROOT_FOLDER .. "/wiki/" .. name .. ".md", table.concat(out, "\n"))
 	out = {}
 end
 
@@ -123,6 +124,6 @@ for k,v in pairs(all_args) do
 	table.insert(temp, ("* %s \n"):format(k))
 end
 table.sort(temp, function(a, b) return a < b end)
-vfs.Write("%ROOT%/wiki/argument_types.md", table.concat(temp))
+vfs.Write(e.ROOT_FOLDER .. "/wiki/argument_types.md", table.concat(temp))
 
-vfs.Write("%ROOT%/wiki/Home.md", table.concat(home, "\n"))
+vfs.Write(e.ROOT_FOLDER .. "/wiki/Home.md", table.concat(home, "\n"))

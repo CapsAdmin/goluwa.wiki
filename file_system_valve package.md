@@ -1,2 +1,2 @@
-- [file_system_valve package:OnParseArchive](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/filesystem/files/vpk.lua#L9)(file, archive_path)
-- [file_system_valve package:TranslateArchivePath](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/filesystem/files/vpk.lua#L60)(file_info, archive_path)
+- [file_system_valve package:OnParseArchive](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/filesystem/files/vpk.lua#L10)(file, archive_path)
+- [file_system_valve package:TranslateArchivePath](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/filesystem/files/vpk.lua#L62)(file_info, archive_path)

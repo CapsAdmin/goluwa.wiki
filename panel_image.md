@@ -1,2 +1,5 @@
-- [panel_image:GetPath](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L76)(var)
-- [panel_image:SetPath](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/image.lua#L8)(path)
+- [panel_image:GetPath](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L76)()
+- [panel_image:GetSizeToImage](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L83)()
+- [panel_image:OnLayout](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/image.lua#L14)()
+- [panel_image:SetPath](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/image.lua#L9)(path)
+- [panel_image:SetSizeToImage](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L81)(var)
