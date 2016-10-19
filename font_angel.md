@@ -1,2 +1,2 @@
-- [font_angel:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/surface/fonts/angel.lua#L95)(code)
-- [font_angel:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/surface/fonts/angel.lua#L7)()
+- [font_angel:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/angel.lua#L95)(code)
+- [font_angel:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/angel.lua#L7)()

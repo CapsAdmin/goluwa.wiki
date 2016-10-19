@@ -7,6 +7,7 @@
 * a 
 * a_ 
 * a_rect 
+* accuracy 
 * addon 
 * addon_dir 
 * address 
@@ -15,8 +16,11 @@
 * amt 
 * ang 
 * angle 
+* angle1 
+* angle2 
 * animation 
 * append_line 
+* arc_mode 
 * archive_path 
 * arg_override 
 * args 
@@ -50,6 +54,7 @@
 * cb 
 * cbl 
 * cbr 
+* center 
 * channel 
 * channels 
 * char 
@@ -69,6 +74,8 @@
 * components 
 * config 
 * control 
+* coordinates 
+* coords 
 * corner_size 
 * count 
 * crc 
@@ -92,6 +99,7 @@
 * dont_multiply 
 * down_id 
 * draw_func 
+* draw_overdraw 
 * drop_pos 
 * dropped_node 
 * dst_alpha 
@@ -186,6 +194,8 @@
 * id 
 * id_override 
 * idp 
+* idx 
+* idx2 
 * in_max 
 * in_min 
 * inc 
@@ -204,6 +214,7 @@
 * is_valid_table 
 * iterations 
 * j 
+* join 
 * k 
 * key 
 * key_a 
@@ -283,7 +294,6 @@
 * next_space 
 * nice 
 * nick 
-* no_error 
 * no_print 
 * node 
 * normal 
@@ -335,6 +345,8 @@
 * pattern 
 * peer 
 * percent 
+* phi 
+* pixel_size 
 * plain 
 * plain_search 
 * pnl 
@@ -362,6 +374,8 @@
 * r 
 * rad 
 * radius 
+* radius_x 
+* radius_y 
 * rate 
 * raw 
 * read_callback 
@@ -445,7 +459,6 @@
 * str 
 * stretch 
 * structure 
-* style 
 * sub_mode 
 * sub_model_callback 
 * sub_type 

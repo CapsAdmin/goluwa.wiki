@@ -21,7 +21,7 @@
 - [particle:SetEndJitter](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L67)(var)
 - [particle:SetEndLength](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L81)(var)
 - [particle:SetEndSize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L67)(var)
-- [particle:SetLifeTime](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/particles.lua#L223)(n)
+- [particle:SetLifeTime](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gfx/particles.lua#L225)(n)
 - [particle:SetPosition](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L81)(var)
 - [particle:SetSize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L81)(var)
 - [particle:SetStartAlpha](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L67)(var)
