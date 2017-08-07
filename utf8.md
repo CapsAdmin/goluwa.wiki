@@ -1,11 +1,13 @@
 
 ##shared
 
-- [utf8.byte](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L5)(char, offset)
-- [utf8.bytelength](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L36)(char, offset)
-- [utf8.char](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L53)(byte)
-- [utf8.length](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L147)(str)
-- [utf8.lower](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L143)(str)
-- [utf8.sub](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L81)(str, i, j)
-- [utf8.totable](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L158)(str)
-- [utf8.upper](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L139)(str)
+- [utf8.byte](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L10)(char, offset)
+- [utf8.bytelength](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L41)(char, offset)
+- [utf8.char](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L58)(byte)
+- [utf8.getsimilarity](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L142)(a, b)
+- [utf8.length](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L156)(str)
+- [utf8.lower](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L138)(str)
+- [utf8.midsplit](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L3)(str)
+- [utf8.sub](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L86)(str, i, j)
+- [utf8.totable](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L167)(str)
+- [utf8.upper](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utf8.lua#L134)(str)

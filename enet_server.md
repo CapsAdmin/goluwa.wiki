@@ -1,5 +1,5 @@
 - [enet_server:Broadcast](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/enet.lua#L148)(str, flags, channel)
-- [enet_server:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [enet_server:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
 - [enet_server:GetPeers](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/enet.lua#L144)()
 - [enet_server:OnPeerConnect](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/enet.lua#L160)(peer)
 - [enet_server:OnPeerDisconnect](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/enet.lua#L164)(peer)

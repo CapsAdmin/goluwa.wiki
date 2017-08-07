@@ -1,0 +1,7 @@
+- [websocket_client:Close](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/sockets/websocket.lua#L35)(reason, code)
+- [websocket_client:Connect](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/sockets/websocket.lua#L9)(url, ws_protocol, ssl_params)
+- [websocket_client:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [websocket_client:OnClose](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/sockets/websocket.lua#L47)()
+- [websocket_client:OnError](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/sockets/websocket.lua#L43)(err)
+- [websocket_client:OnReceive](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/sockets/websocket.lua#L40)()
+- [websocket_client:Send](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/sockets/websocket.lua#L31)(message, opcode)

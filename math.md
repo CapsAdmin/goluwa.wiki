@@ -28,7 +28,6 @@
 - [math.map](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/extensions/math.lua#L23)(num, in_min, in_max, out_min, out_max)
 - [math.max](nil)(...)
 - [math.min](nil)(...)
-- [math.mod](nil)(...)
 - [math.modf](nil)(...)
 - [math.normalize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/extensions/math.lua#L27)(num, min, max)
 - [math.normalizeangle](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/extensions/math.lua#L19)(a)

@@ -1,4 +1,4 @@
-- [client:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [client:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
 - [client:GetAvatarPath](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/nvars.lua#L31)()
 - [client:GetCharDownTime](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/input.lua#L24)(key)
 - [client:GetCharUpTime](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/input.lua#L16)(key)

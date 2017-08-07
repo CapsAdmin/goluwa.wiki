@@ -1,7 +1,7 @@
 - [quadric_bezier_curve:Add](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gfx/quadric_bezier_curve.lua#L17)(point, control)
 - [quadric_bezier_curve:ConstructPoly](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gfx/quadric_bezier_curve.lua#L105)(width, quality, stretch, poly)
 - [quadric_bezier_curve:ConvertToPoints](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gfx/quadric_bezier_curve.lua#L42)(quality)
-- [quadric_bezier_curve:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [quadric_bezier_curve:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
 - [quadric_bezier_curve:CreateOffsetedCurve](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gfx/quadric_bezier_curve.lua#L74)(offset)
 - [quadric_bezier_curve:GetJoinLast](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L83)()
 - [quadric_bezier_curve:GetMaxLines](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L69)()

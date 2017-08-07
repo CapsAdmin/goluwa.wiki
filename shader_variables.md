@@ -1,0 +1,6 @@
+- [shader_variables:BeginWrite](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/shader_variables.lua#L113)()
+- [shader_variables:Bind](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/shader_variables.lua#L145)(bind_location)
+- [shader_variables:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [shader_variables:EndWrite](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/shader_variables.lua#L119)()
+- [shader_variables:SetBindLocation](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/shader_variables.lua#L125)(shader, bind_location)
+- [shader_variables:UpdateVariable](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render/shader_variables.lua#L133)(key, val, index)

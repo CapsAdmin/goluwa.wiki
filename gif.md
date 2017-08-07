@@ -1,4 +1,4 @@
-- [gif:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [gif:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
 - [gif:Draw](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gfx/video.lua#L26)(x, y)
 - [gif:GetFrameCount](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gfx/video.lua#L7)()
 - [gif:GetTexture](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gfx/video.lua#L15)(num)

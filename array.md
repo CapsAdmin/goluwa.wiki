@@ -1,5 +1,5 @@
 - [array:Copy](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/structs/array.lua#L39)(array)
-- [array:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [array:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
 - [array:Fill](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/structs/array.lua#L45)(val)
 - [array:GetArrayType](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L76)()
 - [array:GetLength](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L69)()

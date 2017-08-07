@@ -1,6 +1,6 @@
 - [client_filter:AddAllExcept](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L121)(client)
 - [client_filter:AddAll](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L113)()
 - [client_filter:Add](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L128)(client)
-- [client_filter:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [client_filter:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
 - [client_filter:GetAll](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L140)()
 - [client_filter:Remove](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/network/clients.lua#L134)(client)

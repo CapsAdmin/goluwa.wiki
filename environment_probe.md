@@ -1,5 +1,5 @@
 - [environment_probe:Capture](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render3d/environment_probe.lua#L37)()
-- [environment_probe:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L226)(meta, override, skip_gc_callback)
+- [environment_probe:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
 - [environment_probe:CreateTexture](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/render3d/environment_probe.lua#L9)()
 - [environment_probe:GetFOV](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L69)()
 - [environment_probe:GetPosition](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/get_is_set.lua#L83)()
