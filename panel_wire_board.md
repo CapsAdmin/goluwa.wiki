@@ -1,3 +1,3 @@
-- [panel_wire_board:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
-- [panel_wire_board:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/wire_board.lua#L6)()
-- [panel_wire_board:OnPostDraw](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/wire_board.lua#L15)()
+- [panel_wire_board:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/core/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [panel_wire_board:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/game/lua/gui_panels/wire_board.lua#L6)()
+- [panel_wire_board:OnPostDraw](https://github.com/CapsAdmin/goluwa/blob/master/game/lua/gui_panels/wire_board.lua#L15)()

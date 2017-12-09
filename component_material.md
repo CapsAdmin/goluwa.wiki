@@ -1,3 +1,3 @@
-- [component_material:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
-- [component_material:OnEntityParent](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/entities/components/material.lua#L6)(ent)
-- [component_material:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/entities/components/material.lua#L15)()
+- [component_material:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/core/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [component_material:OnEntityParent](https://github.com/CapsAdmin/goluwa/blob/master/engine/lua/libraries/entities/components/material.lua#L6)(ent)
+- [component_material:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/engine/lua/libraries/entities/components/material.lua#L15)()

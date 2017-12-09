@@ -1,3 +1,3 @@
-- [font_angel:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
-- [font_angel:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/angel.lua#L93)(code)
-- [font_angel:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/angel.lua#L5)()
+- [font_angel:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/core/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [font_angel:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/game/lua/decoders/fonts/angel.lua#L93)(code)
+- [font_angel:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/game/lua/decoders/fonts/angel.lua#L5)()

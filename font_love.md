@@ -1,3 +1,3 @@
-- [font_love:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
-- [font_love:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/love.lua#L104)(code)
-- [font_love:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/love.lua#L6)(options)
+- [font_love:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/core/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [font_love:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/game/lua/decoders/fonts/love.lua#L104)(code)
+- [font_love:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/game/lua/decoders/fonts/love.lua#L6)(options)

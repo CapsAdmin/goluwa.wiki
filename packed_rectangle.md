@@ -1,4 +1,0 @@
-- [packed_rectangle:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
-- [packed_rectangle:FindNode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/packed_rectangle.lua#L5)(root, w, h)
-- [packed_rectangle:Fit](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/packed_rectangle.lua#L20)(w, h)
-- [packed_rectangle:SplitNode](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/utilities/packed_rectangle.lua#L13)(node, w, h)

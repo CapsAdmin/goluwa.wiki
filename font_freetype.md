@@ -1,4 +1,4 @@
-- [font_freetype:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
-- [font_freetype:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/freetype.lua#L317)(code)
-- [font_freetype:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/freetype.lua#L226)()
-- [font_freetype:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/freetype.lua#L356)()
+- [font_freetype:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/core/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [font_freetype:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/framework/lua/libraries/graphics/fonts/fonts/freetype.lua#L321)(code)
+- [font_freetype:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/framework/lua/libraries/graphics/fonts/fonts/freetype.lua#L226)()
+- [font_freetype:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/framework/lua/libraries/graphics/fonts/fonts/freetype.lua#L361)()

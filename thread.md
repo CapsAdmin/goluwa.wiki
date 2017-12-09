@@ -1,0 +1,6 @@
+- [thread:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/core/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [thread:OnRemove](https://github.com/CapsAdmin/goluwa/blob/master/framework/lua/libraries/threads.lua#L121)()
+- [thread:Receive](https://github.com/CapsAdmin/goluwa/blob/master/framework/lua/libraries/threads.lua#L107)()
+- [thread:RunFunction](https://github.com/CapsAdmin/goluwa/blob/master/framework/lua/libraries/threads.lua#L267)()
+- [thread:Run](https://github.com/CapsAdmin/goluwa/blob/master/framework/lua/libraries/threads.lua#L212)(...)
+- [thread:Send](https://github.com/CapsAdmin/goluwa/blob/master/framework/lua/libraries/threads.lua#L97)(...)

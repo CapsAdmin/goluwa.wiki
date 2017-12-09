@@ -1,3 +1,3 @@
-- [panel_string_property:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
-- [panel_string_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L200)()
-- [panel_string_property:OnSystemFileDrop](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/gui/panels/properties.lua#L206)(path)
+- [panel_string_property:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/core/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [panel_string_property:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/engine/lua/libraries/graphics/gui/panels/properties.lua#L200)()
+- [panel_string_property:OnSystemFileDrop](https://github.com/CapsAdmin/goluwa/blob/master/engine/lua/libraries/graphics/gui/panels/properties.lua#L206)(path)

@@ -1,3 +1,3 @@
-- [font_zsnes:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
-- [font_zsnes:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/zsnes.lua#L153)(code)
-- [font_zsnes:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/src/lua/libraries/graphics/fonts/fonts/zsnes.lua#L8)()
+- [font_zsnes:CreateObject](https://github.com/CapsAdmin/goluwa/blob/master/core/lua/libraries/prototype/prototype.lua#L240)(meta, override, skip_gc_callback)
+- [font_zsnes:GetGlyphData](https://github.com/CapsAdmin/goluwa/blob/master/game/lua/decoders/fonts/zsnes.lua#L153)(code)
+- [font_zsnes:Initialize](https://github.com/CapsAdmin/goluwa/blob/master/game/lua/decoders/fonts/zsnes.lua#L8)()
